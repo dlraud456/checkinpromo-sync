@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:59:53+09:00",
+  "updated_at": "2026-12-02T08:59:59+09:00",
   "drafts": [
     {
       "id": "2026-12-02-marriott-points-45",
@@ -10,6 +10,16 @@
       "x_reply": "출처: One Mile at a Time https://onemileatatime.com/deals/buy-marriott-bonvoy-points/",
       "created_at": "2026-12-02T08:59:49+09:00",
       "image_path": "images/2026-12-02-marriott-points-45.png"
+    },
+    {
+      "id": "2026-12-02-ihg-15-off-awards",
+      "date": "2026-12-02",
+      "topic": "IHG 신규·리뉴얼 호텔 어워드 15% 할인 (298곳, 2027/5/31까지)",
+      "source_url": "https://loyaltylobby.com/2026/12/01/ihg-15-off-awards-at-select-new-refreshed-hotels-through-may-31-2027/?omhide=true",
+      "x_post": "🏨 IHG 신규 호텔 포인트 숙박 15% 할인됨\n\n▪️298곳 대상, 2027/5/31까지\n▪️3박 이하 숙박만 적용됨\n▪️삿포로·하마마츠·타이베이 포함됨\n근데 포인트+현금 결제분도 15% 깎임\n\n#IHG #호텔특가 #일본여행",
+      "x_reply": "출처: LoyaltyLobby https://loyaltylobby.com/2026/12/01/ihg-15-off-awards-at-select-new-refreshed-hotels-through-may-31-2027/?omhide=true",
+      "created_at": "2026-12-02T08:59:55+09:00",
+      "image_path": "images/2026-12-02-ihg-15-off-awards.png"
     }
   ]
 }
