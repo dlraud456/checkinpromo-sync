@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:02:13+09:00",
+  "updated_at": "2026-12-04T21:02:25+09:00",
   "drafts": [
     {
       "id": "2026-12-04-krisshop-5000-miles",
@@ -20,6 +20,15 @@
       "x_reply": "출처: ALL Accor 공식 https://all.accor.com/a/en/offers/ennismore-offer-2026.html",
       "created_at": "2026-12-04T21:05:00+09:00",
       "image_path": "images/2026-12-04-ennismore-25pct.png"
+    },
+    {
+      "id": "2026-12-04-airasia-carbon-surcharge",
+      "date": "2026-12-04",
+      "topic": "에어아시아 그룹 국제선 탄소 할증료 도입 (2027/1/15 탑승분부터)",
+      "source_url": "https://www.traicy.com/posts/20261204394715/",
+      "x_post": "✈️ 에어아시아 국제선 탄소 할증료 생김, 2027/1/15부터\n\n▪️단거리 2~6링깃(약 700~2천 원), 장거리 5~15링깃\n▪️플랫베드는 2배, 예약 시 별도 표시됨\n▪️근데 금액이 작아서 체감은 거의 안 됨\n\n#에어아시아 #항공권특가",
+      "x_reply": "출처: TRAICY https://www.traicy.com/posts/20261204394715/",
+      "created_at": "2026-12-04T21:05:00+09:00"
     }
   ]
 }
