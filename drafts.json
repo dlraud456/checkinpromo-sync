@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:02:19+09:00",
+  "updated_at": "2026-12-07T13:02:28+09:00",
   "drafts": [
     {
       "id": "2026-12-07-marriott-krisflyer-2500",
@@ -10,6 +10,16 @@
       "x_reply": "출처: Marriott Bonvoy 공식 약관 https://www.joinmarriottbonvoy.com/MISQStayPromo2026/en-gb/terms/body",
       "created_at": "2026-12-07T13:02:14+09:00",
       "image_path": "images/2026-12-07-marriott-krisflyer-2500.png"
+    },
+    {
+      "id": "2026-12-07-moxy-breakfast-10pct",
+      "date": "2026-12-07",
+      "topic": "Moxy 조식 무료 + 10% 할인",
+      "source_url": "https://www.marriott.com/en-gb/offers/wake-up-to-free-breakfast-stay-for-10-less-off-264110",
+      "x_post": "🏨 목시 호텔 조식 무료+10% 할인, 코드 E6778\n예약 2027-01-27까지, 투숙 12/14~04-30\n\n▪ 참여 호텔만, 예약 시 코드 입력\n▪ 서울 인사동점도 있음\n▪ 근데 10%뿐이라 조식이 핵심임\n\n#메리어트 #호텔특가 #호캉스",
+      "x_reply": "출처: Marriott 공식 https://www.marriott.com/en-gb/offers/wake-up-to-free-breakfast-stay-for-10-less-off-264110",
+      "created_at": "2026-12-07T13:02:24+09:00",
+      "image_path": "images/2026-12-07-moxy-breakfast-10pct.png"
     }
   ]
 }
