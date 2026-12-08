@@ -1,13 +1,17 @@
 {
-  "title": "목시 조식 무료 + 10% 할인, 코드 E6778",
-  "description": "예약 2027-01-27까지, 투숙 12/14~04-30. 참여 호텔만, 서울 인사동점 포함. 가격 기준일 2026-12-08.",
-  "tags": [
-    "메리어트",
-    "호텔특가",
-    "호캉스"
-  ],
-  "ai_label": true,
-  "deadline": "2027-01-27",
-  "base_date": "2026-12-08",
-  "format": "A형 레터박스"
+ "title": "목시 조식 무료 + 10% 할인, 코드 E6778",
+ "description": "예약 2027-01-27까지, 투숙 12/14~04-30. 참여 호텔만, 서울 인사동점 포함. 가격 기준일 2026-12-08.",
+ "tags": [
+  "메리어트",
+  "호텔특가",
+  "호캉스"
+ ],
+ "ai_label": true,
+ "deadline": "2027-01-27",
+ "base_date": "2026-12-08",
+ "format": "A형 레터박스",
+ "duration_sec": 15.914,
+ "script_chars": 93,
+ "script": "목시 조식 무료에 십 퍼센트 할인까지. 예약 코드 이 육칠칠팔을 입력하세요. 예약 내년 일월 이십칠일, 투숙 사월 말까지. 인사동 포함 참여 호텔만, 핵심은 조식 무료예요.",
+ "revision": "15-18s mute-first final: enlarged background, gold title and gold 49px 3-line summary on dark panel above changing card with gap, crossfade slide-in, centered highlight, Ken Burns, progress bar"
 }
