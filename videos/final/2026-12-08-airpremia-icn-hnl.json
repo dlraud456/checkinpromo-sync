@@ -1,0 +1,17 @@
+{
+ "title": "인천–하와이 왕복 83만 8,300원, 12/20 마감",
+ "description": "코드 XMASEY25 적용 총액, 유류·공항세 포함. 탑승 12/7~2/28, 회원 전용. 가격 기준일 2026-12-08.",
+ "tags": [
+  "에어프레미아",
+  "항공권특가",
+  "하와이"
+ ],
+ "ai_label": true,
+ "deadline": "2026-12-20",
+ "base_date": "2026-12-08",
+ "format": "A형 레터박스",
+ "duration_sec": 16.273,
+ "script_chars": 100,
+ "script": "인천 하와이 왕복 팔십삼만 팔천삼백 원. 코드 엑스엠에이에스이와이 이오, 세금 포함 총액. 탑승 내년 이월 말, 판매 십이월 이십일 마감. 회원 로그인 후 입력하고 날짜부터 조회하세요.",
+ "revision": "15-18s mute-first final: enlarged background, gold title and gold 49px 3-line summary on dark panel above changing card with gap, crossfade slide-in, centered highlight, Ken Burns, progress bar"
+}

@@ -1,0 +1,17 @@
+{
+ "title": "아코르 1박 5,000점(약 14.2만 원) 예약 시작",
+ "description": "예약 12/6~20, 투숙 ~2027/1/22. 최소 숙박 없음, 선별 회원 대상·직접 예약만. 가격 기준일 2026-12-08.",
+ "tags": [
+  "아코르",
+  "호텔특가",
+  "호캉스"
+ ],
+ "ai_label": true,
+ "deadline": "2026-12-20",
+ "base_date": "2026-12-08",
+ "format": "A형 레터박스",
+ "duration_sec": 17.781,
+ "script_chars": 108,
+ "script": "아코르 1박 오천 점, 약 십사만 이천 원. 예약 십이월 이십일, 투숙 내년 일월 이십이일까지. 최소 숙박 없이 한 박도 돼요. 선별 회원 직접 예약만. 현금가보다 이득일 때만, 계정부터 확인하세요.",
+ "revision": "15-18s mute-first final: enlarged background, gold title and gold 49px 3-line summary on dark panel above changing card with gap, crossfade slide-in, centered highlight, Ken Burns, progress bar"
+}
