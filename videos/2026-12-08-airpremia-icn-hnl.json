@@ -10,8 +10,8 @@
  "deadline": "2026-12-20",
  "base_date": "2026-12-08",
  "format": "A형 레터박스",
- "duration_sec": 16.174,
- "script_chars": 99,
- "script": "인천 하와이 왕복 팔십삼만 팔천삼백 원. 코드 엑스엠에이에스와이 이오, 세금 포함 총액. 탑승 내년 이월 말, 판매 십이월 이십일 마감. 회원 로그인 후 입력하고 날짜부터 조회하세요.",
+ "duration_sec": 16.273,
+ "script_chars": 100,
+ "script": "인천 하와이 왕복 팔십삼만 팔천삼백 원. 코드 엑스엠에이에스이와이 이오, 세금 포함 총액. 탑승 내년 이월 말, 판매 십이월 이십일 마감. 회원 로그인 후 입력하고 날짜부터 조회하세요.",
  "revision": "15-18s mute-first final: enlarged background, gold title and gold 49px 3-line summary on dark panel above changing card with gap, crossfade slide-in, centered highlight, Ken Burns, progress bar"
 }
