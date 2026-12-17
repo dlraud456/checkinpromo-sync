@@ -81,7 +81,7 @@
 ## 2) 삼성 메리어트 본보이 더 프레스티지 삼성카드 — 판정 `revise` (2건)
 
 - 대상 초안: `blog/drafts/2026-12-18-samsung-marriott-prestige.md` (커밋 `d4462c7`)
-- 대상 이미지: `images/blog-samsung-marriott-prestige-thumbnail.png` (커밋 `d7ef2fe`)
+- 대상 이미지: `images/blog-samsung-marriott-prestige-thumbnail.png` (커밋 `1764eb8`)
 - 발행 슬롯: **12-18 19:00** (카드 특별편, 발급 마감 12-20보다 이틀 앞)
 
 **직전 지시 반영 확인** (`d4462c7`): ① 표 5행 + 불릿 6줄 ② 쇼핑커넥트 소개 문구 `(🛂 …)` ③ 손익 계산 확장(78만 원) ④ 플래티넘 혜택 문단 ⑤ ENC 15박 문턱 정정(골드 자동·35박 이상) ⑥ 소제목 `## 연회비 100만 원에 뭘 주는 카드인지` — **6/6 확인**.
