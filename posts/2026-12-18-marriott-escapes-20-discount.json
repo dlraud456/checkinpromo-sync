@@ -1,7 +1,6 @@
 {
   "title": "메리어트 연말 에스케이프 20%, 12월 20일까지 예약해야 해요",
-  "scheduled_at": "2026-12-18T16:00:00+09:00",
-  "status": "scheduled",
-  "blog_url": "https://blog.naver.com/checkinpromo",
+  "status": "hold",
+  "note": "2026-12-17 진주 님 지시로 발행 제외(한국·아시아 미적용), 12-18 16:00 예약 취소, 트리니티항공으로 대체",
   "draft": "blog/drafts/2026-12-18-marriott-escapes-20-discount.md"
 }
