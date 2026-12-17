@@ -1,0 +1,25 @@
+name: longform_narration_voice_qa
+title: Longform Narration Voice QA
+description: Keep one identical narration voice across a long TTS episode by proving split call consistency before full production and checking every chunk boundary before upload.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 8d79c874-f46e-4724-aefd-951c73c54f40
+  - 3dc0b90c-c7bd-4f40-8520-f96dea9716da
+  - aa0aed42-e667-47f1-9b48-43be2e65ba55
+  - 3c05ca82-275c-4664-891b-b7e8e6785bd1
+  - assistant-msg-681656ea-ba08-0fd1-a61d-5f70082c19ae
+  - assistant-msg-4cae8026-6643-fac4-1847-e6da20d70059
+  - 0fe50504-7899-4e25-b0c5-b39e81022fbc
+  - assistant-msg-454c441e-25cd-df1c-6e23-8fcf7304ff6d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every longform narration episode records a passed split call voice test before full synthesis and a boundary check before upload, and none is caught by the user with a voice, speed or pitch change at a chunk boundary requiring remake. A window with no longform narration production is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: 'A roughly 40 minute narration episode was synthesized in paragraph chunks with a generative TTS voice and uploaded after only a description level voice choice. The user heard the voice change at the first chunk boundary and had to repeat the one voice instruction several times (8d79c874, aa0aed42). Measurement then showed chunk speed ranging widely with pitch and loudness drift, and a single full script call timed out, so larger chunks and retries could not fix it (assistant-msg-681656ea, 3c05ca82). Testing candidate engines showed that a newer generative HD voice still varied between identical calls while a deterministic voice repeated bit for bit and joined with negligible length change (assistant-msg-4cae8026), and the remake on the deterministic voice passed as one voice throughout (0fe50504, assistant-msg-454c441e). The same review also required subtitles built from the final script instead of platform auto captions and word unit line breaks that never strand an opening quote (3dc0b90c). Skill search and reading spoken_audio and generate_podcast showed short message synthesis and podcast casting guidance with no split call consistency test, boundary measurement or longform subtitle timing method. This skill codifies that gate generically without locking in one provider, so later episodes prove voice identity before spending a full synthesis. Other surfaces were checked and rejected for proposals. The managed ebook and Shorts skills are inside their measurement windows and the Dec 14 ebook findings fall under the ebook skill already, the cron failures need user action on external sites or carry only tool names, and the blog and cafe operating rules already live in the user maintained rule files and crons rather than a learned skill.'
+  review_after: '2026-12-29T02:01:00+09:00'
+  reviewed_at: '2026-12-15T02:01:00+09:00'

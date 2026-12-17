@@ -1,0 +1,25 @@
+name: korea_lowest_price_search
+title: Korea Lowest Price Search
+description: Find the true lowest payable price in Korea by checking home shopping malls and easy payment discounts alongside card and coupon benefits.
+category: Shopping
+include_in_prompt: true
+amends:
+  skill: shopping
+  reviewed_revision: c1571ec821e85f4ee17ee59b0a7dad98c6b4052649594a6c67a8ae2f00f96463
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - d2659117-b637-4819-8667-1ea4ad567f1b
+  - dd319db7-be56-4b36-83cc-1b3c1536a8bb
+  - 6529fb07-5c03-46cc-88c4-724ffd150dc2
+  - e9313412-b3b3-4396-b536-890a98bc4d3b
+  - assistant-msg-01a277d7-ef81-7d68-9586-3ab079c01ca3
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every Korean lowest price answer records that home shopping malls and easy payment discounts were checked or names the unchecked channels, and none is caught by the user with a cheaper home shopping or easy payment price outside the searched scope. A window with no Korean lowest price search is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-15 the user asked for the lowest price on a named product and said card benefits could be used (d2659117, dd319db7). The answer searched mainly an open market and the brand store and named 140530 won as the lowest price, while the user had already bought the same item for 125000 won at a home shopping mall with an easy payment discount and asked whether that kind of deal could not be found (6529fb07). The assistant admitted home shopping malls and easy payment discounts were outside its search scope (assistant-msg-01a277d7), and the user confirmed that future lowest price searches should include them (e9313412). The shipped shopping skill, re-read at its changed revision on 2026-12-17, still defaults to a maximum of three merchant sites with no Korean home shopping channel list and no easy payment discount stacking check, and skill search found no Korean lowest price method. This amendment adds only that correction and when it applies, leaving the base skill to supply presentation, verification and checkout.'
+  review_after: '2026-12-30T02:20:00+09:00'
+  reviewed_at: '2026-12-17T02:12:00+09:00'

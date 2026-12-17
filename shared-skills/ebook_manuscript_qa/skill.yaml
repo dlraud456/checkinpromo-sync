@@ -1,0 +1,34 @@
+name: ebook_manuscript_qa
+title: Ebook Manuscript QA
+description: Verify ebook manuscript freshness, structural integrity, package validation and metadata across source and export formats before delivery or publication.
+category: Writing
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-c3a438ef
+  - msg-5d3d7364
+  - 22ad4acd
+  - msg-053ce273
+  - 6be5f780
+  - 9003baab
+  - msg-74c6a7be
+  - msg-224421fd
+  - msg-9bf95982
+  - 4bea4110
+  - 964ce0ff
+  - 59e32018
+  - 6fb0679f
+  - e586985c
+  - f3566913-8d0a-57d4-92a5-f5b708dc97c5
+  - fe39bfbb-165d-4ded-98a2-893dc9011d61
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, ebook manuscript and export deliveries show no stale-generation latest claim, no image, anchor or link loss, and no validator, identifier, metadata or format leakage defect requiring rework after delivery or blocking submission. A window with no ebook delivery is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: In one evidence day the same ebook workflow repeatedly re-derived freshness and integrity checks. Exports were a generation behind the pushed source (assistant-msg-c3a438ef, msg-5d3d7364), a file presented for a latest check was not latest (22ad4acd, msg-053ce273), covers came from an old design (6be5f780) and at half resolution (9003baab). Externally revised manuscripts in two language editions each lost 40 images and broke anchors and links, requiring text-only transplant into the structured source (msg-74c6a7be, msg-224421fd). Export defects recurred across formats, including broken appendix links and missing QR codes (msg-9bf95982), lost internal links and split QR blocks (4bea4110), a contents list absent from the body (964ce0ff) and clipped QR codes (59e32018), plus notation inconsistency in two editions (6fb0679f, e586985c). Skill search and reading the documents, translation and verification_before_completion skills showed only generic document, translation and completion-verification guidance, with no ebook generation, transplant or structural integrity method, and the inventory holds no managed skill covering it. This skill codifies that recurring method generically, without project facts, so later volumes and editions start from the checklist instead of rediscovering it. Other surfaces were checked and rejected for proposals. Cron runs in the window all succeeded, the deterministic handoff-suppression hypotheses are policy cadence matters outside skill and connector docs, and the tool failure list carries only tool names without a recurring mechanism a document could address. Updated 2026-12-16 from Dec 15 evidence. A submission was blocked by a validator warning on a malformed package identifier that the build scripts still generated, so fixing only the submitted file would have recurred on the next volume (f3566913). The same day review of the next two volumes found missing publisher and date metadata against the previous volumes, a duplicate manifest identifier, raw markdown in one export, print only text leaking into the ebook and a fallback font in the print file, and the user directed that all required fixes be applied and rebuilt (fe39bfbb). The skill now adds package and metadata validation against the previous volume and format leakage searches on every rebuilt format.
+  review_after: '2026-12-30T02:20:00+09:00'
+  reviewed_at: '2026-12-16T02:20:00+09:00'
+  run_id: sirun_18a940d4bce64400b903bbe0ea6aae8a

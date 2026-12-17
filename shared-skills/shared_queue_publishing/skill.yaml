@@ -1,0 +1,25 @@
+name: shared_queue_publishing
+title: Shared Queue Publishing
+description: Prevent duplicate posts and lost records when manual, scheduled or multiple agents publish from a shared queue.
+category: Communication
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 302b797b-e4cc-43a4-9d07-9c5d79e4678c
+  - 2762d91c-78d6-46c2-a20c-abe3787ef120
+  - 28564ca9-1b3a-4055-9275-4f87ca830333
+  - 475dc00e-9142-4a8a-b88d-a40917aac243
+  - assistant-msg-d2496f92-269d-1780-5e13-cb12e8a2a20a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every batch published from a shared queue records a claim before publishing and a per item record read back from the shared copy, and none is caught by the user with a duplicate post, a semantic duplicate with a reworded title, or a live post missing from the record. A window with no shared queue publishing is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-16 a manual morning slot post duplicated an item another actor had posted about a minute earlier, and the user had to ask for the duplicate to be cleaned up (302b797b, assistant-msg-d2496f92). The same batch was reported as recorded while one of its two items was missing from the shared record, because the record commit named both items but its diff held only one, leaving the live post marked unposted for the next watch run to repost. Later that day a post duplicated an existing one with only the region name in the title changed, and the user directed that the same program under a changed region name be treated as a duplicate (2762d91c). A deadline roundup also reached readers with ten link preview cards the editor had created, which the user spotted (28564ca9). The same day the user adopted a claim before click checkpoint pattern for another automated workflow (475dc00e). Reading the shipped social publishing skill showed approval, read back and no automatic retry guidance, but nothing on claiming an item in a shared record before publishing, semantic duplicate judgment across actors, or verifying that a batch record change actually contains each item. This amendment adds only that correction and when it applies, leaving the base skill and each queue guide to supply the rest.'
+  review_after: '2026-12-31T02:12:00+09:00'
+  reviewed_at: '2026-12-17T02:12:00+09:00'

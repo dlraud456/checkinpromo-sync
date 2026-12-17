@@ -1,0 +1,25 @@
+name: youtube_shorts_frame_qa
+title: YouTube Shorts Frame QA
+description: Produce and verify YouTube Shorts against the settled A안 live stock template before upload or completion claims.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-7265cedf
+  - 3b6ef500
+  - 604c7bc5
+  - 4475d965
+  - c1546bd5
+  - assistant-msg-bbab0198
+  - assistant-msg-2fa491c0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every delivered or uploaded Short has a recorded pre-upload frame inspection and none is caught by the user with a plain card background, missing live stock footage or template geometry drift requiring remake. A window with no Shorts production is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: 'The settled 쇼츠 A안 template was missed in production despite being recorded since 2026-12-04. The assistant reported an unlisted upload while noting the Shorts used a plain card background instead of Pexels live stock (assistant-msg-7265cedf), the user caught the missing background video (3b6ef500, 604c7bc5) and directed that the rule be strengthened and earlier misses fixed (4475d965, c1546bd5). The follow-up audit of 14 Shorts found another missed Short that had to be remade and replaced (assistant-msg-bbab0198), and the two tax Shorts were remade with corrected review links (assistant-msg-2fa491c0). Skill search and reading remotion_create and verification_before_completion showed only generic Remotion scaffolding and generic completion verification, with no Shorts template or rendered frame inspection method. This skill adds the missing procedural gate: build to the settled template, inspect extracted frames from the rendered file, block upload on failure, and audit the batch when a violation slips through. Other surfaces were checked and rejected for proposals. The Kakao and LotteON cron pauses need user action on external sites, the tool failure list carries tool names without a recurring mechanism a document could address, the handoff suppression hypotheses are policy cadence matters, and the managed ebook_manuscript_qa skill is still inside its measurement window.'
+  review_after: 2026-12-21T04:56:35.190446+00:00
+  reviewed_at: 2026-12-07T04:56:35.190446+00:00
+  run_id: sirun_b168c72901cf46e6866c59ac733603fa
