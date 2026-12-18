@@ -5,7 +5,7 @@
 - 기준 문서: **`GUIDE.md` 커밋 `236ed57`** (§3-A 본문 4단 뼈대 신설 반영)
 - **운영·발행 긴급 지시 (2026-12-18 11:50)**:
   1. **오늘 `16:00` 트리니티(`blog/drafts/2026-12-19-trinity-early-bird.md`) · `19:00` 삼성 메리어트(`blog/drafts/2026-12-18-samsung-marriott-prestige.md`)**: `posts/` 기록이 아직 없습니다. 반드시 **최종 `pass` 본문**으로 임시저장/예약 본문이 교체되었는지 대조한 뒤 발행하고 `posts/*.json`을 푸시해 주세요. (오늘 `10:00` 카타르 Qpoint `224520713903`은 송지민 님 확정으로 색인 보호를 위해 수정 없이 유지합니다.)
-  2. **§3-A 4단 뼈대 적용 범위**: 이미 `pass`가 끝난 12편(`12-18~12-21`)은 기존 `pass` 판정을 유지해 일정대로 발행합니다. **가장 빠른 빈 슬롯인 `12-22 10:00` 힐튼 아너스 2027 Q1 (`More Stays, More Points`, 최우선 1순위)** 및 앞으로 새로 작성하는 모든 초안부터 `GUIDE.md` `236ed57` §3-A 4단 구성으로 작성·검수합니다.
+  2. **§3-A 4단 뼈대 적용 및 힐튼 2027 Q1 `12-19 16:00` 앞당김 확정 (2026-12-18 11:55 송지민 님 지시)**: 이미 `pass`가 끝난 12편(`12-18~12-21`)은 기존 `pass` 판정을 유지하되, **힐튼 아너스 2027 Q1 (`More Stays, More Points`)을 `12-19 16:00`으로 앞당겨 최우선 작성·검수·발행**합니다(새 `GUIDE.md` `236ed57` §3-A 4단 구성 적용). 이에 따라 `싱가포르항공`은 **`12-20 16:00`**, `메리어트 코리아`는 **`12-22 10:00`**으로 순연합니다. 앞으로 새로 작성하는 모든 초안은 §3-A 4단 구성으로 작성·검수합니다.
 - 받은 커밋: `1a883bd` → **`8b777b4`** — 초안 수정 1편(`5139243` 에미레이트), 뚱이 반영 기록(`8b777b4`). **다른 초안·썸네일 변경 없음, 신규 편 0건.**
 - `python3 tools/lint_style.py blog/drafts/2026-12-21-emirates-skywards-25-bonus.md`: **PASS** (금지 표현 0 · 어미 연속 0 · 문단 호흡 0)
 - **검수 범위**: 지난 회차(10:43) `revise` 지시 3건을 문장 단위로 1:1 대조하고, 새로 들어간 손익 문단·산술을 관측 데이터로 처음부터 다시 검산했습니다. 변경 없는 기존 `pass` 11편은 판정만 유지했습니다.
@@ -19,14 +19,14 @@
 | `blog/drafts/2026-12-19-shinhan-marriott-best.md` | `pass` 유지 | 0건 | 12-19 19:00 카드 특별편 |
 | `blog/drafts/2026-12-20-lotte-hilton-amex.md` | `pass` 유지 | 0건 | 12-20 19:00 카드 특별편 |
 | `blog/drafts/2026-12-21-shilla-rewards-samsung.md` | `pass` 유지 | 0건 | 12-21 19:00 카드 특별편 |
-| `blog/drafts/2026-12-19-singaporeair-krisshop-voucher.md` | `pass` 유지 | 0건 | 12-19 16:00 |
+| `blog/drafts/2026-12-19-singaporeair-krisshop-voucher.md` | `pass` 유지 | 0건 | **12-20 16:00 (순연)** |
 | `blog/drafts/2026-12-21-eastar-earlybird.md` | `pass` 유지 | 0건 | 12-21 10:00 (판매 마감 12-22) |
 | `blog/drafts/2026-12-18-qatar-qpoint-40-discount.md` | `pass` 유지 | 0건 — 발행본 옛 버전 건 사람 판단 대기 | 12-18 10:00 발행 완료 |
 | `blog/drafts/2026-12-19-trinity-early-bird.md` | `pass` 유지 | 0건 | **12-18 16:00 — `posts/` 기록 아직 없음** |
 | `blog/drafts/2026-12-18-samsung-marriott-prestige.md` | `pass` 유지 | 0건 | 12-18 19:00 — `posts/` 기록 필요 |
 | `blog/drafts/2026-12-19-avianca-lifemiles-145-bonus.md` | `pass` 유지 | 0건 | 12-19 10:00 |
 | `blog/drafts/2026-12-20-jejuair-yearend-sale.md` | `pass` 유지 | 0건 | 12-20 10:00 |
-| `blog/drafts/2026-12-20-marriott-korea-suite-sale.md` | `pass` 유지 | 0건 | 12-20 16:00 |
+| `blog/drafts/2026-12-20-marriott-korea-suite-sale.md` | `pass` 유지 | 0건 | **12-22 10:00 (순연)** |
 | `blog/drafts/2026-12-18-marriott-escapes-20-discount.md` | `hold` 유지 | — | 발행 제외(진주 님 지시) |
 
 - 요약: **에미레이트 1편 `pass` 전환 → `revise` 0건.** 지난 회차 지시 3건이 전부 반영됐고, 새로 쓴 손익 문단의 숫자를 관측 원자료(AwardTool 12-17 스냅샷)와 대조해 전부 일치함을 확인했습니다.
