@@ -1,0 +1,26 @@
+name: competitor_benchmarking_adoption
+title: Competitor Benchmarking Adoption Report
+description: Benchmark top performers in a category and compare them with current work in an adopt, conditional or reject report, for any 벤치마킹 or Top10 analysis request.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 8ae5c140-f047-40b8-ba80-e89faf75e7ff
+  - 72382e9b-3ba6-4a1c-8bf9-3d05f8499e4b
+  - e134b268-29d3-48f1-8e60-7897844c46c8
+  - 3f638687-e981-4088-bfa5-764c253cfa8a
+  - 6ee31c31-4cfc-4bb8-9adf-a0872d4ab14b
+  - 8b637014-e4cf-4d04-9e85-776f75b9005d
+  - 6ddd548f-8a35-4828-b93b-98f0af45fd48
+  - 333e8ae2-5c6f-4840-b119-4d34bf3a15b7
+  - assistant-msg-5019f76d-a107-57b2-8240-d7ebe279e73a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every benchmarking report states its ranking metric or proxy and reconciles claimed coverage with items whose bodies were actually read, naming title-only and inaccessible items, and none adopts a change into rules or schedules before the user picks it. A window with no benchmarking request is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-17 the user set the same benchmarking shape twice in one day, top ten similar communities with twenty posts each analyzed for structure and tone with an adoption report that also argues where current work is better (8ae5c140, 72382e9b), then four blog topics at top ten each with ten recent posts, personal and currently active blogs only (3f638687, 6ee31c31, 8b637014, 6ddd548f). Parallel page opening hit rate limits, so some entities were analyzed from titles and listings with bodies unread and marked unconfirmed in the part files, yet the delivery headline still claimed twenty posts each and two hundred in total analyzed (assistant-msg-5019f76d). Skill search found social performance and wide research guidance, but wide research triggers on explicit wide or parallel wording and neither covers ranking proxies, eligibility filters, per-host throttling or an adoption decision that waits for the user. This skill codifies that method generically, without project facts.'
+  review_after: '2027-01-01T06:37:00+09:00'
+  reviewed_at: '2026-12-18T06:37:00+09:00'

@@ -1,0 +1,24 @@
+name: ai_video_cut_continuity_qa
+title: AI Video Cut Continuity QA
+description: Generate multi-cut AI video with per-cut reference stills and inspect motion continuity before delivery, for any AI 영상 컷 제작 with recurring characters.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 07118a86-8e0c-4709-a842-0e193fc190b5
+  - a138921f-8281-405c-bcdc-bccecc0e623c
+  - d064b7a3-0263-4c77-81c5-a7b88bcac9e1
+  - 9ff0226a-4698-4ef9-bd0a-2742f3dae2d0
+  - 9e90f400-39b9-411f-9c55-164bc192072a
+  - assistant-msg-01a2826d-bb6c-71ae-9d79-694569b5c78e
+  - assistant-msg-01a282c7-62dc-722b-9663-a4356526be44
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every multi-cut AI video delivery records a per-cut reference map and a motion inspection through each action, and none is caught by the user with a changed face or age, a style break between cuts, or merged or misowned hands and limbs. A window with no multi-cut AI video production is inconclusive rather than a failure.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-17 a six-cut AI video remake was needed because faces changed between cuts, a flashback cut came out animated with the wrong child, and the first plan left one cut without a reference until the user corrected it (07118a86, a138921f, d064b7a3). The user then set the working rules for seven added cuts, scene stills first where place, costume or pose changes, age-separated stills only for flashbacks, and positive live-action description instead of negative wording (9ff0226a). Those cuts were delivered with a contact sheet and honest notes on mouth and watermark, but the user found a foreground arm whose hand merged into the main character hand as a phone was set down (9e90f400), which stills had not caught. Skill search found a user-made prompt workflow that extracts frames and a Shorts template skill, but neither maps references per cut by age and scene nor inspects limb ownership through an action. This skill codifies that gate generically, without project facts.'
+  review_after: '2027-01-01T06:37:00+09:00'
+  reviewed_at: '2026-12-18T06:37:00+09:00'
