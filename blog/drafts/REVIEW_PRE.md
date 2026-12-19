@@ -6,3 +6,8 @@
 - 검수 일시: 2026-12-19 12:49 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **REVISE**
 - 핵심 지적:
   1. **단문 반복 및 AI 말투 (섹션 1)**: "예약한 모든 탑승 여정이 이 기간 안에 들어
+
+### 2026-12-22-jinair-addon-coupons.md (`0629c45`)
+- 검수 일시: 2026-12-19 14:08 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
