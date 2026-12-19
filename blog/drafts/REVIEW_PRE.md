@@ -11,3 +11,8 @@
 - 검수 일시: 2026-12-19 14:08 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2026-12-22-jinair-addon-coupons.md (`2a4b5a1`)
+- 검수 일시: 2026-12-19 14:51 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
