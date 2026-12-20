@@ -37,7 +37,7 @@
 | 12-21 16:00 | `blog/drafts/2026-12-21-emirates-skywards-25-bonus.md` | `에미레이트 마일 최대 25% 보너스 (~12/23 새벽 4:59)` (36) | **`pass`** (반영 `4f6e77a`, posts `1445696`) | GUIDE ✅ 예시 그대로 ✓ |
 | 12-21 19:00 | `blog/drafts/2026-12-21-shilla-rewards-samsung.md` | `신라리워즈 삼성카드, 12월 신규 25만P 추가 혜택` (29) | **`pass`** (반영 `7d4e599`, posts `e49df7a`) | GUIDE ✅ 예시 그대로 ✓ |
 | 12-22 10:00 | `blog/drafts/2026-12-20-marriott-korea-suite-sale.md` | `국내 메리어트 스위트 2박, 대구 35%·인천 25% 할인` (32) | **`pass`** (반영 `d89e009`, posts `df46d48`) | 명사형 종결 ✓ · 32자 ✓ |
-| 12-22 16:00 | `blog/drafts/2026-12-22-jinair-addon-coupons.md` | `진에어 수하물팩 2만5천원 할인 쿠폰 (~12/27)` (29) | **`pass`** (초안 반영 `512b996`) | GUIDE ✅ 예시 그대로 ✓ · ⚠️ `posts/2026-12-22-jinair-addon-coupons.json` 제목은 아직 옛 `~예요` — 뚱이 기록 갱신 필요 |
+| 12-22 16:00 | `blog/drafts/2026-12-22-jinair-addon-coupons.md` | `진에어 수하물팩 2만5천원 할인 쿠폰 (~12/27)` (29) | **`pass`** (반영 `512b996`, posts `288c883`) | GUIDE ✅ 예시 그대로 ✓ · `posts` 기록 제목도 갱신 확인 ✓ |
 | 12-22 19:00 | `blog/drafts/2026-12-22-marriott-samsung-vs-shinhan-compare.md` | `메리어트 삼성·신한카드, 연회비 100만원 vs 26만7천원` | **`pass`** (반영 `fc656b9`) | 명사형 종결 ✓ · 서술형 종결 0건(참고: `vs`·`26만7천원` 표기는 뚱이 선택, 지적 아님) |
 | 12-23 10:00 | `blog/drafts/2026-12-23-parata-adieu-2026.md` | `파라타항공 연말 특가, 다낭 33만원·도쿄 35만9천원` | **`pass`** (제목 반영 `bba72af`) | 명사형 종결 ✓ · 최종 판정 자체는 Gemini `REVIEW_PRE` `PASS` 기록 뒤 실시 |
 | 12-23 16:00 | `blog/drafts/2026-12-23-etihad-promo-awards.md` | `에티하드 어워드 최대 50% 할인, 하노이 비즈니스 3.5만 마일` | **`pass`** (반영 `df7e7f2`) | 명사형 종결 ✓ (참고: `3.5만` 표기는 뚱이 선택, 지적 아님) |
