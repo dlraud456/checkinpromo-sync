@@ -2,5 +2,9 @@
   "title": "에어프레미아 카카오페이 최대 22% 할인 (~12/31)",
   "publish_at": "2026-12-26T10:00:00+09:00",
   "status": "scheduled",
-  "blog_url": "https://blog.naver.com/checkinpromo"
+  "blog_url": "https://blog.naver.com/checkinpromo",
+  "shopping_connect": {
+    "category": "여행용 멀티 어댑터",
+    "product": ""
+  }
 }
