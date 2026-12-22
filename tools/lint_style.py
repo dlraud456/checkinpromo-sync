@@ -5,14 +5,14 @@
 GUIDE.md §3-2(모바일 문단 호흡) · §3-4(문체·금지 표현) · §5(체크리스트 6·8)의
 문장 규칙만 글자로 검사한다. 판정을 대신하지 않고, 고칠 줄을 라인 번호로 짚는다.
 
-사용법
-    python3 tools/lint_style.py blog/drafts/2026-12-16-koreanair-komatsu-newark-coupon.md
-    python3 tools/lint_style.py blog/drafts                 # 폴더 안 *.md 전부
-    python3 tools/lint_style.py posts/2026-12-16-xxx.json   # 기록이 가리키는 원고까지
-    python3 tools/lint_style.py                             # 인자 없으면 blog/drafts 전체
+사용법 (개별 파일 지정 전용 — 인자 없는 폴더 전체 실행 금지, GUIDE §4-3)
+    python3 tools/lint_style.py blog/drafts/2026-12-23-xxx.md
+    python3 tools/lint_style.py posts/2026-12-23-xxx.json   # 기록이 가리키는 원고까지
 
 검사 항목
-    1. 금지 표현·피동체·고정 문구 (§3-4)  — 2건 이상이면 FAIL
+    1. 금지 표현·피동체·고정 문구 (§3-4)  — 메타 '- 작성일:' 2026-12-23 이후 1건 이상 FAIL,
+       이전 작성분은 2건 이상 FAIL(1건은 참고 경고). C형 'Q.' 단독 질문 줄과
+       A형 3) 예외 질문의 '→' 앞부분은 금지 표현 검사에서 제외한다.
     2. 어미 3연속 (§3-4 1항)              — 경고
     3. 문단 호흡: 3문장 이상 또는 140자 이상 한 덩어리 (§3-2) — 경고
     4. 한 문장 안 동일 어근 반복 (§3-4 6항, 예: 적용되고 … 적용되지) — 금지 표현으로 셈
@@ -21,9 +21,9 @@ GUIDE.md §3-2(모바일 문단 호흡) · §3-4(문체·금지 표현) · §5(�
     → 어미 연속·문단 호흡은 이 구역을 세지 않는다. 금지 표현은 메타·코드블록만 빼고 본다.
 
 종료 코드
-    0  통과 (경고만 있거나 금지 표현 1건)
-    1  FAIL (금지 표현 2건 이상)
-    2  입력 오류 (파일 없음 등)
+    0  통과 (경고만 있거나, 2026-12-22 이전 작성분 금지 표현 1건)
+    1  FAIL (작성일 2026-12-23 이후 금지 표현 1건 이상 / 이전 작성분 2건 이상)
+    2  입력 오류 (파일 없음, 인자 없음 등)
 """
 
 from __future__ import annotations
@@ -204,9 +204,43 @@ def snippet(text: str, width: int = 56) -> str:
     return s if len(s) <= width else s[: width - 1] + "…"
 
 
+# ---------------------------------------------------------------- 메타·예외
+
+CUTOFF = "2026-12-23"
+
+def parse_meta(text: str) -> dict:
+    """상단 메타 구역의 '- 키: 값' 줄을 dict로 읽는다."""
+    meta = {}
+    for raw in text.splitlines()[:40]:
+        m = re.match(r"\s*-\s*([^:]+):\s*(.*)$", raw)
+        if m and not raw.lstrip().startswith("- ["):
+            meta.setdefault(m.group(1).strip(), m.group(2).strip())
+    return meta
+
+def fail_threshold(meta: dict) -> int:
+    """작성일 2026-12-23 이후 1건, 이전(또는 작성일 없음)은 2건."""
+    date = (meta.get("작성일") or "")[:10]
+    return 1 if date >= CUTOFF else 2
+
+def exception_span(raw: str, meta: dict):
+    """금지 표현 예외 구간 (start, end) 또는 None.
+    C형: 'Q.'로 시작하는 단독 질문 줄 전체. A형: '→' 앞부분 질문만."""
+    s = raw.strip()
+    gtype = (meta.get("글 타입") or "")[:1].upper()
+    if gtype == "C" and re.match(r"^Q\.", s):
+        return (0, len(raw))
+    if gtype == "A" and "→" in raw and "?" in raw.split("→", 1)[0]:
+        return (0, raw.index("→"))
+    return None
+
+def in_exception(span, start, end) -> bool:
+    return bool(span) and start >= span[0] and end <= span[1]
+
 # ---------------------------------------------------------------- 검사
 
 def lint_text(text: str, source: str):
+    meta = parse_meta(text)
+    threshold = fail_threshold(meta)
     rows = parse_lines(text)
     v = {"금지": [], "어미": [], "호흡": []}   # 공통 위반 목록
 
@@ -214,8 +248,11 @@ def lint_text(text: str, source: str):
     for no, kind, raw in rows:
         if kind in ("meta", "fence"):
             continue
+        span = exception_span(raw, meta)
         for tag, name, rx in FORBIDDEN:
             for m in rx.finditer(raw):
+                if in_exception(span, m.start(), m.end()):
+                    continue
                 v["금지"].append(
                     {
                         "line": no,
@@ -228,6 +265,8 @@ def lint_text(text: str, source: str):
     # 2) 고정 소제목
     for no, kind, raw in rows:
         if kind != "heading":
+            continue
+        if (meta.get("글 타입") or "")[:1].upper() == "C" and re.match(r"^#+\s*Q\.", raw.strip()):
             continue
         for fixed in FIXED_HEADINGS:
             if fixed in raw:
@@ -277,6 +316,8 @@ def lint_text(text: str, source: str):
         sentence_events.extend(sentences)
 
     for no, sent in sentence_events:
+        if (meta.get("글 타입") or "")[:1].upper() == "C" and sent.strip().startswith("Q."):
+            continue
         for stem, forms in repeated_stems(sent):
             v["금지"].append(
                 {
@@ -322,7 +363,7 @@ def lint_text(text: str, source: str):
 
     forbidden_total = len(v["금지"])          # 소제목·반복 포함
     warn_total = len(v["어미"]) + len(v["호흡"])
-    status = "FAIL" if forbidden_total >= 2 else "PASS"
+    status = "FAIL" if forbidden_total >= threshold else "PASS"
     return {
         "source": source,
         "forbidden": v["금지"],
@@ -331,6 +372,8 @@ def lint_text(text: str, source: str):
         "forbidden_total": forbidden_total,
         "warn_total": warn_total,
         "status": status,
+        "threshold": threshold,
+        "meta": meta,
     }
 
 
@@ -358,8 +401,8 @@ def print_report(res) -> None:
         f"  요약: 금지 표현 {res['forbidden_total']}건 · 어미 연속 {len(res['ending'])}건 · "
         f"문단 호흡 {len(res['breath'])}건 → {res['status']}"
     )
-    if res["forbidden_total"] == 1:
-        print("  ↳ 금지 표현 1건: 발행 전에 고치는 것을 권합니다 (2건부터는 FAIL).")
+    if res["forbidden_total"] == 1 and res.get("threshold", 2) == 2:
+        print("  ↳ 금지 표현 1건: 2026-12-22 이전 작성분 참고 경고 (2건부터 FAIL).")
     print()
 
 
@@ -386,7 +429,9 @@ def collect(args) -> list[Path]:
     for a in args:
         p = Path(a)
         if p.is_dir():
-            files.extend(sorted(p.glob("*.md")))
+            print("입력 오류: 폴더 전체 실행 금지 — 개별 원고 파일을 지정하세요. (GUIDE §4-3)",
+                  file=sys.stderr)
+            raise SystemExit(2)
         elif p.exists():
             files.append(p)
         else:
@@ -404,12 +449,9 @@ def main(argv) -> int:
         return 0
     args = [a for a in argv[1:] if not a.startswith("-")]
     if not args:
-        default = Path("blog/drafts")
-        if not default.is_dir():
-            print("사용법: python3 tools/lint_style.py <원고.md | 폴더 | 발행기록.json>",
-                  file=sys.stderr)
-            return 2
-        args = [str(default)]
+        print("사용법: python3 tools/lint_style.py <원고.md | 발행기록.json>  (개별 파일 지정 전용, 인자 없는 폴더 전체 실행 금지 — GUIDE §4-3)",
+              file=sys.stderr)
+        return 2
 
     results = []
     for path in collect(args):
@@ -421,7 +463,7 @@ def main(argv) -> int:
 
     failed = [r for r in results if r["status"] == "FAIL"]
     if failed:
-        print(f"FAIL: {len(failed)}/{len(results)}건이 금지 표현 {2}건 이상입니다. "
+        print(f"FAIL: {len(failed)}/{len(results)}건이 금지 표현 기준(작성일 2026-12-23 이후 1건·이전 2건) 이상입니다. "
               f"고친 뒤 다시 돌리고 REVIEW.md 검수로 넘기세요. (GUIDE §3-4)")
         return 1
     warn_only = sum(1 for r in results if r["forbidden_total"] or r["warn_total"])
