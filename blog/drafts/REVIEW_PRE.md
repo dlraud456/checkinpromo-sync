@@ -481,3 +481,8 @@
 - 검수 일시: 2026-12-23 12:55 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2026-12-24-kb-tripdotcom.md (`c3b8590`)
+- 검수 일시: 2026-12-23 14:54 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
