@@ -16,6 +16,9 @@ GUIDE.md §3-2(모바일 문단 호흡) · §3-4(문체·금지 표현) · §5(�
     2. 어미 3연속 (§3-4 1항)              — 경고
     3. 문단 호흡: 3문장 이상 또는 140자 이상 한 덩어리 (§3-2) — 경고
     4. 한 문장 안 동일 어근 반복 (§3-4 6항, 예: 적용되고 … 적용되지) — 금지 표현으로 셈
+    5. 게이트 탐지 (§4-3·§5-9, 2026-12-23 선별 채택) — 미완성 플레이스홀더(○○·TBD),
+       내부 경로 노출, 010 전화번호 패턴. 금지 표현과 같은 FAIL 기준(작성일 컷오프)을
+       적용하고, C형 'Q.'·A형 '→' 예외는 적용하지 않는다.
 
 제외 구역: 표(|) · 목록(- • *) · 제목(#) · 인용(>) · 고지(※ *) · 메타(- 키: 값) · 코드블록
     → 어미 연속·문단 호흡은 이 구역을 세지 않는다. 금지 표현은 메타·코드블록만 빼고 본다.
@@ -57,6 +60,15 @@ FORBIDDEN = [
 ]
 
 FORBIDDEN = [(tag, name, re.compile(rx)) for tag, name, rx in FORBIDDEN]
+
+# 게이트 탐지 (§4-3·§5-9) — 플레이스홀더·내부 경로·전화번호. 메타·코드블록 제외.
+GATE = [
+    ("플레이스홀더", "미완성 플레이스홀더 '○○'", r"○{2,}"),
+    ("플레이스홀더", "미완성 플레이스홀더 'TBD'", r"(?<![A-Za-z])TBD(?![A-Za-z])"),
+    ("내부경로", "내부 경로 노출", r"(?:~/|/home/|/Users/|[A-Za-z]:\\)|\b(?:blog/drafts|posts|images|tools|inbox)/[\w./-]+"),
+    ("전화번호", "010 전화번호 패턴", r"(?:\+82[-.\s]?10|010)(?:[-.\s]\d{3,4}[-.\s]\d{4}|\d{8}\b)"),
+]
+GATE = [(tag, name, re.compile(rx)) for tag, name, rx in GATE]
 
 # 고정·유도형 소제목 (§3-4 4항)
 FIXED_HEADINGS = ["한눈에 보기", "어떤 분에게 맞을까요", "부터 보면", "추리면 이렇습니다", "인 사람, 아닌 사람", "끝나는 것, 남는 것"]
@@ -262,6 +274,21 @@ def lint_text(text: str, source: str):
                     }
                 )
 
+    # 1-2) 게이트 탐지 — 플레이스홀더·내부 경로·010 전화번호 (예외 구간 적용 없음)
+    for no, kind, raw in rows:
+        if kind in ("meta", "fence"):
+            continue
+        for tag, name, rx in GATE:
+            for m in rx.finditer(raw):
+                v["금지"].append(
+                    {
+                        "line": no,
+                        "tag": tag,
+                        "detail": name,
+                        "snippet": snippet(raw[max(0, m.start() - 18): m.end() + 24]),
+                    }
+                )
+
     # 2) 고정 소제목
     for no, kind, raw in rows:
         if kind != "heading":
@@ -382,7 +409,7 @@ def lint_text(text: str, source: str):
 def print_report(res) -> None:
     print(f"── {res['source']}")
     if res["forbidden"]:
-        print(f"  [금지 표현·고정 문구] {len(res['forbidden'])}건")
+        print(f"  [금지 표현·게이트 탐지] {len(res['forbidden'])}건")
         for it in sorted(res["forbidden"], key=lambda x: x["line"]):
             print(f"    {it['line']:>4}  [{it['tag']}] {it['detail']}")
             print(f"          …{it['snippet']}")
