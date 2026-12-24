@@ -48,7 +48,7 @@
 
 실 결제금액 100원 이상일 때 쓰고, 카카오페이 즉시할인(최대 10만 원)과는 같이 못 씁니다.
 
-[본문 이미지: images/blog-jejuair-80-sale-body.png]
+[본문 이미지: blog-jejuair-80-sale-body.png]
 
 [쇼핑커넥트 카드: 캐리어 파우치]
 
