@@ -516,3 +516,13 @@
 - 검수 일시: 2026-12-25 11:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2026-12-28-pp-card-gimhae-airport.md (`f9f9883`)
+- 검수 일시: 2026-12-25 12:24 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2026-12-28-pp-card-nagoya-centrair.md (`bab1876`)
+- 검수 일시: 2026-12-25 12:24 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
