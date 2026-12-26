@@ -526,3 +526,8 @@
 - 검수 일시: 2026-12-25 12:24 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2026-12-29-airbusan-final-call-sale.md (`c22d3b0`)
+- 검수 일시: 2026-12-26 11:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
