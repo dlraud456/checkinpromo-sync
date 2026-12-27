@@ -2,7 +2,7 @@
 - 카테고리: 항공·호텔 제휴
 - 태그: 대한항공, 호텔신라, 신라호텔, 신라스테이, 호텔할인, 스카이패스
 - 대표 썸네일: images/blog-koreanair-hotelshilla-discount-thumbnail.png
-- 본문 이미지: images/blog-koreanair-hotelshilla-discount-body.png (텍스트 표와 중복되지 않는 실제 캡처·실사진으로 교체 필요, 요약 인포그래픽 사용 금지·최종 pass 전 교체)
+- 본문 이미지: images/blog-koreanair-hotelshilla-discount-body.png (텍스트·로고 없는 실사진형 이미지, 예약 발행 직전 실삽입)
 - 원문: 대한항공 공식 프로모션 목록 「Korean Air & Hotel Shilla Domestic Discount Partnership Promotion」 (2026-12-25·26 열람) — 검수 대조용, 본문에는 링크 넣지 않음
 - 조회 기준일: 2026-12-27
 - 쇼핑커넥트: 보조배터리 파우치 (A형 말미 1건)
