@@ -11,7 +11,7 @@
 - 슬롯: 정기-오후
 - 상태: 초안
 - 글 타입: C
-- revise 횟수: 0/3
+- revise 횟수: 1/3
 - 확인 필요: 조식 포함 여부와 기준 인원 세부, 같은 날짜 일반 요금 대비 차이
 
 Q. 포시즌스 서울을 49만 원에 묵을 수 있나요?
@@ -54,7 +54,7 @@ The PREMIER·The ACE·The BEST·The CLASSIC 계열과 Platinum 신용카드가 �
 
 카드 플레이트에 PREMIER·ACE·BEST·CLASSIC·PLATINUM 표기가 있는지 보세요.
 
-Visa Infinite·Signature·Platinum, Master World·World Elite·Platinum 표기도 대상 안내에 들어갑니다.
+Visa Infinite·Signature·Platinum, Master World·World Elite·Platinum 표기도 대상에 들어갑니다.
 
 BC·법인·선불·충전 카드는 제외돼요.
 
@@ -92,7 +92,7 @@ Q. 언제까지 묵을 수 있고, 취소는 어떻게 되나요?
 
 2027년 2월 15일부터 3월 1일까지 더 마켓 키친이 임시 휴장해요.
 
-그 기간 조식은 보칼리노·마루 세미뷔페나 오울 단품으로 대체 안내됩니다.
+그 기간 조식은 보칼리노·마루 세미뷔페나 오울 단품으로 대체됩니다.
 
 다른 할인, 호텔 멤버십, 카드 브랜드 혜택과는 함께 쓸 수 없어요.
 
