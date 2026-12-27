@@ -2,7 +2,7 @@
 - 카테고리: 항공 등급·프로모션
 - 태그: 말레이시아항공, Enrich, 스테이터스매치, 원월드, 대한항공모닝캄, 아시아나클럽
 - 대표 썸네일: images/blog-malaysia-enrich-status-match-thumbnail.png
-- 본문 이미지: images/blog-malaysia-enrich-status-match-body.png (제작 인포그래픽, 예약 발행 직전 실삽입)
+- 본문 이미지: images/blog-malaysia-enrich-status-match-body.png (텍스트·로고 없는 공항 라운지 실사진형 이미지, B형 인포그래픽 금지 반영, 예약 발행 직전 실삽입)
 - 원문: Enrich Status Match 공식 포털 약관·FAQ (enrich.statusmatch.com, 2026-12-18~19 열람, RESEARCH.md 12-18 신규 B) — 검수 대조용, 본문에는 링크 넣지 않음
 - 조회 기준일: 2026-12-27
 - 쇼핑커넥트: 보조배터리 파우치 (B형 말미 1건)
@@ -11,7 +11,7 @@
 - 슬롯: 정기-오전
 - 상태: 초안
 - 글 타입: B
-- revise 횟수: 1/3
+- revise 횟수: 2/3
 - 확인 필요: 아시아나클럽 등급 신청의 실제 승인 결과는 심사 재량이라 발행 전 공식 FAQ 매핑 표 유지 여부 재확인
 
 결론부터 적으면, 대한항공·아시아나 등급을 수수료를 내고 말레이시아항공 Enrich 등급으로 옮기는 유료 매치예요.
