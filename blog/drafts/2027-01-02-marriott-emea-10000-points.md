@@ -2,7 +2,7 @@
 - 카테고리: 호텔 포인트·프로모션
 - 태그: 메리어트본보이, 메리어트, 유럽여행, 호텔포인트, 보너스포인트, S2449
 - 대표 썸네일: images/blog-marriott-emea-10000-points-thumbnail.png
-- 본문 이미지: images/blog-marriott-emea-10000-points-body.png (B형: 공식 공지 캡처·실사진으로 교체 필요, 제작 인포그래픽 사용 금지·최종 pass 전 교체)
+- 본문 이미지: images/blog-marriott-emea-10000-points-body.png (텍스트·로고 없는 실사진형 이미지, 예약 발행 직전 실삽입)
 - 원문: 메리어트 공식 오퍼 페이지 「Earn Up to 10,000 Bonus Points on 2+ Night Stays」(OFF-262353, 2026-12-17 열람, RESEARCH.md 신규 12) — 검수 대조용, 본문에는 링크 넣지 않음
 - 조회 기준일: 2026-12-27
 - 쇼핑커넥트: 목베개 (B형 말미 1건)
