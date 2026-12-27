@@ -1,25 +1,37 @@
-# REVIEW — 2026-12-27 체크인프로모 2차 최종 검수 (`REVIEW_PRE` `40f4b08` PASS 7편 → **`pass` 4 · `revise` 3**)
+# REVIEW — 2026-12-27 체크인프로모 2차 최종 검수 (`REVIEW_PRE` `a6ab7af` PASS 7편 → **`pass` 6 · `revise` 1**)
 
 - 검수자: 찐빵이 (정진주 님 비서)
-- 검수 시각: 2026-12-27T18:05:00+09:00
-- 기준 문서: `GUIDE.md` 커밋 `97ed02a` (2026-12-24 14:32) — 직전 검수 `e02f005`(기준 `97ed02a`) 이후 `GUIDE.md` 새 커밋 **0건**. `read_file` 분할 열람으로 §2-3(4타입 배정·판정 집합)·§3-0(4대 대원칙)·§3-A(4타입 체크표·A형 상세)·§3-1·§3-2·§3-3·§3-4·§3-5·§3-6(커넥트 선택·중복 차단)·§4-1·§4-2·§4-3·§5 발행 전 체크리스트 14항목(§6 직전)까지 확인. `tools/lint_style.py` `dc9943d`.
-- 받은 커밋: `edbce7c` `revise: 1차 REVISE 6편·2차 revise 6편 반영 (revise 2/3 복사) …`(16:11:36) → `40f4b08` `review(pre): Gemini API 체크인프로모 1차 사전 검수 REVIEW_PRE.md (12편)`(17:28:14) → `963e7fa` `chore: posts airpremia scheduled`(17:38:22, `posts/2027-01-03-airpremia-talk-id-8-15.json` 추가 — 검수 도중 pull·rebase해서 반영, 연결 카테고리 대조에 포함). `git pull --rebase` 후 HEAD 기준, `git status` clean.
-- **REVIEW_PRE 게이트 확인 (7편 PASS — 모두 `edbce7c`)**
-  - ① `2026-12-30-hilton-apac-sale.md` PASS 17:25 ② `2026-12-31-accor-new-hotels-4x-points.md` PASS 17:25 ③ `2027-01-01-malaysia-enrich-status-match.md` PASS 17:26 ④ `2027-01-02-marriott-emea-10000-points.md` PASS 17:26 ⑤ `2027-01-05-shinhan-hotelsdotcom-10.md` PASS 17:27 ⑥ `2027-01-06-koreanair-hotelshilla-discount.md` PASS 17:27 ⑦ `2027-01-06-samsung-modetour-discount.md` PASS 17:28.
-  - `40f4b08`의 나머지 `REVISE` 5편(`2026-12-31-all-accor-mastercard-breakfast`·`2027-01-01-all-accor-koreanair-skypass-2x`·`2027-01-02-walkerhill-winter-package`·`2027-01-04-millennium-hello-2027`·`2027-01-05-ana-ihg-partnership-eqn`)은 건너뜀. 대한항공 모닝캄 클럽(`6360198`)은 `hold` 유지 — 건드리지 않음.
+- 검수 시각: 2026-12-27T19:50:00+09:00
+- 기준 문서: `GUIDE.md` 커밋 `97ed02a` (2026-12-24 14:32) — 직전 검수 `fcfac39`(기준 `97ed02a`) 이후 `GUIDE.md` 새 커밋 **0건**. `read_file` 분할 열람(1~761행)으로 §2-3·§3-0(4대 대원칙)·§3-A(4타입 체크표·A형 상세)·§3-1~§3-6·§4-1~§4-3·§5 발행 전 체크리스트 14항목(§6 직전)까지 확인. `tools/lint_style.py` `dc9943d`(변경 없음).
+- 받은 커밋: `70fb3c7`(힐튼 APAC)·`3d4e60b`(아코르 4배 본문 이미지)·`c64ed8e`(아코르 4배)·`e04264a`(ALL×마스터카드)·`156ffb4`(밀레니엄)·`5c5c535`(ANA×IHG)·`c538796`(대한항공×호텔신라)·`9cabd6b` `[meta-only]` 슬롯 교환(18:26:27~18:26:53) → `cf1231d`·`28504a5`·`5fa87d1`·`acb08ca` posts 예약 기록 4건(19:22:55~19:23:08) → `a6ab7af` `review(pre)`(19:27:22). `git pull --rebase` 후 HEAD `a6ab7af`, `git status` clean.
+- **REVIEW_PRE 게이트 확인 (7편 PASS — 현재 blob과 판정 커밋 blob 1:1 대조 완료)**
+  - ① `2026-12-30-hilton-apac-sale.md` PASS 19:25 (`70fb3c7`) ② `2026-12-31-accor-new-hotels-4x-points.md` PASS 19:25 (`c64ed8e`) ③ `2026-12-31-all-accor-mastercard-breakfast.md` PASS 19:25 (`e04264a`) ④ `2027-01-04-millennium-hello-2027.md` PASS 19:26 (`156ffb4`) ⑤ `2027-01-05-ana-ihg-partnership-eqn.md` PASS 19:26 (`5c5c535`) ⑥ `2027-01-06-koreanair-hotelshilla-discount.md` PASS 19:27 (`c538796`) ⑦ `2027-01-06-samsung-modetour-discount.md` PASS 19:27 (`9cabd6b`).
+  - `a6ab7af`의 나머지 `REVISE` 2편(`2027-01-01-all-accor-koreanair-skypass-2x` `79c7375` · `2027-01-02-walkerhill-winter-package` `2a27a7f`)은 건너뜀. 대한항공 모닝캄 클럽(`6360198`)은 `hold` 유지 — 건드리지 않음.
 - **이 커밋은 루트 `REVIEW.md`만 변경합니다.** 초안·`REVIEW_PRE.md`·`GUIDE.md`·`posts/`·`images/`·`tools/`는 읽기만 했습니다.
-- **원문 대조 시각**: 2026-12-27 17:35~17:55 KST (웹·브라우저 직접 열람 — 힐튼 공식 The Hilton Sale APAC 오퍼 페이지·약관, ALL 아코르 공식 오퍼 페이지·약관 + 공식 참여 호텔 PDF `Participating_Hotels_020214.pdf` 다운로드(2쪽), Enrich Status Match 공식 포털·FAQ·약관, 메리어트 공식 OFF-262353 페이지·약관 팝업, 신한카드 이벤트 2015138, 대한항공 프로모션 목록·호텔신라 국내/해외 프로모션 상세, 삼성카드 이벤트 3766948 안내문).
+- **원문 대조 시각**: 2026-12-27 19:30~19:45 KST (웹 직접 열람 — Hilton 공식 The Hilton Sale APAC 페이지·약관, ALL 아코르 공식 신규 호텔 4배 오퍼·약관(참여 호텔 41곳 목록 직접 집계), ALL 아코르 Mastercard Breakfast 약관 + 공식 참여 호텔 PDF `Participating_Hotels_021336.pdf`(12쪽) 다운로드·집계, 대한항공 호텔신라 국내·해외 프로모션 페이지, 밀레니엄 Hello 2027 공식 페이지·약관, ANA×IHG 공식 일본어 페이지·FAQ. 삼성카드 3766948 안내문은 17:48 KST 확인본 그대로 — 본문이 `[meta-only]`로 무변경이라 기존 대조 인용 유지.)
 
 ---
 
-## 1) 12-30 10:00 힐튼 아시아·태평양 세일 최대 25% — B형
+## 1) 12-30 10:00 힐튼 아시아·태평양 세일 최대 25% — B형 · 수정 재검수
 
-- 대상 초안: `blog/drafts/2026-12-30-hilton-apac-sale.md` (커밋 `edbce7c`, blob `22e44f27`, 2026-12-27 16:11:36 KST)
-- 판정: **revise** (수정 후 재확인 — 일본 참여 호텔 최소 2박 예외 조건 누락)
-- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 2/3` · 이번 2차 `revise` +1 → **3/3**. 뚱이는 이 숫자를 메타에 그대로 복사, 직접 가산 금지)
-- 이력: `5d7ef5d` 초안(11:56) → PRE `5d7ef5d` REVISE(13:31) → 뚱이 수정 `a08e744`(13:51)·`ff5b13d`(13:55) → PRE `ff5b13d` REVISE(15:27) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:25) → **이번 1차 최종 검수 `revise` 3/3**
-- 메타: 발행 예정일 `2026-12-30` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `B` · 쇼핑커넥트 `멀티 어댑터 (B형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · 7행 `- 확인 필요:` 남아 있음 · 조회 기준일 `2026-12-27`
+- 대상 초안: `blog/drafts/2026-12-30-hilton-apac-sale.md` (커밋 `70fb3c7`, blob `77962660`, 2026-12-27 18:26:42 KST)
+- 판정: **pass** (발행 가능 · 누적 revise 3/3 유지)
+- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 3/3` 유지 · 이번 2차 `pass` 무가산)
+- 이력: `5d7ef5d` 초안(11:56) → PRE `5d7ef5d` REVISE(13:31) → 뚱이 수정 `a08e744`(13:51)·`ff5b13d`(13:55) → PRE `ff5b13d` REVISE(15:27) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:25) → 1차 최종 `fcfac39` **`revise` 3/3**(18:05) → 뚱이 수정 `70fb3c7`(18:26) → PRE `a6ab7af` PASS(19:25) → **이번 2차 재검수 `pass`**
+- 메타: 발행 예정일 `2026-12-30` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `B` · 쇼핑커넥트 `멀티 어댑터 (B형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
 - 제목: `힐튼 아시아·태평양 세일 최대 25% (~1/12 예약)` (31자 · 공백 제외 25자)
+
+### 직전 `fcfac39` 지시 반영 확인 (필수 2건 + 권장 5건)
+
+| # | 직전 지시 | 반영 | 확인 (`70fb3c7` 현재 행) |
+| --- | --- | --- | --- |
+| 필수 1 | 일본 참여 호텔 최소 2박 예외 반영 — 표 `최소 숙박` 셀 · 본문 2박 문단 | **반영 ✓** | 24행 표 `**최소 숙박**` 셀에 `연속 **2박 이상**(일본 참여 호텔은 2026년 12월 4일 이후 예약이면 2박 조건 없음), 체크인 **7일 전** 예약` · 55행 `다만 **일본 참여 호텔**은 **2026년 12월 4일 이후 예약**이면 2박 조건이 빠집니다.` (공식 불릿 `Minimum 2-night stay required, except in Japan.` · 약관 `reservations made on or after December 4, 2026`와 1:1) ✓ |
+| 필수 2 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 3/3 복사 | **반영 ✓** | 메타에 `확인 필요` 줄 없음(6행 원문·7행 조회 기준일로 정리) · 13행 `- revise 횟수: 3/3` ✓ |
+| 권장 3 | 17행 결론 문장에 수치 붙이기 | 미반영(권장) | 17행 `아시아·태평양 참여 힐튼 호텔 세일입니다.` 그대로 — 표 21행 `최대 25%`가 바로 아래라 기능상 문제 없음 |
+| 권장 4 | 27행 예약 마감 문장이 표 22행과 같은 날짜 중복 | 미반영(권장) | 27행 `예약 마감은 **2027년 1월 12일**이에요.` 남음 — 표와 같은 날짜 2회 |
+| 권장 5 | 약관의 `세금·봉사료 별도`·`기존 예약·단체 제외`·`블랙아웃·조기 퇴실 수수료` 한 줄 추가 | 미반영(권장) | 조건 불릿에 미기재 |
+| 권장 6 | 83행 상투적 마무리 톤 완화 | 미반영(권장) | 83행 `결제 전 취소·변경 불가 문구가 붙은 요금인지 한 번 더 보세요.` 남음 |
+| 권장 7 | 실삽입 시 `20%`·`25%` 빨간 볼드 | ⑤ 실삽입 확인 | 원고 텍스트는 볼드만 — 예약 발행 직전 실삽입 때 §3-2 서식 확인 |
 
 ### 항목별 결과
 
@@ -27,68 +39,62 @@
 | --- | --- | --- |
 | 중복 | pass | `posts/`·`blog/drafts/`에 힐튼 APAC 세일 글 없음(신규). 12-19 힐튼 More Stays More Points(미발행 초안)와 상품이 다름 |
 | 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 호텔 포인트·프로모션 → 쇼핑커넥트 대상 · 메타 9행 `멀티 어댑터 (B형 말미 1건)` ↔ 78행 `[쇼핑커넥트 카드: 멀티 어댑터]` 1건 · 76행 괄호+이모지 브릿지 → 80~82행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | 대조 대상 = `posts/` 최근 7편(12-28 10:20 김해 캐리어 압축팩 · 12-28 17:20 나고야 여행 커넥트 · 12-29 10:00 IHG 포인트 수면 안대 · 12-29 17:00 에어부산 여행 커넥트 · 12-30 16:40 반얀트리 목베개 · 01-03 10:10 포포인츠 캐리어 압축팩 · 01-03 16:50 에어프레미아 수면 안대) + `blog/drafts/` 미발행 초안 전체(본인 제외, hold/폐기·옛 파일명 재고 초안 제외) → 다른 글에 `멀티 어댑터` **0건**(밀레니엄 초안이 `여행용 세탁 파우치`로 교체됨, `멀티 어댑터`가 쓰인 12-26 에어프레미아는 최근 7편 밖) = **0회** ✓ |
-| 썸네일 | pass | `images/blog-hilton-apac-sale-thumbnail.png` **1080×1080 RGB** 실물 확인 — 남색 대각선 스트라이프+하늘색 라인 위 **`힐튼 세일 25%` 한 줄만 크게** ✓ · 배지·마감일·요약·작은 글씨 없음 ✓ · 숫자 `25%`는 표 22행·본문 38행과 1:1 ✓ · 직전 5편과 구도 비중복 ✓ |
-| 본문 이미지 | pass | `images/blog-hilton-apac-sale-body.png` **1792×1344 RGB** 실사진형(일몰 인피니티 풀·야자수, 글자·로고 없음) — B형 ‘실사진 전용, 인포그래픽 금지’ 충족 ✓ · 표+요약 인포그래픽 중복 아님 ✓ · 32행 `[본문 이미지: …]` ✓ |
-| 마감일·기간 | pass | 23행 `**2027년 1월 12일**까지 예약` · 24행 `**2027년 6월 30일**까지 투숙` · 46행 `한국·일본·괌 호텔은 **2026년 11월 18일**부터 숙박` ↔ 공식 페이지 `Book by January 12, 2027 for stays through June 30, 2027` · 약관 `stays booked between November 18, 2026 through January 12, 2027 and completed between November 25, 2026 through June 30, 2027 … except … Japan, the Republic of Korea, and Guam` · `Pre-Sale Period … November 11, 2026 and November 17, 2026 … for stays to be completed between November 18, 2026, and June 30, 2027` ✓ |
-| 원문 팩트 — 할인율·회원 | pass | 22행 `바(BAR) **20%**, 힐튼 아너스 회원이 직접 채널로 예약하면 최대 **25%**` · 34~40행 `20%가 기본 … 회원이 직접 채널로 예약하면 **5%p**가 더 … 최대 **25%** … 조식이 포함된 기준 요금에도 같은 할인 구조` ↔ 약관 `20% discount off the Best Available Rate (“BAR”) and Best Available Bed and Breakfast Rate` · `Hilton Honors™ Members enjoy an additional 5% discount off the BAR and Best Available Bed and Breakfast Rate (i.e. 25% off)` · `booking must be made through Hilton direct channels: Hilton.com or Honors.com, the Hilton Reservation call center (HRCC), or the Hilton Honors™ Mobile App` ✓ |
-| **원문 팩트 — 최소 숙박** | **revise** | 25행 표 `**최소 숙박**` 셀 `연속 **2박 이상**, 체크인 **7일 전** 예약` · 54행 `연속 **2박 이상** 묵어야 해요.` ↔ 공식 페이지 첫 불릿 **`Minimum 2-night stay required, except in Japan.`** · 약관 `For participating hotels in Japan, the minimum stay requirement of two (2) consecutive nights shall not apply to reservations made on or after December 4, 2026` → **일본 참여 호텔 예외가 빠져 1:1 불일치**. 본문이 일본·괌 일정을 직접 권하므로(66행) 독자가 일본 호텔에도 2박 조건이 있는 줄 오인 (수정 지시 1) |
-| 원문 팩트 — 결제·취소 | pass | 26행 `예약 즉시 전액 결제, **환불·변경 불가**` · 58~62행 ↔ 약관 `Payments … are not refundable and bookings may not be modified. Full non-refundable prepayment required at time of booking` ✓ |
-| 원문 팩트 — 객실·참여 범위 | pass | 42~44행 `호텔마다 참여 여부와 객실 범위가 달라요` · `일부 호텔은 상위 객실만 세일 대상` ↔ 약관 `Certain participating hotels may apply this discount … for premium room categories (i.e. Executive or Deluxe rooms) only` · `Participating hotels are subject to change without notice` ✓ |
-| 빠진 공식 조건(권장) | 권장 | 약관에 있는 `세금·봉사료·리조트 피 별도`, `기존 예약·단체 예약 해당 없음`, `다른 프로모션·할인과 중복 불가`, `블랙아웃 날짜·조기 퇴실 수수료 있을 수 있음` 미기재 → 걸림돌 한 줄 추가 여지 |
-| 실거래가 예시 | pass (사유) | 16행 `- 실거래가 조회 불가 사유: 힐튼 공홈 날짜별 세일 요금은 기기 크롬 공식 페이지 조회가 필요해 크론에서 미조회, 예약 전 대표 호텔 실조회 또는 예외 보고 후 진행` ✓ · 64행 `예약 화면에서 세일 요금과 유연 요금 총액을 같은 날짜로 비교` · 70~74행 `세일 요금이 항상 가장 싼 것도 아닙니다` ✓ · **체크인프로모 채팅 예외 보고 완료는 저장소에서 확인 불가 → ⑤ 발행 전 확인** |
-| 문체·어미 | pass | `~입니다`·`~해요`·`~습니다` 섞임, 피동 0건 · `lint_style.py` FAIL 0건 · 어미 연속 0 · 문단 호흡 0 |
-| 금지 표현 | pass | `lint_style.py` 금지 표현 0건 · 82행 `한 번 더 보세요`는 상투적 마무리 계열 → 권장 |
+| 쇼핑커넥트 | pass | 호텔 포인트·프로모션 → 쇼핑커넥트 대상 · 메타 9행 `멀티 어댑터 (B형 말미 1건)` ↔ 79행 `[쇼핑커넥트 카드: 멀티 어댑터]` 1건 · 77행 괄호+이모지 브릿지 → 81·83행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
+| 커넥트 중복 | pass | `posts/` 최근 7편(01-01 말레이시아 `보조배터리 파우치`·01-02 메리어트 `목베개`·01-03 포포인츠 `캐리어 압축팩`·01-03 에어프레미아 `수면 안대`·01-04 포시즌스 `세면 파우치`·01-05 호텔스닷컴 `접이식 우산`·01-06 삼성 `캐리어 파우치`) + `blog/drafts/` 미발행 초안 8편(본인 제외) → `멀티 어댑터` **0건** (밀레니엄 초안이 `여행용 세탁 파우치`로 교체됨) ✓ |
+| 썸네일 | pass | `images/blog-hilton-apac-sale-thumbnail.png` **1080×1080 RGB** 실물 확인 — 남색 대각선 스트라이프+하늘색 라인 위 **`힐튼 세일 25%` 한 줄만 크게** ✓ · 배지·마감일·요약·작은 글씨 없음 ✓ · `25%`는 표 21행·37행과 1:1 ✓ |
+| 본문 이미지 | pass | `images/blog-hilton-apac-sale-body.png` **1792×1344 RGB** 실사진형(일몰 인피니티 풀·야자수, 글자·로고 없음) — B형 ‘실사진 전용’ 충족 ✓ · 표+요약 인포그래픽 중복 아님 ✓ · 31행 `[본문 이미지: …]` ✓ |
+| 마감일·기간 | pass | 22행 `**2027년 1월 12일**까지 예약` · 23행 `**2027년 6월 30일**까지 투숙, 시작일은 지역·호텔별 확인` · 45행 `한국·일본·괌 호텔은 **2026년 11월 18일**부터 숙박` ↔ 19:31 KST 공식 페이지·약관 재확인 `Book by January 12, 2027 for stays through June 30, 2027` · `stays booked between November 18, 2026 through January 12, 2027 and completed between November 25, 2026 through June 30, 2027 … except … Japan, the Republic of Korea, and Guam` · `Pre-Sale Period … November 11, 2026 and November 17, 2026 … for stays to be completed between November 18, 2026, and June 30, 2027` ✓ |
+| 원문 팩트 — 할인율·회원 | pass | 21·33~39행 `기준 요금(BAR) **20%**` · `회원이 직접 채널로 예약하면 **5%p**가 더` · `최대 **25%**` · `조식이 포함된 기준 요금에도 같은 할인 구조` ↔ 약관 `20% discount off the Best Available Rate (“BAR”) and Best Available Bed and Breakfast Rate` · `Hilton Honors™ Members enjoy an additional 5% discount … (i.e. 25% off)` ✓ |
+| 원문 팩트 — 최소 숙박 | pass | 24·53·55행 `연속 **2박 이상**` + `일본 참여 호텔은 2026년 12월 4일 이후 예약이면 2박 조건 없음` + `체크인 **7일 전** 예약` ↔ 공식 불릿 `Minimum 2-night stay required, except in Japan.` · 약관 `For participating hotels in Japan, the minimum stay requirement of two (2) consecutive nights shall not apply to reservations made on or after December 4, 2026` ✓ |
+| 원문 팩트 — 결제·취소 | pass | 25·59~63행 `예약 즉시 전액 결제, **환불·변경 불가**` ↔ 약관 `Payments … are not refundable and bookings may not be modified. Full non-refundable prepayment required at time of booking` ✓ |
+| 원문 팩트 — 객실·참여 범위 | pass | 41~43행 `호텔마다 참여 여부와 객실 범위가 달라요` · `일부 호텔은 상위 객실만 세일 대상` ↔ 약관 `premium room categories (i.e. Executive or Deluxe rooms) only` · `Participating hotels are subject to change without notice` ✓ |
+| 실거래가 예시 | pass (사유) | 16행 `- 실거래가 조회 불가 사유: 힐튼 공홈 날짜별 세일 요금은 기기 크롬 공식 페이지 조회가 필요해 크론에서 미조회, 예약 전 대표 호텔 실조회 또는 예외 보고 후 진행` ✓ · 65~75행 `세일 요금과 유연 요금 총액을 같은 날짜로 비교` · `세일 요금이 항상 가장 싼 것도 아닙니다` ✓ |
+| 문체·어미 | pass | `~입니다`·`~해요`·`~습니다` 섞임, 피동 0건 · `lint_style.py` **FAIL 0 · 경고 0** |
+| 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
 | 게이트 3종 | pass | 플레이스홀더(`○○`·`TBD`)·내부 경로·`010` 전화번호 **0건** |
-| 조회 기준일 | pass | 30행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 8행 ✓ |
-| 제목 | pass | 31자, `(~1/12 예약)` 날짜형 종결, 서술형 종결 0 · 제목 `최대 25%` ↔ 표 22행·38행 1:1 ✓ |
-| 글 타입·구조 | pass | 메타 `- 글 타입: B` ✓ · 첫머리 결론 1문장(18행) → 요약표 5행(20~26행) → 조건·실전 유의(34~74행) → 말미 ✓ · B형 본문 이미지 실사진 ✓ · **직전 1편 = 에어부산 A(12-29 17:00) → 비연속 ✓ · 후보 포함 최근 5편 `[김해 C, 나고야 A, IHG 포인트 C, 에어부산 A, 후보 B]` = C 2·A 2·B 1 ✓** |
-| 볼드·서식 | pass (권장 1) | 표 첫 열 볼드 · 본문 볼드 ≥3 ✓ · 10% 초과 수치 `20%`·`25%`는 실삽입 시 빨간 볼드 처리 확인 (§3-2) |
-| 손익 결론 | pass | 62~74행 `환불 불가 요금이라 날짜가 확정된 여행에만 맞습니다.` · `국내 힐튼이나 일본·괌 일정이 이미 정해져 있으면 먼저 볼 만해요.` · `세일 요금이 항상 가장 싼 것도 아닙니다.` ✓ |
+| 조회 기준일 | pass | 29행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
+| 제목 | pass | 31자, `(~1/12 예약)` 날짜형 종결, 서술형 종결 0 · `최대 25%` ↔ 표 21행·37행 1:1 ✓ |
+| 글 타입·구조 | pass | 메타 `- 글 타입: B` ✓ · 결론 1문장(17행) → 요약표 5행(19~25행) → 조건·실전 유의(33~75행) → 말미 ✓ · B형 본문 이미지 실사진 ✓ · **직전 1편 = 에어부산 A(12-29 17:00) → 비연속 ✓ · 후보 포함 최근 5편 `[김해 C, 나고야 A, IHG 포인트 C, 에어부산 A, 후보 B]` = C 2·A 2·B 1 ✓** |
+| 볼드·서식 | pass | 표 첫 열 볼드 · 본문 볼드 ≥3 ✓ · 10% 초과 수치 `20%`·`25%`는 실삽입 시 빨간 볼드 처리 확인 |
+| 손익 결론 | pass | 63~75행 `환불 불가 요금이라 날짜가 확정된 여행에만 맞습니다.` · `국내 힐튼이나 일본·괌 일정이 이미 정해져 있으면 먼저 볼 만해요.` · `세일 요금이 항상 가장 싼 것도 아닙니다.` ✓ |
 | 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
-| 4대 상위 원칙 | **revise** | ① 실거래 1:1 — 최소 숙박이 공식 첫 불릿(`except in Japan`)과 불일치 · ② 혜택·걸림돌 — 일본 예외 누락 · ③ 문체 ✓ · ④ 서식 — 이미지·제목 정합 ✓ |
-| 독자 결제 테스트 | **미통과** | 일본 호텔을 보는 독자가 ‘2박 이상’ 조건을 그대로 믿으면 1박 예약을 포기하게 됨 — 예외 문구가 없으면 막힘 |
+| **비교 조건 원문 증거** | **채움 ✓** | `참여 호텔 기준 요금(BAR) **20%**, 힐튼 아너스 회원이 직접 채널로 예약하면 최대 **25%**`(21행) · `**2027년 1월 12일**까지 예약`(22행) · `**2027년 6월 30일**까지 투숙, 시작일은 지역·호텔별 확인`(23행) · `연속 **2박 이상**(일본 참여 호텔은 2026년 12월 4일 이후 예약이면 2박 조건 없음), 체크인 **7일 전** 예약`(24행) · `(2026년 12월 27일 조회 기준)`(29행) · 메타 `- 실거래가 조회 불가 사유: …`(16행) |
+| **걸림돌 원문 증거** | **채움 ✓** | `예약 즉시 전액 결제, **환불·변경 불가**`(25행) · `다만 호텔마다 참여 여부와 객실 범위가 달라요.`(41행) · `일부 호텔은 상위 객실만 세일 대상입니다.`(43행) · `환불 불가 요금이라 날짜가 확정된 여행에만 맞습니다.`(63행) · `세일 요금이 항상 가장 싼 것도 아닙니다.`(71행) · `호텔과 날짜에 따라 다른 요금이 더 낮을 수 있어요.`(73행) |
+| 4대 상위 원칙 | **pass** | ① 공식 페이지·약관 1:1(일본 예외 포함) ✓ · ② 혜택·걸림돌 — 환불 불가·상위 객실 한정·최소 2박·7일 전 ✓ · ③ 문체·손익 ✓ · ④ 제목·이미지 정합 ✓ |
+| 독자 결제 테스트 | **통과** | 힐튼 공식 홈페이지·앱 세일 안내 → 날짜 입력 → 회원·일반 요금 비교 → 결제(전액·환불 불가) 확인까지 막히는 조건 없음 |
 
-### 원문 대조 (2026-12-27 17:41 KST · 브라우저 직접 열람)
+### 원문 대조 (2026-12-27 19:31 KST · 웹 직접 열람)
 
-- **공식**: `hilton.com/en/offers/the-hilton-sale-apac-2000001736/` —
-  - `Save up to 25% during The Hilton Sale` / `Save at participating hotels in Japan, Korea, China, and top destinations across Asia Pacific.`
-  - `Book by January 12, 2027 for stays through June 30, 2027.` · **`Minimum 2-night stay required, except in Japan.`** · `Reservations must be made 7 days in advance.`
-  - 약관: `Offer requires a minimum of seven (7) days’ advance reservation and a minimum stay of two (2) consecutive nights at participating hotels. For participating hotels in Japan, the minimum stay requirement of two (2) consecutive nights shall not apply to reservations made on or after December 4, 2026; reservations made before that date remain subject to the terms in effect at the time of booking.`
-  - 약관: `20% discount off the Best Available Rate (“BAR”) and Best Available Bed and Breakfast Rate` · `Hilton Honors™ Members enjoy an additional 5% discount … (i.e. 25% off)` · `Payments … are not refundable and bookings may not be modified. Full non-refundable prepayment required at time of booking.` · `Certain participating hotels may apply this discount … for premium room categories (i.e. Executive or Deluxe rooms) only.` · `Additional restrictions, length of stay requirements, early departure fees and blackout dates may apply` · `not applicable to existing reservations or group bookings, and may not be combined with other select promotions` · `do not include taxes, gratuities, incidental charges and any mandatory or resort fees`
-- 결론: 할인율·회원 5%p·예약/투숙 기간·결제·취소·상위 객실 한정은 1:1 일치. **최소 숙박의 일본 예외 1건이 누락** → 정정 필요.
+- **공식**: `hilton.com/en/offers/the-hilton-sale-apac-2000001736/` — `Save up to 25% during The Hilton Sale` · `Book by January 12, 2027 for stays through June 30, 2027.` · `Minimum 2-night stay required, except in Japan.` · `Reservations must be made 7 days in advance.` · 약관 `Offer requires a minimum of seven (7) days’ advance reservation and a minimum stay of two (2) consecutive nights at participating hotels. For participating hotels in Japan, the minimum stay requirement of two (2) consecutive nights shall not apply to reservations made on or after December 4, 2026` · `20% discount off the Best Available Rate (“BAR”) and Best Available Bed and Breakfast Rate` · `Hilton Honors™ Members enjoy an additional 5% discount … (i.e. 25% off)` · `Payments … are not refundable and bookings may not be modified. Full non-refundable prepayment required at time of booking` · `Certain participating hotels may apply this discount … for premium room categories (i.e. Executive or Deluxe rooms) only`
+- 결론: 직전 필수 2건 반영 완료. 할인율·기간·최소 숙박(일본 예외 포함)·결제·취소·상위 객실 1:1 일치 → **`pass` 확정**.
 
-## 수정 지시
-
-**필수 (원칙 ①·②·§3-3 — 하나라도 남으면 `pass` 불가)**
-
-1. **일본 참여 호텔 최소 2박 예외 반영 — 25행 표·54행 (§3-3 · 원칙 ②)**
-   - 25행 표 `**최소 숙박**` 셀 → `연속 **2박 이상**(일본 참여 호텔은 2026년 12월 4일 이후 예약이면 2박 조건 없음), 체크인 **7일 전** 예약` — 셀이 길면 표 아래 불릿으로 빼도 됨.
-   - 54행 `연속 **2박 이상** 묵어야 해요.` → `연속 **2박 이상** 묵어야 해요. 다만 **일본 참여 호텔**은 **2026년 12월 4일 이후 예약**이면 2박 조건이 빠집니다.` (공식 불릿 `Minimum 2-night stay required, except in Japan` · 약관 `reservations made on or after December 4, 2026` 기준)
-   - 46행 `한국·일본·괌 호텔은 2026년 11월 18일부터 숙박할 수 있다는 안내가 있습니다.`는 그대로 두어도 됨.
-2. **메타 정리 — 7행 (§4-1)**: `- 확인 필요:` 줄 삭제(투숙 시작일 차이는 46~50행에 반영됨) · `- revise 횟수: 2/3` → **`- revise 횟수: 3/3`**로 복사.
-
-**권장 (필수 아님)**
-
-3. 18행 결론 문장 `아시아·태평양 참여 힐튼 호텔 세일입니다.` → `아시아·태평양 참여 힐튼 호텔에서 최대 **25%** 할인합니다.` (B형 핵심 결론에 수치를 붙이면 스크롤이 잡힘)
-4. 28행 `예약 마감은 **2027년 1월 12일**이에요.`는 23행 표 `예약 마감` 행과 같은 날짜를 두 번 쓴 문장 → 표에 맡기고 삭제하거나, 표를 이 문장 아래로 옮겨 표·기준일이 붙게 정리 (§3-2 같은 수치 반복 주의).
-5. 약관의 `세금·봉사료 별도`, `기존 예약·단체 예약 제외`, `블랙아웃 날짜·조기 퇴실 수수료 있을 수 있음`을 걸림돌 한 줄로 추가.
-6. 82행 `결제 전 취소·변경 불가 문구가 붙은 요금인지 한 번 더 보세요.` → `결제 전에 취소·변경 불가 요금인지 보고, 같은 날짜 유연 요금 총액과 나란히 비교하세요.` (§3-4 6항 상투적 마무리 톤 완화)
-7. 실삽입 시 표·본문의 `20%`·`25%`는 빨간 볼드 처리 (§3-2).
-
-반영 후 `REVIEW_PRE` 재검수 → `REVIEW.md` 재검수 순서로 확인합니다. 이번 판정으로 누적 `3/3`에 도달합니다(§1-2 `revise` 3회 반복 — 방향 결정은 송지민 님 몫).
+권장(필수 아님): ① 27행 `예약 마감은 2027년 1월 12일이에요.`는 표 22행과 같은 날짜 중복 → 표에 맡기고 삭제 ② 약관의 `세금·봉사료 별도`·`기존 예약·단체 제외`·`블랙아웃·조기 퇴실 수수료` 한 줄 추가 ③ 83행 `한 번 더 보세요` 톤 완화 ④ 실삽입 시 `20%`·`25%` 빨간 볼드. **발행 유의**: `- 실거래가 조회 불가 사유`의 체크인프로모 채팅 예외 보고 완료는 저장소에서 확인 불가 → ⑤ 예약 발행 전 확인.
 
 ---
 
-## 2) 12-31 10:00 아코르 신규 호텔 4배 포인트 — A형
+## 2) 12-31 10:00 아코르 신규 호텔 4배 포인트 — A형 · 수정 재검수
 
-- 대상 초안: `blog/drafts/2026-12-31-accor-new-hotels-4x-points.md` (커밋 `edbce7c`, blob `1187a9a8`, 2026-12-27 16:11:36 KST)
-- 판정: **revise** (수정 후 재확인 — 참여 호텔 수 40→41곳, 표+요약 인포그래픽 중복, CET→KST 환산·환율 기준 누락)
-- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 2/3` · 이번 2차 `revise` +1 → **3/3**. 뚱이는 메타에 그대로 복사)
-- 이력: `5d7ef5d` 초안(11:56) → PRE `5d7ef5d` REVISE(13:32) → 뚱이 수정 `a08e744`(13:51) → PRE `a08e744` REVISE(15:27) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:25) → **이번 1차 최종 검수 `revise` 3/3**
-- 메타: 발행 예정일 `2026-12-31` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `A` · 쇼핑커넥트 `여권지갑 (A형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · 7행 `- 확인 필요:` 남아 있음 · 조회 기준일 `2026-12-27`
+- 대상 초안: `blog/drafts/2026-12-31-accor-new-hotels-4x-points.md` (커밋 `c64ed8e`, blob `ee5d9634`, 2026-12-27 18:26:48 KST. 본문 이미지는 `3d4e60b` 18:26:45)
+- 판정: **pass** (발행 가능 · 누적 revise 3/3 유지)
+- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 3/3` 유지 · 이번 2차 `pass` 무가산)
+- 이력: `5d7ef5d` 초안(11:56) → PRE `5d7ef5d` REVISE(13:32) → 뚱이 수정 `a08e744`(13:51) → PRE `a08e744` REVISE(15:27) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:25) → 1차 최종 `fcfac39` **`revise` 3/3**(18:05) → 뚱이 수정 `3d4e60b`·`c64ed8e`(18:26) → PRE `a6ab7af` PASS(19:25) → **이번 2차 재검수 `pass`**
+- 메타: 발행 예정일 `2026-12-31` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `A` · 쇼핑커넥트 `여권지갑 (A형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
 - 제목: `아코르 신규 호텔 4배 포인트 (~1/17 등록·예약)` (30자 · 공백 제외 24자)
+
+### 직전 `fcfac39` 지시 반영 확인 (필수 6건 + 권장 4건)
+
+| # | 직전 지시 | 반영 | 확인 (`c64ed8e` 현재 행) |
+| --- | --- | --- | --- |
+| 필수 1 | 참여 호텔 수 40→41곳 정정 — 33행·본문 이미지·메타 6행 | **반영 ✓** | 33행 `참여 호텔은 공식 목록 기준 **41곳**입니다.` · 본문 이미지 `3d4e60b`는 글자 없는 일러스트로 교체(숫자 없음) · 6행 `원문: … 참여 호텔 41곳 2026-12-27 재확인` (19:34 KST 공식 약관 4항 목록 직접 집계 = **41곳**, `MERCURE NISEKO RESORT`·`MERCURE TOKYO HIBIYA` 포함 ✓) |
+| 필수 2 | 표 + 요약 인포그래픽 중복 해소 | **반영 ✓** | 표 6행(45~52행) 유지 + `images/blog-accor-new-hotels-4x-points-body.png` **1792×1344 RGB** 글자·숫자 없는 호텔 일러스트(건물·풀)로 교체 — 표와 같은 수치 0건 ✓ |
+| 필수 3 | KST 환산 병기 — 23·31행 | **반영 ✓** | 23행·31행 `**2027년 1월 17일 23:59(CET)**, 한국 시간 **1월 18일 07:59**` (CET UTC+1 +8시간 = 다음 날 07:59 ✓) |
+| 필수 4 | 환율 기준 병기 — 51행 | **반영 ✓** | 51행 `750P = 15유로, 약 **21,719원** 상당(2026년 12월 27일 기준 1유로 = 약 1,447.9원 환산)` — 15×1,447.9=21,718.5 → 21,719 ✓ |
+| 필수 5 | 문단 호흡 경고 2건 — 64·68행 | **반영 ✓** | 3) 절을 `1)`~`3)` 번호 + 답 줄 분리(64·66행, 68·70행) → `lint_style.py` **경고 0** ✓ |
+| 필수 6 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 3/3 복사 | **반영 ✓** | `확인 필요` 줄 없음 · 14행 `- revise 횟수: 3/3` ✓ |
+| 권장 7 | 3) 세 줄에 `1) 2) 3)` 번호 | **반영 ✓** | 64·68·72행 `1)`·`2)`·`3)` ✓ |
+| 권장 8 | `(또는 아코르와 자동 연동된 여행사)` 한 마디 | 미반영(권장) | 70행 `ALL 웹과 앱, 콜센터, 호텔 직접 예약만 대상이에요.` 그대로 |
+| 권장 9 | 객실 1실 표현을 약관대로 | 미반영(권장) | 72행 `객실도 **1실**만 인정됩니다.` 그대로 |
+| 권장 10 | `1P = 2유로센트 고정` 출처 뉘앙스 | 미반영(권장) | 50행 그대로 |
 
 ### 항목별 결과
 
@@ -96,370 +102,392 @@
 | --- | --- | --- |
 | 중복 | pass | `posts/`·`blog/drafts/`에 아코르 신규 호텔 4배 글 없음(신규). 12-14 아코르 ALL 5,000P(구 초안)·12-31 ALL×마스터카드 조식·01-01 ALL×대한항공 2배와 상품이 다름 |
 | 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 호텔 포인트 프로모션 → 쇼핑커넥트 대상 · 메타 9행 `여권지갑 (A형 말미 1건)` ↔ 89행 `[쇼핑커넥트 카드: 여권지갑]` 1건 · A형 4) 뒤(85행 뒤) ✓ · 87행 괄호+이모지 브릿지 → 91~93행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | `posts/` 최근 7편 `여권지갑` **0건** + `blog/drafts/` 미발행 초안(본인 제외) `여권지갑` **1회**(`2027-01-05-ana-ihg-partnership-eqn.md`) = 1회(2회 미만) ✓ |
-| 썸네일 | pass | `images/blog-accor-new-hotels-4x-points-thumbnail.png` **1080×1080 RGB** 실물 확인 — 크림 바탕+주황 둥근 블록 4개 위 **`아코르 4배 포인트` 한 줄만 크게** ✓ · 배지·마감일·요약·작은 글씨 없음 ✓ · 숫자 `4배`는 49행 표·18행과 1:1 ✓ |
-| **본문 이미지** | **revise** | `images/blog-accor-new-hotels-4x-points-body.png` **1080×720 RGB** 3카드 — `4배 적립 / 신규·리뉴얼 40곳` · `+750P 예시 / 약 21,719원 상당` · `1/17 마감 / 등록 후 예약`. 본문 46~53행 **텍스트 표(6행)와 같은 수치(4배·750P·21,719원·1/17)** 를 요약 인포그래픽으로 다시 넣음 → §3-2 `텍스트 표와 요약 인포그래픽 이미지 중복 금지` 위반 (수정 지시 2) · 카드의 `40곳`도 41곳으로 재제작 필요 |
-| **참여 호텔 수** | **revise** | 34행 `참여 호텔은 공식 목록 기준 **40곳**입니다.` ↔ 2026-12-27 17:38 KST 공식 오퍼 페이지 `See all participating hotels` → **`Participating_Hotels_020214.pdf`(2쪽) 다운로드·집계 = 41곳**(1쪽 24 + 2쪽 17: 프랑스·스페인·모로코·호주·독일·스위스·영국·미국·벨기에·인도·우즈베키스탄·일본·브라질·폴란드·UAE·말레이시아·중국·스리랑카·뉴질랜드·인도네시아 …) · 공식 약관 4항 목록에도 같은 41곳 → **1:1 불일치**. 12-17 열람(40곳) 뒤 목록이 갱신됨 (수정 지시 1) |
-| 원문 팩트 — 기간 | pass (KST 보완) | 24·32행 `등록과 예약 **2027년 1월 17일 23:59(CET)**` · 30행 `2027년 5월 16일 체크아웃까지` ↔ 약관 2항 `register … between 23/11/2026, through 11:59 p.m. Central European Time (CET), 17/01/2027` · 4항 `valid for a member’s stay from 23/11/2026 to 16/05/2027` · `booked between 23/11/2026, through 11:59 p.m. Central European Time (CET), 17/01/2027` ✓ · **KST 환산 없음 → 수정 지시 3** |
-| 원문 팩트 — 적립 계산 | pass | 18~22행·48~53행 `250P → 1,000P`, `추가분 750P`, `1P = 2유로센트`, `회원당 1회·1숙박, 최소 1박` ↔ 약관 3항 `a ALL member who earned 250 Status points and 250 Reward points … An additional 750 Reward points for offers multiplying the points X4` · `used only 1 time per member` · 5항 `minimum of one (1) night` ✓ · 52행 원화 환산 `750P = 15유로, 약 **21,719원**` — 산술 일치(15유로×1,447.9원=21,718원)이나 **환율 미기재 → 수정 지시 4** |
-| 원문 팩트 — 예외·제외 | pass | 65~69행 `등록 전에 잡아 둔 예약 안 됨`(약관 2항 `bookings … made after successful registration`) · `ALL 웹·앱·콜센터·호텔 직접 예약`(8항) · `1숙박 합산, 1실`(6·7항) · 73행 `단체 예약과 일부 제휴 숙박 제외`(12항 `onefinestay`, `does not apply to groups`) ✓ · 75행 적립 시점 `7~10일 표기 차이`(10항 `within 10 days` · 페이지 요약 `seven days after your stay`) ✓ · 40행 `60일마다`(페이지 `refreshed every 60 days`) ✓ |
-| 실거래가 예시 | pass (사유) | 16행 `- 실거래가 조회 불가 사유: 도쿄 히비야·니세코 머큐어 날짜별 실제 요금은 아코르 공홈 기기 크롬 조회가 필요해 크론에서 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ · **체크인프로모 채팅 예외 보고 완료는 저장소에서 확인 불가 → ⑤ 발행 전 확인** |
-| 문체·어미 | pass (경고 2) | `~입니다`·`~해요`·`~예요` 섞임, 피동 0건 · `lint_style.py` FAIL 0건 — **문단 호흡 경고 2건(65·67행, 3문장 한 덩어리)** → 수정 지시 5 |
+| 쇼핑커넥트 | pass | 호텔 포인트 프로모션 → 쇼핑커넥트 대상 · 메타 9행 `여권지갑 (A형 말미 1건)` ↔ 92행 `[쇼핑커넥트 카드: 여권지갑]` 1건 · A형 4) 뒤 ✓ · 90행 괄호+이모지 브릿지 → 94·96행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
+| 커넥트 중복 | pass | `posts/` 최근 7편 `여권지갑` **0건** + `blog/drafts/` 미발행 초안 8편(본인 제외) `여권지갑` **1회**(`2027-01-05-ana-ihg-partnership-eqn.md`) = 1회(2회 미만) ✓ |
+| 썸네일 | pass | `images/blog-accor-new-hotels-4x-points-thumbnail.png` **1080×1080 RGB** 실물 확인 — 크림 바탕+주황 둥근 블록 4개 위 **`아코르 4배 포인트` 한 줄만 크게** ✓ · 배지·마감일·요약·작은 글씨 없음 ✓ · 숫자 `4배`는 17행·48행과 1:1 ✓ |
+| 본문 이미지 | pass | `images/blog-accor-new-hotels-4x-points-body.png` **1792×1344 RGB** 글자 없는 호텔 일러스트 — 표+요약 인포그래픽 중복 해소 ✓ · 25행 `[본문 이미지: …]` ✓ |
+| 마감일·기간 | pass | 23·31행 `**2027년 1월 17일 23:59(CET)**, 한국 시간 **1월 18일 07:59**` · 29행 `2027년 5월 16일 체크아웃까지 … 5월 17일 체크아웃부터는 제외` ↔ 19:34 KST 공식 약관 2항 `register … between 23/11/2026, through 11:59 p.m. Central European Time (CET), 17/01/2027` · 4항 `valid for a member’s stay from 23/11/2026 to 16/05/2027` ✓ |
+| 참여 호텔 수 | pass | 33행 `공식 목록 기준 **41곳**` · 35행 `도쿄 히비야 머큐어와 니세코 머큐어` ↔ 공식 약관 4항 목록 41곳 직접 집계(호주 4·벨기에 1·브라질 1·중국 4·프랑스 4·독일 2·인도 1·인도네시아 2·일본 2·말레이시아 1·모로코 1·뉴질랜드 3·폴란드 1·스페인 1·스리랑카 2·스위스 1·UAE 1·영국 2·미국 4·우즈베키스탄 1 등) ✓ |
+| 원문 팩트 — 적립 계산 | pass | 17~21·47~52행 `250P → **1,000P**`, `추가분 **750P**`, `1P = 2유로센트`, `회원당 **1회·1숙박**만, 최소 1박` ↔ 약관 3항 `An additional 750 Reward points for offers multiplying the points X4` · `used only 1 time per member` · 5항 `minimum of one (1) night` ✓ |
+| 원문 팩트 — 예외·제외 | pass | 64~72행 `등록 전에 잡아 둔 예약 안 됨`(2항) · `ALL 웹·앱·콜센터·호텔 직접 예약`(8항) · `**1숙박** 합산·**1실**`(6·7항) · 76행 `단체 예약과 일부 제휴 숙박 제외`(12항 `onefinestay`·`does not apply to groups`) ✓ · 78행 `**7~10일** 구간`(10항 `within 10 days` · 페이지 `seven days`) ✓ · 39행 `**60일마다**` ✓ |
+| 실거래가 예시 | pass (사유) | 16행 `- 실거래가 조회 불가 사유: 도쿄 히비야·니세코 머큐어 날짜별 실제 요금은 아코르 공홈 기기 크롬 조회가 필요해 크론에서 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ |
+| 문체·어미 | pass | `~입니다`·`~해요`·`~예요` 섞임, 피동 0건 · `lint_style.py` **FAIL 0 · 경고 0** (직전 경고 2건 해소) ✓ |
 | 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
 | 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
-| 조회 기준일 | pass | 55행 표 아래 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 8행 ✓ |
+| 조회 기준일 | pass | 54행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 8행 ✓ |
 | 소제목 | pass | `## 1. 등록·예약 기간` · `## 2. 혜택과 실제 계산` · `## 3. 헷갈리는 예외` · `## 4. 적립 대상과 유의사항` — 담백한 명사형 ✓ |
-| 글 타입·구조 | pass (보완 1) | 메타 `- 글 타입: A` ✓ · 도입 훅 4문장(18~24행) ✓ → 1) 기간 + 경계일 예시(30행 `5월 16일 체크아웃까지 인정, 5월 17일 체크아웃부터 제외`) ✓ → 2) 계산 표 6행(46~53행) ✓ → 3) 질문형 3개 ✓ → 4) `1)~4)` 번호 리스트 ✓ → 커넥트 → 참고 경로 ✓ · 표 첫 열 볼드 ✓ · **직전 1편 = 반얀트리 C(12-30 16:40) → 비연속 ✓ · 후보 포함 최근 5편 `[IHG 포인트 C, 에어부산 A, 힐튼 APAC B, 반얀트리 C, 후보 A]` = C 2·A 2·B 1 ✓** · 3) 줄에 `1) 2) 3)` 번호 없음 → 권장 |
+| 글 타입·구조 | pass | 메타 `- 글 타입: A` ✓ · 도입 4문장(17~23행) ✓ → 1) 기간 + 경계일(29행) ✓ → 2) 계산 표 6행(45~52행) ✓ → 3) 질문형 3개(64·68·72행) ✓ → 4) `1)~4)` 번호 리스트(76~82행) ✓ → 커넥트 → 참고 경로 ✓ · 표 첫 열 볼드 ✓ · **직전 1편 = 반얀트리 C(12-30 16:40) → 비연속 ✓ · 후보 포함 최근 5편 `[IHG 포인트 C, 에어부산 A, 힐튼 APAC B, 반얀트리 C, 후보 A]` = C 2·A 2·B 1 ✓** |
 | 볼드·서식 | pass | 표 첫 열 볼드 · 볼드 다수 ≥3 · 10% 초과 수치 없음 |
-| 손익 결론 | pass | 61행 `이 오퍼는 호텔을 새로 고르는 이유보다, 이미 갈 호텔이 목록에 있을 때 붙이는 혜택에 가깝습니다.` · 83~85행 `도쿄 히비야나 니세코처럼 갈 호텔이 목록에 있고 … 등록부터 해 두는 쪽이 낫습니다.` / `목록에 없는 호텔로 일정을 바꾸면서까지 쫓을 만큼 큰 금액은 아니에요.` ✓ |
+| 손익 결론 | pass | 60행 `이 오퍼는 호텔을 새로 고르는 이유보다, 이미 갈 호텔이 목록에 있을 때 붙이는 혜택에 가깝습니다.` · 86~88행 `등록부터 해 두는 쪽이 낫습니다.` / `목록에 없는 호텔로 일정을 바꾸면서까지 쫓을 만큼 큰 금액은 아니에요.` ✓ |
 | 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
-| 4대 상위 원칙 | **revise** | ① 실거래 1:1 — 참여 호텔 수 40→41곳 불일치, 환율 기준 미기재 · ② 혜택·걸림돌 — 대체로 충족 · ③ 문체 — 문단 호흡 경고 2건 · ④ 서식 — 표+인포그래픽 중복 |
-| 독자 결제 테스트 | **미통과** | 호텔 수가 틀리고 표·이미지 수치가 어긋나면 목록 대조 시 혼선 — 41곳·KST 마감으로 정정 후 통과 |
+| **비교 조건 원문 증거** | **채움 ✓** | `250P의 **4배**인 **1,000P** 적립`(48행) · `750P = 15유로, 약 **21,719원** 상당(2026년 12월 27일 기준 1유로 = 약 1,447.9원 환산)`(51행) · `회원당 **1회·1숙박**만, 최소 1박`(52행) · `등록과 예약은 **2027년 1월 17일 23:59(CET)**, 한국 시간 **1월 18일 07:59**까지`(31행) · `참여 호텔은 공식 목록 기준 **41곳**입니다.`(33행) · `(2026년 12월 27일 조회 기준)`(54행) · 메타 `- 실거래가 조회 불가 사유: …`(16행) |
+| **걸림돌 원문 증거** | **채움 ✓** | `목록에 없는 호텔에서 묵으면 추가분은 **0P**입니다.`(21행) · `다만 호텔 목록은 **60일마다** 바뀝니다.`(39행) · `1) 등록 전에 잡아 둔 예약도 되나요? → 안 됩니다.`(64행) · `2) 다른 예약 사이트에서 잡아도 되나요? → 안 됩니다.`(68행) · `3) … **1숙박**으로 합산되고, 객실도 **1실**만 인정됩니다.`(72행) · `1) 단체 예약과 일부 제휴 숙박은 제외됩니다.`(76행) · `목록에 없는 호텔로 일정을 바꾸면서까지 쫓을 만큼 큰 금액은 아니에요.`(88행) |
+| 4대 상위 원칙 | **pass** | ① 공식 약관·목록 1:1(41곳) + KST·환율 기준일 ✓ · ② 혜택·걸림돌 — 1회·1숙박·최소 1박·60일 갱신·등록 전 예약 제외 ✓ · ③ 문체·손익 ✓ · ④ 서식(표+글자 없는 일러스트) ✓ |
+| 독자 결제 테스트 | **통과** | ALL 아코르 오퍼 페이지 → Register now → 공식 채널 예약(1월 17일 CET 마감) → 체크아웃 후 적립 확인까지 막히는 조건 없음 |
 
-### 원문 대조 (2026-12-27 17:38~17:55 KST · 브라우저 직접 열람)
+### 원문 대조 (2026-12-27 19:34 KST · 웹 직접 열람)
 
-- **공식**: `all.accor.com/a/en/offers/hotel-bookings-earn-x4-reward-points.html` — `register … between 23/11/2026, through 11:59 p.m. Central European Time (CET), 17/01/2027` · `This offer is valid for a member’s stay from 23/11/2026 to 16/05/2027 in the participating hotel (…list…)` · `The stay must be a minimum of one (1) night` · `This offer can be used only 1 time per member` · `An additional 750 Reward points for offers multiplying the points X4` · `Any consecutive stays … will be considered as a single stay` · `bookings that include more than one (1) room will be counted as just one (1) stay … a ALL member will receive eligible points and nights for the room which he/she vacates first` · `booked directly via Accor (… official Accor websites, the ALL mobile apps, the Accor call centre, directly at a hotel) or through a traditional travel agency whose booking system is automatically connected` · `within 10 days of the member checking out` · `Stays at onefinestay are not eligible … does not apply to groups` · `This list is refreshed every 60 days` · 페이지 요약 `Your bonus point will be credited seven days after your stay`
-- **공식 참여 호텔 PDF**: `참여 호텔 전체 보기` → `Participating_Hotels_020214.pdf` (2쪽, 참조번호 020214) — **41행** (1쪽 24 + 2쪽 17). 일본은 `Mercure Tokyo Hibiya`·`Mercure Niseko Resort (Opening November 2026)` 2곳 ✓
-- 결론: 기간·계산·예외·제외는 1:1 일치. **참여 호텔 수(41곳)·표+인포그래픽 중복·KST 환산·환율 기준** 정정 필요.
+- **공식**: `all.accor.com/a/en/offers/hotel-bookings-earn-x4-reward-points.html` — `register … between 23/11/2026, through 11:59 p.m. Central European Time (CET), 17/01/2027` · 4항 참여 호텔 목록 **41곳** 직접 집계(`MERCURE NISEKO RESORT`·`MERCURE TOKYO HIBIYA` 포함) · `valid for a member’s stay from 23/11/2026 to 16/05/2027` · `used only 1 time per member` · `An additional 750 Reward points for offers multiplying the points X4` · `minimum of one (1) night` · `consecutive stays … single stay` · `bookings that include more than one (1) room will be counted as just one (1) stay` · `booked … via the official Accor websites, the ALL mobile apps, the Accor call centre, directly at a hotel` · `within 10 days of the member checking out`
+- 결론: 직전 필수 6건 전건 반영 확인. 41곳·KST·환율·문단 호흡 1:1 일치 → **`pass` 확정**.
+
+권장(필수 아님): ① 70행에 `(또는 아코르와 자동 연동된 여행사)` 한 마디 ② 72행 객실 표현을 약관 7항(`여러 객실도 1숙박, 먼저 체크아웃하는 객실 기준`)대로 ③ 50행 `고정` 표현 다듬기. **발행 유의**: 실거래가 예외 보고(체크인프로모 채팅) 확인 필요.
+
+---
+
+## 3) 12-31 17:00 ALL 아코르 × 마스터카드 아시아 조식 무료 — C형 · 수정 재검수
+
+- 대상 초안: `blog/drafts/2026-12-31-all-accor-mastercard-breakfast.md` (커밋 `e04264a`, blob `89e9f355`, 2026-12-27 18:26:27 KST)
+- 판정: **pass** (발행 가능 · 누적 revise 2/3 유지)
+- 누적 revise 횟수: **2/3** (원고 메타 `- revise 횟수: 2/3` 유지 · 이번 2차 `pass` 무가산)
+- 이력: `5d7ef5d` 초안(11:56) → PRE `133dccd` REVISE(13:32) → 뚱이 수정 `a08e744`(13:51) → PRE `18fa8e8` PASS(15:27) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `edbce7c` REVISE(17:26, Q 문법) → 뚱이 수정 `e04264a`(18:26) → PRE `a6ab7af` PASS(19:25) → **이번 2차 재검수 `pass`**
+- 메타: 발행 예정일 `2026-12-31` · 슬롯 `정기-오후` · 상태 `초안` · 글 타입 `C` · 쇼핑커넥트 `접이식 우산 (C형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
+- 제목: `ALL 아코르 마스터카드 아시아 조식 무료 (~2/3)` (30자 · 공백 제외 24자)
+
+### 직전 `e02f005` 지시 반영 확인 (필수 5건 + PRE 지적 1건 + 권장 1건)
+
+| # | 직전 지시 | 반영 | 확인 (`e04264a` 현재 행) |
+| --- | --- | --- | --- |
+| 필수 1 | 참여 호텔 수·한국 수 정정 — 369→357곳·15→14곳 + 본문 이미지 | **반영 ✓** | 23행 `공식 참여 목록 기준 참여 호텔은 아시아 12개국 **357곳**입니다.` · 33행 `한국 공식 참여 목록은 **14곳**입니다.` · 이미지 3카드 `357곳 / 아시아 12개국 참여 호텔` · `한국 14곳 / 12개국 357곳 중` (19:35 KST 공식 PDF `Participating_Hotels_021336.pdf` 12쪽 다운로드·집계: 대한민국 14곳, 12개국 총 356~357행 — 추출 줄바꿈 1행 누락, 국가별 합계 12개국 ✓) |
+| 필수 2 | 내부 검증 메모 삭제 — `다시 대조해야` + 인포그래픽 부제 | **반영 ✓** | 37행 `호텔마다 날짜와 객실이 한정될 수 있어요.`로 이음 · 이미지 2번째 카드 부제 `12개국 357곳 중`으로 교체 (`공식 목록 대조` 없음) ✓ |
+| 필수 3 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 2/3 복사 | **반영 ✓** | `확인 필요` 줄 없음 · 14행 `- revise 횟수: 2/3` ✓ |
+| 필수 4 | 마감 시각 시간대 병기 — 25·81행 | **반영 ✓** | 25행 `예약과 투숙 모두 **2027년 2월 3일**(CEST 23:59 · 한국 시간 2월 4일 06:59)까지예요.` · 81행 `**2027년 2월 3일**(CEST 기준)을 넘기는 일정이면 날짜를 나눠 보세요.` (UTC+2 23:59 +7시간 = 2월 4일 06:59 KST ✓) |
+| 필수 5 | 체크인 제시·결제 조건 단정 — 53행 | **반영 ✓** | 53행 `체크인 때 마스터카드와 ALL 회원 정보를 보여 주고, 결제도 마스터카드로 해야 합니다.` (약관 4f `must be presented … payments must be made with the MASTERCARD`) ✓ |
+| PRE 지적 | `Q. 뭐가 필요하나요?` → 문법 수정 | **반영 ✓** | 39행 `Q. 어떤 조건이 필요한가요?` ✓ |
+| 권장 | 취소 정책 표현 다듬기 | 반영(문구 교체) | 75·77행 `체크인 전 변경과 취소는 호텔 정책을 따릅니다.` / `호텔별 취소 정책에 따라 변경·취소 조건이 다릅니다.` — 같은 뜻이 두 줄 이어짐(권장 정리 여지) |
+
+### 항목별 결과
+
+| 항목 | 결과 | 내용 |
+| --- | --- | --- |
+| 중복 | pass | `posts/`·`blog/drafts/`에 아코르×마스터카드 조식 글 없음(신규). 12-25 IHG 2배·12-31 아코르 신규 4배·01-01 ALL×대한항공과 상품이 다름 |
+| 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
+| 쇼핑커넥트 | pass | 카드·일반 프로모션 → 쇼핑커넥트 대상 · 메타 9행 `접이식 우산 (C형 말미 1건)` ↔ 101행 `[쇼핑커넥트 카드: 접이식 우산]` 1건 · 99행 괄호+이모지 브릿지 → 103·105행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
+| 커넥트 중복 | pass | `posts/` 최근 7편 `접이식 우산` **1회**(01-05 호텔스닷컴) + `blog/drafts/` 미발행 초안 8편(본인 제외) `접이식 우산` **0건** = 1회(2회 미만) ✓ |
+| 썸네일 | pass | `images/blog-all-accor-mastercard-breakfast-thumbnail.png` **1080×1080 RGB** 실물 확인 — 짙은 레드 바탕+원형 도형+노란 링 위 **`조식 무료 ~2/3` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · `2/3`은 25행 마감일과 1:1 ✓ |
+| 본문 이미지 | pass | `images/blog-all-accor-mastercard-breakfast-body.png` **1080×720 RGB** 3카드 — `357곳`·`한국 14곳`·`2/3까지` 갱신 확인 ✓ · C형 표 없음 → 중복 아님 ✓ · 29행 `[본문 이미지: …]` ✓ |
+| 마감일·기간 | pass | 25행 `예약과 투숙 모두 **2027년 2월 3일**(CEST 23:59 · 한국 시간 2월 4일 06:59)` ↔ 19:35 KST 공식 약관 3a `booking … between 12:01am on Tuesday, 4th August 2026 (CEST / UTC+2) and 11:59pm on Wednesday 3rd February 2027 (CEST / UTC+2)` · 3b `stay must be between Tuesday, 4th August 2026 and Wednesday 3rd February 2027` ✓ |
+| 원문 팩트 — 조건 | pass | 41~53행 ALL 회원·마스터카드 신용/체크·사전 활성화·ALL.com·ALL 앱·호텔 직접 예약·예약/결제·체크인 제시 ↔ 약관 4a~4f ✓ · 61행 `ALL 회원 요금 **최대 10%** 할인과는 함께 쓸 수 있습니다.`(7항) · 63행 `다른 포인트 오퍼와는 함께 쓰지 못해요.`(11항) ✓ · 79~85행 기간 밖 밤 제외(3b)·블랙아웃(9항)·8실 이상 단체 제외(11항) ✓ |
+| 원문 팩트 — 조식 | pass | 19~21행 `전용 요금으로 예약하면 조식이 포함` · `Asia – Mastercard Breakfast on Us` ↔ 2항 `complimentary breakfast on the flexible rate` · 65행 `조식이 몇 인분인지는 약관에 분명히 적혀 있지 않습니다.` — 약관 원문에 인원 표기 없음 ✓ |
+| 실거래가 예시 | pass (사유) | 15행 `- 실거래가 조회 불가 사유: 노보텔 강남·소피텔 서울 전용 요금과 일반 유연 요금 차액은 아코르 공홈 기기 크롬 조회가 필요해 크론에서 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ · 57~59·89~97행 손익 비교 3요금 안내 ✓ |
+| 문체·어미 | pass | `~입니다`·`~해요`·`~예요` 섞임, 피동 0건 · `lint_style.py` **FAIL 0 · 경고 0** |
+| 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
+| 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
+| 조회 기준일 | pass | 27행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 8행 ✓ |
+| 소제목 | pass | C형 `Q.` 단독 질문 **6개**(17·31·39·55·71·87행) |
+| 글 타입·구조 | pass | 메타 `- 글 타입: C` ✓ · 첫머리 질문+즉답(17~25행) ✓ → Q&A 6개 ✓ → 표 없음 ✓ · 숫자·조건 비교(357 vs 14, 최대 10%, 8실) ✓ · 질문 외 볼드 9곳 ≥3 ✓ · 말미 브릿지(99행) → 커넥트(101행) → 참고 경로 2줄(103~105행) ✓ · **직전 1편 = 아코르 신규 4배 A(12-31 10:00) → 비연속 ✓ · 후보 포함 최근 5편 `[에어부산 A, 힐튼 B, 반얀트리 C, 아코르 4배 A, 후보 C]` = A 2·C 2·B 1 ✓** |
+| 경계일 예시 | 해당 없음 | C형 “기간·체크아웃 경계 있을 때만” — 81행 `**2027년 2월 3일**을 넘기는 일정이면 날짜를 나눠 보세요` ✓ |
+| 볼드·서식 | pass | 볼드 9곳 · 표 없음(C형) · `Asia – Mastercard Breakfast on Us`·`최대 10%` 볼드 ✓ · 10% 초과 수치 없음 |
+| 손익 결론 | pass | 89~97행 `전용 요금이 조식 포함 요금보다 낮거나 비슷하면 이득입니다.` · `조식을 먹지 않는 일정이면 이름만 보고 고를 이유가 없어요.` ✓ |
+| 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
+| **비교 조건 원문 증거** | **채움 ✓** | `요금 이름은 **Asia – Mastercard Breakfast on Us**예요.`(21행) · `공식 참여 목록 기준 참여 호텔은 아시아 12개국 **357곳**입니다.`(23행) · `예약과 투숙 모두 **2027년 2월 3일**(CEST 23:59 · 한국 시간 2월 4일 06:59)까지예요.`(25행) · `한국 공식 참여 목록은 **14곳**입니다.`(33행) · `ALL 회원 요금 **최대 10%** 할인과는 함께 쓸 수 있습니다.`(61행) · `(2026년 12월 27일 조회 기준)`(27행) · 메타 `- 실거래가 조회 불가 사유: …`(15행) |
+| **걸림돌 원문 증거** | **채움 ✓** | `ALL 아코르 회원이어야 합니다.`(41행) · `마스터카드 신용카드나 체크카드도 있어야 해요.`(43행) · `예약 전에 오퍼 페이지에서 **사전 활성화**를 해야 합니다.`(45행) · `예약은 ALL 공식 홈페이지와 앱, 호텔 직접 예약만 인정돼요.`(47행) · `예약과 결제를 모두 마스터카드로 해야 해요.`(51행) · `체크인 때 마스터카드와 ALL 회원 정보를 보여 주고, 결제도 마스터카드로 해야 합니다.`(53행) · `전용 요금 자체가 일반 유연 요금보다 비쌀 수도 있습니다.`(57행) · `다른 포인트 오퍼와는 함께 쓰지 못해요.`(63행) · `기간을 넘겨 묵는 밤은 조식 혜택에서 빠집니다.`(79행) · `방학과 성수기에는 블랙아웃이 걸릴 수 있습니다.`(83행) · `8실 이상 단체 예약도 대상이 아니에요.`(85행) |
+| 4대 상위 원칙 | **pass** | ① 공식 약관 1:1(357·14곳·CEST/KST) ✓ · ② 혜택·걸림돌 — 사전 활성화·결제·체크인 제시·제외 조건 ✓ · ③ 문체·손익 ✓ · ④ 서식 ✓ |
+| 독자 결제 테스트 | **통과** | ALL 오퍼 페이지 → 사전 활성화 → ALL.com·앱에서 전용 요금 예약(마스터카드 결제) → 체크인 때 카드·회원 정보 제시까지 막히는 조건 없음 |
+
+### 원문 대조 (2026-12-27 19:35 KST · 웹 직접 열람)
+
+- **공식 약관**: `all.accor.com/a/en/loyalty-program/partners/offers/mastercard-asia-hotels.html` — 3a `booking … 11:59pm on Wednesday 3rd February 2027 (CEST / UTC+2)` · 3b `stay must be between Tuesday, 4th August 2026 and Wednesday 3rd February 2027` · 2항 `complimentary breakfast on the flexible rate` · 4b `activate the Offer on the dedicated offer page` · 4c `official Accor websites - ALL.com, ALL app and direct at hotels` · 4e/4f `shall be made with and guaranteed using a valid MASTERCARD … presented at the hotel reception desk during check-in and payments must be made with the MASTERCARD` · 7항 `Members’ Rate discount in addition` · 11항 `cannot be combined with other current points offers and does not apply to groups (with bookings of 8 rooms and more)` · 참조번호 `021336`
+- **공식 참여 호텔 PDF**: `Participating_Hotels_021336.pdf` (12쪽) — 대한민국 **14곳**(노보텔 앰배서더 서울 강남·소피텔 앰배서더 서울·페어몬트 앰배서더 서울 포함 ✓), 12개국(인도네시아·태국·일본·베트남·말레이시아·싱가포르·대한민국·캄보디아·필리핀·미얀마·라오스·몰디브)
+- 결론: 직전 필수 5건 + PRE 지적 전건 반영 확인. 357곳·14곳·CEST/KST·체크인 조건 1:1 일치 → **`pass` 확정**.
+
+권장(필수 아님): ① 75·77행 취소 정책 문장이 같은 뜻으로 두 줄 — 한 줄로 합치기. **발행 유의**: 실거래가 예외 보고(체크인프로모 채팅) 확인 필요.
+
+---
+
+## 4) 2027-01-04 10:00 밀레니엄 호텔스 `Hello 2027` — A형 · 수정 재검수
+
+- 대상 초안: `blog/drafts/2027-01-04-millennium-hello-2027.md` (커밋 `156ffb4`, blob `51b1d831`, 2026-12-27 18:26:36 KST)
+- 판정: **revise** (수정 후 재확인 — 직전 `e02f005` 필수 5 미해소: 3) 절 `1) 2) 3)` 번호 누락 + `lint_style.py` 경고 2건(문단 호흡 1·어미 3연속 1) 그대로)
+- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 2/3` · 이번 2차 `revise` +1 → **3/3**. 뚱이는 이 숫자를 메타에 그대로 복사, 직접 가산 금지)
+- 이력: `46332f4` 초안(11:56) → PRE `133dccd` REVISE(13:33) → 뚱이 수정 `a08e744`(13:51) → PRE `18fa8e8` PASS(15:29) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `edbce7c` REVISE(17:27, 표/리스트 중복·제목 `최대`) → 뚱이 수정 `156ffb4`(18:26) → PRE `a6ab7af` PASS(19:26) → **이번 2차 재검수 `revise` 3/3**
+- 메타: 발행 예정일 `2027-01-04` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `A` · 쇼핑커넥트 `여행용 세탁 파우치 (A형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
+- 제목: `밀레니엄 Hello 2027 최대 27% 할인 (~2/07)` (33자 · 공백 제외 27자)
+
+### 직전 `e02f005` 지시 반영 확인 (필수 6건 + PRE 지적 2건 + 권장 2건)
+
+| # | 직전 지시 | 반영 | 확인 (`156ffb4` 현재 행) |
+| --- | --- | --- | --- |
+| 필수 1 | 참여 지역·도시 정정 — 표 `참여 지역`·`싱가포르·푸켓`·메타 사유 | **반영 ✓** | 40행 표 `아시아·유럽·미국·중동, 뉴질랜드 제외, 한국 호텔 없음` / `아시아 7개국 18개 호텔(13개 도시)` · 82행 `싱가포르·푸켓 등 참여 호텔` · 15행 사유 `싱가포르·푸켓 참여 호텔` ✓ |
+| 필수 2 | A형 2) 구조 보완 — 표를 2)로 이동 | **반영 ✓** | 33행 `## 2. 혜택과 실제 계산` 아래 표 4행(35~40행), 번호 리스트는 삭제(중복 해소) ✓ |
+| 필수 3 | 표 + 요약 인포그래픽 중복 해소 | **반영 ✓** | `images/blog-millennium-hello-2027-body.png` **1080×720 RGB** 호텔 라운지 실사진(베이 라운지·마리나베이샌즈 뷰, 글자·로고 없음)으로 교체 ✓ |
+| 필수 4 | 쇼핑커넥트 상품 교체 — `멀티 어댑터` 중복 | **반영 ✓** | 메타 8행·88·90행 `여행용 세탁 파우치` — `posts/` 최근 7편 0건 + 미발행 초안 0건 = **0회** ✓ |
+| 필수 5 | 문단 호흡·어미 — 58~62행, `lint_style.py` 경고 2건 → 0건 | **미반영 ✗** | 58행 `OTA에서 잡은 예약도 되나요? → 안 됩니다. MyMillennium 회원 전용이고 공식 웹·앱 직접 예약만 됩니다.`(3문장 한 덩어리 — 문단 호흡 경고) · 60·62행 `…줄이면요? → …아니에요.` / `…있나요? → …없습니다.`(~해요체 3연속 경고, 라인 60~62). 3) 절에 `1) 2) 3)` 번호가 없어 lint가 목록으로 처리하지 못함 → **경고 2건 그대로**(수정 지시 1) |
+| 필수 6 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 2/3 복사 | **반영 ✓** | `확인 필요` 줄 없음 · 14행 `- revise 횟수: 2/3` ✓ |
+| PRE 1 | 표/리스트 수치 이중 기재 통합 | **반영 ✓** | 2) 절의 `1) 2) 3)` 번호 리스트 삭제 — 표만 남음 ✓ |
+| PRE 2 | 제목 `27% 할인` → `최대 27% 할인` | **반영 ✓** | 1행 `# 밀레니엄 Hello 2027 최대 27% 할인 (~2/07)` ✓ (표 37행 `최대 **27%**`와 1:1) |
+| 권장 | 38행 `적격 객실 요금` 한 마디 · 46행 `7배` 반복 제거 | **반영 ✓** | 38행 `적격 객실 요금 기준` · 46행 `MyPoints는 원화로 바꿔 적지 않았습니다.` ✓ |
+
+### 항목별 결과
+
+| 항목 | 결과 | 내용 |
+| --- | --- | --- |
+| 중복 | pass | `posts/`·`blog/drafts/`에 밀레니엄 호텔스 글 없음(신규) |
+| 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
+| 쇼핑커넥트 | pass | 카드·포인트 프로모션 → 쇼핑커넥트 대상 · 메타 8행 `여행용 세탁 파우치 (A형 말미 1건)` ↔ 90행 `[쇼핑커넥트 카드: 여행용 세탁 파우치]` 1건 · 88행 괄호+이모지 브릿지 → 92·94행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
+| 커넥트 중복 | pass | `posts/` 최근 7편 `여행용 세탁 파우치` **0건** + `blog/drafts/` 미발행 초안 8편(본인 제외) **0건** = 0회 ✓ |
+| 썸네일 | pass | `images/blog-millennium-hello-2027-thumbnail.png` **1080×1080 RGB** 실물 확인 — 짙은 틸 바탕+원형 격자+노란 프레임 위 **`밀레니엄 최대 27%` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · `27%`는 37행 표와 1:1 ✓ |
+| 본문 이미지 | pass | `images/blog-millennium-hello-2027-body.png` **1080×720 RGB** 호텔 라운지 실사진 — 글자·숫자 없음, 표와 중복 해소 ✓ · 31행 `[본문 이미지: …]` ✓ |
+| 마감일·기간 | pass | 25행 `예약 마감은 **2027년 2월 7일**입니다.` · 27행 `숙박은 2027년 3월 31일 체크아웃까지 인정되고, 2027년 4월 1일 체크아웃부터는 제외됩니다.` · 39행 `예약 2026-12-14~2027-02-07, 숙박 2027-01-01~03-31` ↔ 19:36 KST 공식 `Book period: 14 December 2026 to 7 February 2027` · `Stay period: 1 January to 31 March 2027` ✓ |
+| 원문 팩트 — 혜택 | pass | 37~39행 `최대 **27%**`(Best Available Flexible Rate) · `**7배 MyPoints**`(적격 객실 요금·연속 2박 이상·회원당 달력월 최대 5회) · `최소 연속 **2박**` ↔ 공식 `up to 27% off the Best Available Flexible Rate` · `7x MyPoints on eligible room spend for stays of at least two (2) consecutive nights, with a maximum of five (5) qualifying stays per member per calendar month` ✓ · 66~72행 연속 숙박 조건·OTA/여행사/도매/단체/법인/MyPoints 어워드 제외·뉴질랜드 제외·유효기간 3개월 ↔ 약관 ✓ · 76~78행 신규 가입 2,027P·3박·Fast Track to Silver ↔ 약관 ✓ |
+| 실거래가 예시 | pass (사유) | 15행 `- 실거래가 조회 불가 사유: 싱가포르·푸켓 참여 호텔 날짜별 실제 할인 요금은 밀레니엄 공홈 조회가 필요해 크론에서 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ · 46~54행 MyPoints 원화 환산을 하지 않은 이유 명시 ✓ |
+| **문체·어미** | **revise** | `lint_style.py` **FAIL 0** — 그러나 **경고 2건**: 58행 `3문장 한 덩어리`(문단 호흡) · 60~62행 `'~해요'체 3문장 연속`(어미). 직전 `e02f005` 필수 5가 요구한 `경고 2건 → 0건` 미달 (수정 지시 1) |
+| 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
+| 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
+| 조회 기준일 | pass | 29행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
+| 소제목 | pass | `## 1. 예약·숙박 기간` · `## 2. 혜택과 실제 계산` · `## 3. 헷갈리는 예외` · `## 4. 대상과 유의사항` — 담백한 명사형 ✓ |
+| **글 타입·구조** | **revise** (3) 형식) | 메타 `- 글 타입: A` ✓ · 도입 3문장(17~21행) ✓ → 1) 기간+경계일(27행) ✓ → 2) 계산 표 4행(35~40행) ✓ → **3) 헷갈리는 예외 세 줄에 `1) 2) 3)` 번호 없음** (§3-A A형 3) `1) 2) 3) 짧은 번호 리스트` — 번호를 붙여야 lint 목록 예외가 적용돼 경고도 0) → 4) `1)~4)` 번호 리스트(66~72행) ✓ → 커넥트 → 참고 경로 ✓ · 표 첫 열 볼드 ✓ · **직전 1편 = 에어프레미아 B(01-03 16:50) → 비연속 ✓ · 후보 포함 최근 5편 `[메리어트 EMEA B, 워커힐 A, 포포인츠 C, 에어프레미아 B, 후보 A]` = B 2·A 2·C 1 ✓** |
+| 볼드·서식 | pass | 표 첫 열 볼드 · 볼드 ≥3 ✓ · 10% 초과 수치 `27%` — 실삽입 시 빨간 볼드 확인 |
+| 손익 결론 | pass | 80~86행 `BAR 할인율이 높게 나오면 예약할 이유가 생겨요.` · `1박만 묵거나 한국 호텔을 찾으시면 혜택은 0원입니다.` · `포인트 7배만 보고 예약하기에는 유효기간 3개월이 짧으니, 할인 금액 자체로 판단하세요.` ✓ |
+| 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
+| 4대 상위 원칙 | **revise** | ① 공식 1:1 ✓ · ② 혜택·걸림돌 ✓ · ③ 문체 — 호흡·어미 경고 2건 · ④ 서식 — A형 3) 번호 형식 |
+| 독자 결제 테스트 | **미통과** | 내용상 막히는 조건은 없으나, 직전 필수 지시(문단 호흡·어미 경고 0) 미달로 발행 전 정리 필요 |
+
+### 원문 대조 (2026-12-27 19:36 KST · 웹 직접 열람)
+
+- **공식**: `millenniumhotels.com/en/offers/global/hello-2027/` — `up to 27% off accommodation and earn 7x MyPoints … minimum of 2 consecutive nights at participating hotels worldwide` · `Book period: 14 December 2026 to 7 February 2027` · `Stay period: 1 January to 31 March 2027` · `maximum of five (5) qualifying stays per member per calendar month` · `not applicable to hotels in New Zealand` · `valid for three (3) months from the date of crediting` · `Cancelled bookings, no-shows and shortened stays … not eligible` · `Newly enrolled … 2,027 Bonus MyPoints … first stay of at least three (3) consecutive nights` · `Fast Track to Silver` · 참여 탭 `Asia / Europe / United States / New Zealand / Middle East`
+- 결론: 팩트·표·이미지·커넥트는 1:1 일치. **남은 1건은 3) 절 번호 형식 + 그로 인한 lint 경고 2건**뿐 → `revise`.
 
 ## 수정 지시
 
-**필수 (원칙 ①·④·§3-2·§3-A·§3-3 — 하나라도 남으면 `pass` 불가)**
+**필수 (원칙 ③·④ · §3-A A형 3) · §3-2 · §3-4 1항 — 하나라도 남으면 `pass` 불가)**
 
-1. **참여 호텔 수 40 → 41곳 정정 — 34행·본문 이미지·메타 6행 (§3-3 · 원칙 ①)**
-   - 34행 `참여 호텔은 공식 목록 기준 **40곳**입니다.` → `참여 호텔은 공식 목록 기준 **41곳**입니다.` (12-27 17:38 KST 공식 PDF 020214 2쪽 = 41행, 공식 약관 4항 목록도 같은 41곳)
-   - 본문 이미지 `images/blog-accor-new-hotels-4x-points-body.png` 첫 카드 `신규·리뉴얼 40곳` → `신규·리뉴얼 41곳`으로 같은 커밋에서 재제작(수정 지시 2와 함께).
-   - 6행 `- 원문: … (… 참여 호텔 40곳 명시)` → `참여 호텔 41곳(12-27 재확인)`으로 정리.
-2. **표 + 요약 인포그래픽 중복 해소 — 46~53행 표 vs 26행 이미지 (§3-2)**: 표(6행)를 유지하면 본문 이미지를 **글자 없는 실사진·일러스트**로 교체(같은 커밋). 인포그래픽을 남기려면 텍스트 표를 없애고 2)를 번호 리스트(`1) 1박 250P → …`)로 바꿔 같은 수치를 두 곳에 쓰지 않게.
-3. **KST 환산 병기 — 24행·32행 (§3-A A형 1) · §3-3)**: `**2027년 1월 17일 23:59(CET)**` 뒤에 `한국 시간 **1월 18일 07:59**` 병기 (CET = UTC+1 기준).
-4. **환율 기준 병기 — 52행 (§3-3)**: `750P = 15유로, 약 **21,719원** 상당` → `750P = 15유로, 약 **21,719원** 상당(2026년 12월 27일 기준 1유로 = 약 1,447.9원 환산)`처럼 쓴 환율과 기준일을 함께.
-5. **문단 호흡 경고 2건 — 65·67행 (§3-2)**: 질문 줄과 답 줄을 나누거나 답을 2문장 이내로. 예) 65행 `등록 전에 잡아 둔 예약도 되나요? → 안 됩니다. 등록한 뒤에 잡은 예약만 인정돼요.` · 67행 `다른 예약 사이트에서 잡아도 되나요? → 안 됩니다. ALL 웹과 앱, 콜센터, 호텔 직접 예약만 대상이에요.`
-6. **메타 정리 — 7행 (§4-1)**: `- 확인 필요:` 줄 삭제 · `- revise 횟수: 2/3` → **`- revise 횟수: 3/3`**로 복사.
+1. **3) `헷갈리는 예외` 세 줄 정비 — 58~62행 (§3-A A형 3) · §3-2 · §3-4 1항)**
+   - 세 질문 줄에 **`1)` `2)` `3)` 번호를 붙여** A형 3)의 `1) 2) 3)` 번호 리스트 형식으로 맞춥니다(아코르 신규 4배 초안 64·68·72행과 같은 꼴). 번호가 붙으면 `lint_style.py`가 목록으로 처리해 문단 호흡·어미 경고가 사라집니다.
+   - 58행 답을 다음 줄로 나눕니다: `1) OTA에서 잡은 예약도 되나요? → 안 됩니다.` (빈 줄) `MyMillennium 회원 전용이고 공식 웹·앱 직접 예약만 됩니다.`
+   - 60행 `혜택 대상이 아니에요.` → `혜택 대상이 아닙니다.`로 어미 하나를 바꿔 `~해요` 3연속을 깹니다.
+   - 반영 후 `python3 tools/lint_style.py blog/drafts/2027-01-04-millennium-hello-2027.md`가 **지적 0건(PASS)**인지 확인해 주세요.
+2. **메타 정리 — 14행 (§4-1)**: `- revise 횟수: 2/3` → **`- revise 횟수: 3/3`**으로 복사.
 
 **권장 (필수 아님)**
 
-7. 3) `헷갈리는 예외` 세 줄에 `1) 2) 3)` 번호를 붙여 A형 3) 형식 맞추기 (§3-A A형 3)).
-8. 67행 `ALL 웹과 앱, 콜센터, 호텔 직접 예약만 대상이에요` → 공식 약관 8항은 **아코르 예약 시스템과 자동 연동된 기존 여행사**도 포함 → `(또는 아코르와 자동 연동된 여행사)` 한 마디.
-9. 69행 `객실도 **1실**만 인정됩니다` → 공식 7항 `여러 객실을 잡아도 1숙박으로 세고, 먼저 체크아웃하는 객실 기준으로 적립`으로 더 정확히.
-10. 표 `포인트 값` 셀 `1P = 2유로센트 고정`은 공식 원문에 없는 고정 환산치 → `아코르 리워드 포인트 1P = 2유로센트 기준`으로 출처 뉘앙스만 다듬기.
+3. 52행 `유효기간은 적립부터 **3개월**로 짧아요.`와 72행 `4) 포인트 유효기간은 적립부터 **3개월**로 짧아요.`가 같은 문장 — 52행을 지우거나 4) 쪽을 `4) 포인트 유효기간은 적립부터 3개월.`로 줄여 반복 완화.
+4. 76행 `첫 **3박 이상** 숙박` → 약관 `first stay of at least three (3) consecutive nights` 기준으로 `첫 **연속 3박 이상** 숙박` 한 마디.
+5. 21행 `국내 숙박만 생각하셨다면 이 글의 혜택은 그대로 지나치셔도 됩니다.`는 19행 `한국 호텔은 참여 목록에 없어요.`와 같은 뜻 — 한 줄로 줄여도 됨.
 
 반영 후 `REVIEW_PRE` 재검수 → `REVIEW.md` 재검수 순서로 확인합니다. 이번 판정으로 누적 `3/3`에 도달합니다(§1-2 `revise` 3회 반복 — 방향 결정은 송지민 님 몫).
 
 ---
 
-## 3) 2027-01-01 10:00 말레이시아항공 Enrich 스테이터스 매치 Gold 199달러 — B형
+## 5) 2027-01-05 10:00 ANA 마일리지 클럽 × IHG One Rewards 파트너십 — A형 · 수정 재검수
 
-- 대상 초안: `blog/drafts/2027-01-01-malaysia-enrich-status-match.md` (커밋 `edbce7c`, blob `1d94fdfc`, 2026-12-27 16:11:36 KST)
+- 대상 초안: `blog/drafts/2027-01-05-ana-ihg-partnership-eqn.md` (커밋 `5c5c535`, blob `65da7c5d`, 2026-12-27 18:26:39 KST)
 - 판정: **pass** (발행 가능 · 누적 revise 2/3 유지)
 - 누적 revise 횟수: **2/3** (원고 메타 `- revise 횟수: 2/3` 유지 · 이번 2차 `pass` 무가산)
-- 이력: `aa95954` 초안(11:56) → PRE `aa95954` REVISE(13:32) → 뚱이 수정 `a08e744`(13:51) → PRE `a08e744` REVISE(15:28) → `edbce7c` 본문 이미지를 실사진형으로 교체·수정(16:11) → PRE `40f4b08` PASS(17:26) → **이번 1차 최종 검수 `pass`**
-- 메타: 발행 예정일 `2027-01-01` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `B` · 쇼핑커넥트 `보조배터리 파우치 (B형 말미 1건)` · 15행 `- 확인 필요:` 있음(권장 정리) · 조회 기준일 `2026-12-27`
-- 제목: `말레이시아 Enrich 매치 Gold 199달러 12개월` (31자 · 공백 제외 26자)
+- 이력: `ca3f3e3` 초안(11:57) → PRE `5496396` REVISE(13:37) → 뚱이 수정 `a08e744`(13:51) → PRE `f43cd98` PASS(15:32) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `edbce7c` REVISE(17:27, 경계일 예시) → 뚱이 수정 `5c5c535`(18:26) → PRE `a6ab7af` PASS(19:26) → **이번 2차 재검수 `pass`**
+- 메타: 발행 예정일 `2027-01-05` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `A` · 쇼핑커넥트 `여권지갑 (A형 말미 1건)` · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
+- 제목: `ANA×IHG 파트너십, 보너스 숙박실적 최대 68박` (29자 · 공백 제외 24자)
 
-### 항목별 결과
+### 직전 `e02f005` 지시 반영 확인 (필수 3건 + PRE 지적 1건 + 권장 2건)
 
-| 항목 | 결과 | 내용 |
-| --- | --- | --- |
-| 중복 | pass | `posts/`·`blog/drafts/`에 말레이시아 Enrich 스테이터스 매치 글 없음(신규). 12-29 대한항공 모닝캄(hold)·12-23 대한항공 보너스 핫픽과 상품이 다름 |
-| 외부 링크 | pass | 본문 URL·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 항공 등급·프로모션 → 쇼핑커넥트 대상 · 메타 8행 `보조배터리 파우치 (B형 말미 1건)` ↔ 77행 `[쇼핑커넥트 카드: 보조배터리 파우치]` 1건 · 75행 괄호+이모지 브릿지 → 79~81행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | `posts/` 최근 7편 `보조배터리 파우치` **0건**(12-27 10:20 에어서울·12-27 17:10 롯데는 최근 7편 밖으로 밀림) + `blog/drafts/` 미발행 초안(본인 제외) `보조배터리 파우치` **1회**(`2027-01-06-koreanair-hotelshilla-discount.md`) = 1회(2회 미만) ✓ |
-| 썸네일 | pass (권장 1) | `images/blog-malaysia-enrich-status-match-thumbnail.png` **1080×1080 RGB** 실물 확인 — 남색 바탕+좌상단 노란 원 위 **`Enrich Gold 199달러`** + 둘째 줄 `말레이시아항공 유료 등급 매치 · 12개월` + 좌하단 `체크인프로모` 배지. §3-2 글자 축소 ‘핵심어+숫자 한 줄만’ 기준으로는 둘째 줄·로고가 요약 문구에 가까움 → **권장**: 둘째 줄·로고 제거(한 줄만 크게). 숫자 `199달러`·`12개월`은 27·30행과 일치 ✓ |
-| 본문 이미지 | pass | `images/blog-malaysia-enrich-status-match-body.png` **1080×720 RGB** 실사진형(공항 라운지 내부·활주로 뷰, 글자·로고 없음) — 전 회차 지적한 인포그래픽 교체 완료, B형 ‘실사진 전용’ 충족 ✓ · 표+인포그래픽 중복 아님 ✓ · 33행 `[본문 이미지: …]` ✓ |
-| 마감일·기간 | pass | 19행 `공식 마감일은 없고` · 30행 `승인일부터 12개월, 12번째 달 말일까지` ↔ FAQ `valid for twelve (12) consecutive months from the date of approval and will expire on the last day of the twelfth (12th) month` · 약관 10.3 `may modify, suspend, discontinue, or withdraw the Offer at any time without prior notice`(게시 마감일 없음) ✓ · FAQ `Is the Status Match always available? No.` → ‘예고 없이 중단될 수 있음’ 한 줄 추가는 권장 |
-| 원문 팩트 — 수수료 | pass | 27~29행 `Gold **US$199** ≈ 26만 7,200원` · `Silver **US$89** ≈ 11만 9,500원` · `Platinum **US$349** ≈ 46만 8,700원`(2026-12-18 환율 1달러 1,342.95원) ↔ FAQ 표 `Silver USD 89 · Gold USD 199 · Platinum USD 349` ✓ · 산술: 199×1,342.95=267,247 → 26만 7,200 ✓ · 89×1,342.95=119,523 → 11만 9,500 ✓ · 349×1,342.95=468,690 → 46만 8,700 ✓ |
-| 원문 팩트 — 등급 매핑 | pass | 35~43행 `모닝캄 클럽→Silver, 셀렉트→Gold, 프리미엄·밀리언마일러→Platinum` · `아시아나 골드→Silver, 다이아몬드→Gold, 다이아몬드 플러스·플래티넘→Platinum` ↔ FAQ 매핑 표 1:1 ✓ · 43행 `공식 FAQ 매핑 표에는 아시아나클럽이 남아 있지만, 승인은 심사 결과에 달렸어요` ↔ 약관 2.3 `Enrich reserves the absolute right to approve or decline any applications at its sole discretion` ✓ |
-| 원문 팩트 — 자격·국가 | pass | 51~53행 `한국 거주자는 공식 약관의 신청 가능 국가 목록에 포함` · `말레이시아 국적자는 대상이 아니고, Enrich 계정이 먼저 있어야` ↔ 약관 `excludes Malaysia: … Singapore, South Korea, Sri Lanka …` · `Individuals who are not Malaysian citizens or nationals` · `active Enrich account in good standing` ✓ |
-| 원문 팩트 — 절차·환불 | pass | 21·57·59~65행 `평생 1회` · `결과는 **5영업일**` · `승인 뒤 수수료 환불 불가, 거절되면 환불` · `승인 뒤 등급 올라도 재심사 없음` · `갱신·승급 반영 뒤 신청` · `MHapp 디지털 카드만` ↔ FAQ `one (1) Status Match application per lifetime` · `within 5 business days` · `non-refundable once … approved` · `if your application is not approved … fee will be refunded` · `cannot be amended, upgraded, or reassessed after approval` · `recommends applying only after your new tier has been reflected` · `only available digitally via … (MHapp)` ✓ |
-| 원문 팩트 — 혜택 | pass | 45~49행 `Enrich Gold는 원월드 사파이어` · `이코노미 항공권을 타도 비즈니스 라운지` · `원월드 회원사가 판매하고 운항하는 출발편에서만` · 67행 `Platinum Companion Privilege 미적용` ↔ FAQ `standard Enrich Elite benefits … travelling with Malaysia Airlines, Firefly, eligible oneworld and partner airlines` · `Platinum Companion Privilege is not applicable for Status-Matched Platinum members` ✓ |
-| 원문 팩트 — 거절 사유 | pass | 43·61~63행 심사 재량·재심사 불가 ✓ (FAQ `Applications may be rejected if …`, 약관 2.3) |
-| 문체·어미 | pass | `~입니다`·`~해요`·`~예요` 섞임, 피동 0건(전 회차 지적 `안내돼 있어요` 해소 ✓) · `lint_style.py` FAIL 0건 · 어미 연속 0 · 문단 호흡 0 |
-| 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
-| 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
-| 조회 기준일 | pass | 23행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
-| 제목 | pass | 31자, 명사형·수치형 종결, 서술형 종결 0 · `Gold 199달러` ↔ 27행 `US$199` ✓ · `12개월` ↔ 30행 ✓ |
-| 글 타입·구조 | pass | 메타 `- 글 타입: B` ✓ · 첫머리 결론 1문장(17행) → 요약표 5행(25~31행) → 조건·유의(35~73행) → 말미 ✓ · B형 본문 이미지 실사진 ✓ · **직전 1편 = ALL×마스터카드 C(12-31 17:00) → 비연속 ✓ · 후보 포함 최근 5편 `[힐튼 APAC B, 반얀트리 C, 아코르 4배 A, ALL×마스터카드 C, 후보 B]` = B 2·C 2·A 1 ✓** |
-| 볼드·서식 | pass | 표 첫 열 볼드 · 본문 볼드 ≥3 ✓ · 10% 초과 수치 없음 |
-| 손익 결론 | pass | 69~73행 `Gold 수수료 약 26만 7,200원은 라운지 이용 횟수로 나눠 봐야 해요.` · `탑승 계획이 적으면 평생 1회 기회를 지금 쓸 이유가 약해요.` ✓ |
-| 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
-| **비교 조건 원문 증거** | **채움 ✓** | 27행 `Gold 수수료` 셀 `**US$199**, 약 26만 7,200원(2026-12-18 환율 1달러 1,342.95원 기준)` · `Silver **US$89** …`(28행) · `Platinum **US$349** …`(29행) · 30행 `유지 기간` 셀 `승인일부터 12개월, 12번째 달 말일까지` · 31행 `신청 횟수` 셀 `평생 1회, 신청 시점 등급으로만 심사` · `(2026년 12월 27일 조회 기준)`(23행) |
-| **걸림돌 원문 증거** | **채움 ✓** | `신청은 **평생 1회**만 가능해요.`(21행) · `승인 뒤에는 수수료를 돌려받지 못하고, 거절되면 환불됩니다.`(59행) · `승인 뒤에 원래 등급이 올라도 매칭 등급을 다시 심사해 주지는 않아요.`(61행) · `다만 라운지는 원월드 회원사가 판매하고 운항하는 출발편에서만 이용해요.`(49행) · `말레이시아 국적자는 대상이 아니고, Enrich 계정이 먼저 있어야 해요.`(53행) · `회원카드는 MHapp 디지털 카드만 제공돼요.`(65행) · `Platinum으로 매치해도 Companion Privilege는 적용되지 않습니다.`(67행) |
-| 4대 상위 원칙 | **pass** | ① 공식 FAQ·약관 1:1 + 환율·기준일 ✓ · 2 혜택·걸림돌 — 평생 1회·환불 불가·재심사 불가·국적 제한·디지털 카드 ✓ · 3 문체·손익 ✓ · 4 제목·이미지 정합 ✓ |
-| 독자 결제 테스트 | **통과** | 공식 포털에서 국적·거주국 선택 → 등급 선택 → 수수료 결제 → 증빙 제출 → 5영업일 결과까지 막히는 조건 없음 |
-
-권장(필수 아님): ① 15행 `- 확인 필요:` 줄 정리(FAQ 매핑 표는 현행 유지 확인됨) · ② 17행 `결론부터 적으면,`은 지우고 `대한항공·아시아나 등급을 수수료를 내고 말레이시아항공 Enrich 등급으로 옮기는 유료 매치예요.`로 시작 · ③ FAQ `Is the Status Match always available? No.`(사전 예고 없이 변경·중단·철회) 한 줄을 유의 문단에 추가 · ④ 썸네일 둘째 줄·로고 제거(한 줄만 크게). **발행 유의**: `- 실거래가 조회 불가 사유` 필드가 없는 글(공식 수수료가 명시돼 실거래가 이슈 없음).
-
----
-
-## 4) 2027-01-02 10:00 메리어트 유럽·중동·아프리카 2박 최대 10,000P — B형 · 수정 재검수
-
-- 대상 초안: `blog/drafts/2027-01-02-marriott-emea-10000-points.md` (커밋 `edbce7c`, blob `256e6031`, 2026-12-27 16:11:36 KST)
-- 판정: **pass** (발행 가능 · 누적 revise 2/3 유지)
-- 누적 revise 횟수: **2/3** (원고 메타 `- revise 횟수: 2/3` 유지 · 이번 2차 `pass` 무가산)
-- 이력: `aa95954` 초안(11:56) → PRE `aa95954` REVISE(13:33) → 뚱이 수정 `a08e744`(13:51)·`12bb4e7`(13:55) → PRE `12bb4e7` PASS(15:28) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:26) → **이번 2차 재검수 `pass`**
-- 메타: 발행 예정일 `2027-01-02` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `B` · 쇼핑커넥트 `목베개 (B형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
-- 제목: `메리어트 유럽·중동 2박 10,000P (~3/10)` (29자 · 공백 제외 25자)
-
-### 직전 `e02f005` 지시 반영 확인 (필수 2건 + 권장 2건, 1:1)
-
-| # | 직전 지시 | 반영 | 확인 (`edbce7c` 현재 행) |
+| # | 직전 지시 | 반영 | 확인 (`5c5c535` 현재 행) |
 | --- | --- | --- | --- |
-| 필수 1 | 예약 마감·투숙 기간 정정 — 제목 `(~3/10)` · 22행 3/10 · 32행 3/10·3/14 · 원문 줄 재확인 병기 | **반영 ✓** | 1행 `# 메리어트 유럽·중동 2박 10,000P (~3/10)` · 21행 `예약 마감은 **2027년 3월 10일**이에요.` · 31행 `예약 2026-12-07~2027-03-10, 투숙 2026-12-14~2027-03-14, 최소 2박 연속` · 6행 `2026-12-17 열람·2026-12-27 재확인(오퍼 연장 반영)` ✓ |
-| 필수 2 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 2/3 복사 | **반영 ✓** | 14행 `- revise 횟수: 2/3` · `확인 필요` 줄 없음 ✓ |
-| 권장 3 | 썸네일 둘째 줄·로고 제거 | 미반영(권장) | `blog-marriott-emea-10000-points-thumbnail.png` 그대로 — 둘째 줄 `유럽·중동·아프리카 2박 이상` + 좌하단 `체크인프로모` 남음 → 권장 유지 |
-| 권장 4 | 18행 `결론부터 적으면,` 제거 | **반영 ✓** | 17행 `유럽·중동·아프리카 참여 메리어트 호텔에서 **2박 이상** 묵을 때 브랜드에 따라 숙박당 최대 **10,000P**를 받는 오퍼예요.` ✓ |
+| 필수 1 | A형 3)·4) 구조 재구성 — 3) 질문형 번호 리스트 · 4) `1)~6)` 유의사항 · 손익 산문 이동 | **반영 ✓** | 60~68행 `3) 헷갈리는 예외와 계산` 아래 `1)`~`4)` 질문→답(62·64·66·68행) · 70~72행 손익 산문 · 74~86행 `4) 적립 대상과 유의사항` 아래 `1)`~`6)` 한 줄 리스트, `4) 손익 판단` 소제목 제거 ✓ |
+| 필수 2 | 표 + 요약 인포그래픽 중복 해소 | **반영 ✓** | `images/blog-ana-ihg-partnership-eqn-body.png` **1080×720 RGB** 호텔 객실 실사진(도쿄 타워 뷰, 글자·로고 없음)으로 교체 — 표(40~46행)와 중복 0건 ✓ |
+| 필수 3 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 2/3 복사 | **반영 ✓** | `확인 필요` 줄 없음 · 14행 `- revise 횟수: 2/3` ✓ |
+| PRE 지적 | 1) 절에 경계일 대입 예시 추가 | **반영 ✓** | 34행 `2026년 12월 31일 체크인해 2027년 1월 1일 체크아웃하면 인정되고, 2026년 12월 31일 체크아웃은 빠집니다.` ✓ |
+| 권장 | 6) 기존 IHG 국내 호텔 우대 문구를 `2027년 3월부터 순차 종료·예약 2027년 2월 28일까지`로 | **반영 ✓** | 86행 `6) 기존 IHG 국내 호텔 우대는 **2027년 3월부터 순차 종료**되고, 예약은 **2027년 2월 28일**까지 받습니다.` (19:38 KST ANA FAQ `既存の会員特典は、2027年3月より順次終了いたします。（ご予約は2027年2月28日まで）`) ✓ |
+| 권장 | `등록을 서두르는 쪽이 낫습니다` 유지 | 해당 | 정리 과정에서 제거됨 |
 
 ### 항목별 결과
 
 | 항목 | 결과 | 내용 |
 | --- | --- | --- |
-| 중복 | pass | `posts/`·`blog/drafts/`에 메리어트 EMEA 2박 보너스 글 없음(신규). 12-18 메리어트 이스케이프(미주·유럽 20% 초안)·12-20 코리아 스위트·12-22 삼성 vs 신한 비교와 상품이 다름 |
-| 외부 링크 | pass | URL·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 카드·포인트 글 → 쇼핑커넥트 대상 · 메타 8행 `목베개 (B형 말미 1건)` ↔ 63행 `[쇼핑커넥트 카드: 목베개]` 1건 · 61행 괄호+이모지 브릿지 → 65~67행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | `posts/` 최근 7편 `목베개` **1회**(12-30 16:40 반얀트리 부산) + `blog/drafts/` 미발행 초안(본인 제외) `목베개` **0건** = 1회(2회 미만) ✓ |
-| 썸네일 | pass (권장 1) | `images/blog-marriott-emea-10000-points-thumbnail.png` **1080×1080 RGB** 실물 확인 — 짙은 녹색 + 연녹색 세로 분할 위 **`메리어트 최대 10,000P`** + 둘째 줄 `유럽·중동·아프리카 2박 이상` + 로고 → 권장 3 유지 · 숫자 `10,000P`는 17·27행과 1:1 ✓ |
-| 본문 이미지 | pass | `images/blog-marriott-emea-10000-points-body.png` **1792×1344 RGB** 실사진형(파리 객실 창가·에펠탑 뷰, 글자·로고 없음) — B형 실사진 전용 충족 ✓ · 표+인포그래픽 중복 아님 ✓ · 33행 `[본문 이미지: …]` ✓ |
-| 마감일·기간 | pass | 21행 `예약 마감은 **2027년 3월 10일**` · 31행 `예약 2026-12-07~2027-03-10, 투숙 2026-12-14~2027-03-14, 최소 2박 연속` ↔ **2026-12-27 17:47 KST 메리어트 공식 OFF-262353 페이지·약관 팝업 재확인**: `Offer Ends: 10 March 2027` · `Valid Stay Dates: 20/12/2026 - 14/03/2027` · `Booking window: 7 December 2026 – 10 March 2027` · `Stay dates: 14 December 2026 – 14 March 2027` ✓ |
-| 원문 팩트 — 브랜드·조건 | pass | 27~30행 브랜드 4단(10,000/5,000/2,000/1,000P) ↔ 공식 `10,000 … The Ritz-Carlton, St. Regis, JW Marriott, The Luxury Collection, W Hotels, EDITION` / `5,000 … Autograph Collection Hotels, Delta Hotels by Marriott, Le Méridien, Marriott Hotels, Renaissance Hotels, Sheraton, Tribute Portfolio, Westin` / `2,000 … AC Hotels by Marriott, Aloft by Marriott, Courtyard by Marriott, Fairfield by Marriott, Four Points by Sheraton, Moxy Hotels, citizenM` / `1,000 … Element by Marriott, Residence Inn by Marriott, Marriott Executive Apartments, Protea Hotels by Marriott, Four Points Flex by Sheraton, Apartments by Marriott Bonvoy` ✓ · 35~51행 `숙박 1회당`·`2박 이상`·`호텔이 정한 객실 유형만`·`숙박 1회, 회원 1인 1실`·`10실 이상 단체 제외`·`다른 특별 오퍼와 중복 불가·블랙아웃` ↔ 약관 `per stay`, `minimum 2-night stay`, `selection of room type(s)`, `one room per stay, per member`, `not apply to groups of 10 or more rooms`, `Cannot be combined with another special offer` ✓ · 51행 `한국 호텔은 대상이 아니에요` = EMEA 한정 ✓ |
-| 원문 팩트 — 포인트 가치 | pass | 27~30행 `1포인트 약 9원 기준` 10,000P≈9만 원·5,000P≈4만 5,000원·2,000P≈1만 8,000원·1,000P≈9,000원 — 산술 ✓ · 59행 `10,000P 브랜드라도 요금 차액이 약 9만 원을 넘으면 남는 게 없습니다.` ✓ |
-| 실거래가·걸림돌 | pass | 55행 `코드 적용 요금이 일반 요금보다 비싸면 보너스 값을 깎아 먹어요.` · 57행 `같은 날짜 두 요금을 나란히 비교해 보세요.` · 15행 `- 실거래가 조회 불가 사유: …` ✓ · 43~49행 단체 제외·블랙아웃·10일 이내 적립 ✓ |
-| 문체·어미 | pass | `~해요`·`~입니다`·`~습니다` 섞임, 피동 0건 · `lint_style.py` FAIL 0건 · 어미 연속 0 · 문단 호흡 0 |
+| 중복 | pass | `posts/`·`blog/drafts/`에 ANA×IHG 파트너십 글 없음(신규). 12-25 IHG 2배 포인트(2027년 1~3월 숙박)와 상품이 다름 |
+| 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
+| 쇼핑커넥트 | pass | 카드·포인트(등급) 글 → 쇼핑커넥트 대상 · 메타 8행 `여권지갑 (A형 말미 1건)` ↔ 90행 `[쇼핑커넥트 카드: 여권지갑]` 1건 · 88행 괄호+이모지 브릿지 → 92·94행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
+| 커넥트 중복 | pass | `posts/` 최근 7편 `여권지갑` **0건** + `blog/drafts/` 미발행 초안 8편(본인 제외, 모닝캄 `hold` 제외) `여권지갑` **1회**(`2026-12-31-accor-new-hotels-4x-points.md`) = 1회(2회 미만) ✓ |
+| 썸네일 | pass | `images/blog-ana-ihg-partnership-eqn-thumbnail.png` **1080×1080 RGB** 실물 확인 — 짙은 남색 바탕+원형 도형 위 **`ANA×IHG 최대 68박` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · `68박`은 표 42행과 1:1 ✓ |
+| 본문 이미지 | pass | `images/blog-ana-ihg-partnership-eqn-body.png` **1080×720 RGB** 호텔 객실 실사진 — 글자·숫자 없음, 표+인포그래픽 중복 해소 ✓ · 24행 `[본문 이미지: …]` ✓ |
+| 원문 팩트 — 수치·일정 | pass | 28~36행 `**2027년 1월 19일부터 순차 개시**` · `**2027년 1월 1일 이후 체크아웃**` · `2026년에 체크아웃한 숙박은 소급되지 않습니다` · `마일과 포인트를 서로 바꾸는 기능은 2027년 2월에 열립니다` ↔ 19:38 KST ANA 공식 페이지 `当プログラムは2027年1月19日から順次開始いたします` · FAQ `宿泊実績のカウントは、2027年1月1日以降にチェックアウトした対象宿泊から開始` · `2026年12月31日までにチェックアウトした宿泊は遡ってカウントされません` · `マイルとポイントの相互交換は2027年2月から開始予定` ✓ |
+| 원문 팩트 — 등급별 실적 | pass | 42~46행 `다이아몬드+More 68박 / 다이아몬드 38박 / 플래티나 20박 / 브론즈 10박 / 일반 회원 5박` ↔ 공식 `ダイヤモンドサービス＋More：68泊 / ダイヤモンドサービス：38泊 / プラチナサービス：20泊 / ブロンズサービス：10泊 / ステイタスをお持ちでない…5泊` 1:1 ✓ · 48~58행 해석(70박 기준·마일스톤 20박·등록 후 2박) ↔ 공식 FAQ ✓ |
+| 원문 팩트 — 예약 채널·제외 | pass | 62~68행 `IHG 공식 사이트·공식 앱·LINE 미니앱 직접 예약만` · `포인트 무료숙박도 인정` · `다음 해로 넘어가지 않음` · `일본 밖 무등급 회원 한도` ↔ FAQ `/IHG公式サイト、IHG公式アプリ、またはLINEミニアプリからの直接予約による宿泊のみが対象/` · `ポイントを利用した無料宿泊特典での宿泊でも獲得できます` · `翌年への繰り越し宿泊数の対象外` · `日本国外にお住まいのAMC一般会員…お申し込みには、数に限りがございます` ✓ |
+| 실거래가 예시 | 해당 없음(가격 상품 아님) | 유료 실적 매치가 아니라 등급 연동 보너스 실적 글 — 금액·요금 비교 대상 아님(직전 회차와 동일 판정) |
+| 문체·어미 | pass | `~합니다`·`~해요`·`~입니다` 섞임, 피동 0건 · `lint_style.py` **FAIL 0 · 경고 0** |
 | 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
 | 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
-| 조회 기준일 | pass | 23행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
-| 제목 | pass | 29자, 날짜형 종결 `(~3/10)` · 제목 `3/10` ↔ 21행·31행 1:1 ✓ |
-| 글 타입·구조 | pass | 메타 `- 글 타입: B` ✓ · 첫머리 결론 1문장(17행) → 요약표 5행(25~31행) → 조건·유의(35~59행) → 말미 ✓ · B형 본문 이미지 실사진 ✓ · **직전 1편 = ALL×대한항공 A(01-01 17:00) → 비연속 ✓ · 후보 포함 최근 5편 `[아코르 4배 A, ALL×마스터카드 C, Enrich B, ALL×대한항공 A, 후보 B]` = A 2·B 2·C 1 ✓** |
-| 볼드·서식 | pass | 표 첫 열 볼드 · 코드 `S2449` 볼드 ✓ · 본문 볼드 ≥3 ✓ · 10% 초과 수치 없음 |
-| 손익 결론 | pass | 53~59행 `유럽·중동·아프리카 여행 일정이 이미 있는 분에게 맞는 오퍼입니다.` / `요금 차액이 약 9만 원을 넘으면 남는 게 없습니다.` ✓ |
+| 조회 기준일 | pass | 22행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
+| 소제목 | pass | `1) 개시 일정과 소급 여부` · `2) 등급별 보너스 실적` · `3) 헷갈리는 예외와 계산` · `4) 적립 대상과 유의사항` — 담백한 명사형 ✓ |
+| 글 타입·구조 | pass | 메타 `- 글 타입: A` ✓ · 도입 3문장(16~20행) ✓ → 1) 기간 + 경계일(34행) ✓ → 2) 표 5행(40~46행) ✓ → 3) 질문형 `1)~4)`(62~68행) ✓ → 4) `1)~6)`(76~86행) ✓ → 커넥트 → 참고 경로 ✓ · 표 첫 열 볼드 ✓ · **직전 1편 = 신한 포시즌스 C(01-04 16:40) → 비연속 ✓ · 후보 포함 최근 5편 `[포포인츠 C, 에어프레미아 B, 밀레니엄 A, 신한 포시즌스 C, 후보 A]` = C 2·A 2·B 1 ✓** |
+| 볼드·서식 | pass | 표 첫 열 볼드 · 볼드 8곳 ≥3 · 10% 초과 수치 없음 |
+| 손익 결론 | pass | 70~72행 `연결 자체에 비용이 들지 않으니, ANA 계정이 있으면 해 둘 이유는 충분해요.` · `다만 직접 예약만 인정되니, 평소 OTA 가격과 공식 채널 가격을 견줘 보고 예약 경로를 정해야 합니다.` ✓ |
 | 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
-| **비교 조건 원문 증거** | **채움 ✓** | `유럽·중동·아프리카 참여 메리어트 호텔에서 **2박 이상** 묵을 때 브랜드에 따라 숙박당 최대 **10,000P**를 받는 오퍼예요.`(17행) · `예약할 때 프로모션 코드 **S2449**를 넣어야 포인트가 붙습니다.`(19행) · `예약 마감은 **2027년 3월 10일**이에요.`(21행) · `(2026년 12월 27일 조회 기준)`(23행) · 표 27~31행 `10,000P, 1포인트 약 9원 기준 약 9만 원 상당` · `예약 2026-12-07~2027-03-10, 투숙 2026-12-14~2027-03-14, 최소 2박 연속` · 메타 `- 실거래가 조회 불가 사유: …`(15행) |
-| **걸림돌 원문 증거** | **채움 ✓** | `호텔이 정한 객실 유형만 대상입니다.`(41행) · `숙박 1회, 회원 1인 1실까지 인정돼요.`(43행) · `10실 이상 단체 예약은 제외됩니다.`(45행) · `다른 특별 오퍼와 같이 쓸 수 없고, 블랙아웃 날짜가 있을 수 있어요.`(47행) · `한국 호텔은 대상이 아니에요.`(51행) · `코드 적용 요금이 일반 요금보다 비싸면 보너스 값을 깎아 먹어요.`(55행) · `10,000P 브랜드라도 요금 차액이 약 9만 원을 넘으면 남는 게 없습니다.`(59행) |
-| 4대 상위 원칙 | **pass** | ① 공식 약관 1:1(연장 반영 날짜 ✓) · ② 혜택·걸림돌 ✓ · ③ 문체·손익 ✓ · ④ 제목·썸네일·이미지 정합 ✓ |
-| 독자 결제 테스트 | **통과** | 메리어트 공식 오퍼 → 코드 `S2449` 적용 → 2박·1인 1실·단체 제외·블랙아웃 확인까지 막히는 조건 없음 |
+| **비교 조건 원문 증거** | **채움 ✓** | 표 42~46행 `다이아몬드+More 68박` · `다이아몬드 38박` · `플래티나 20박` · `브론즈 10박` · `일반 회원 5박` · `파트너십은 **2027년 1월 19일부터 순차 개시**합니다.`(28행) · `실적 카운트는 **2027년 1월 1일 이후 체크아웃**한 IHG 숙박부터예요.`(30행) · `(2026년 12월 27일 조회 기준)`(22행) |
+| **걸림돌 원문 증거** | **채움 ✓** | `2026년에 체크아웃한 숙박은 소급되지 않습니다.`(32행) · `1) OTA나 여행사로 잡으면 실적이 붙나요? → 아닙니다. IHG 공식 사이트·공식 앱·LINE 미니앱 직접 예약만 인정됩니다.`(62행) · `3) 이 실적은 다음 해로 넘어가나요? → 넘어가지 않습니다.`(66행) · `4) 일본 밖 무등급 회원은요? → 신청 수가 한도에 닿으면 그 프로그램 연도의 남은 기간 지급이 중단될 수 있습니다.`(68행) · `4) 보너스 실적은 다음 해로 이월되지 않습니다.`(82행) · `6) 기존 IHG 국내 호텔 우대는 **2027년 3월부터 순차 종료**되고, 예약은 **2027년 2월 28일**까지 받습니다.`(86행) |
+| 4대 상위 원칙 | **pass** | ① 공식 페이지·FAQ 1:1 ✓ · ② 혜택·걸림돌 — 소급 없음·직접 예약만·이월 불가·한도·기존 우대 종료 ✓ · ③ 문체·손익 ✓ · ④ 서식 ✓ |
+| 독자 결제 테스트 | **통과** | ANA 마일리지 클럽·IHG One Rewards 계정 연동(2027년 1월 시작, 1월 19일 순차 개시) → IHG 공식 채널 예약 → 1월 1일 이후 체크아웃부터 실적 반영까지 막히는 조건 없음 |
 
-반영 후 `REVIEW_PRE` `40f4b08` PASS → **`pass` 확정**. 잔여 권장: 썸네일 둘째 줄·로고 제거. **발행 유의**: 실거래가 사유 필드의 체크인프로모 채팅 예외 보고는 저장소에서 확인 불가 → ⑤ 예약 발행 전 확인.
+### 원문 대조 (2026-12-27 19:38 KST · 웹 직접 열람)
+
+- **공식**: `ana.co.jp/ja/jp/promotion/amc/ihg/` — `当プログラムは2027年1月19日から順次開始いたします` · `ダイヤモンドサービス＋Moreのお客様：68泊 / ダイヤモンドサービス：38泊 / プラチナサービス：20泊 / ブロンズサービス：10泊 / ステイタスをお持ちでない…5泊` · `マイルとポイントの相互交換は2027年2月から開始予定` · FAQ `ステイタスマッチへの登録は 2027年1月に開始予定` · `2027年1月1日以降にチェックアウトした対象宿泊から開始` · `2026年12月31日までにチェックアウトした宿泊は遡ってカウントされません` · `IHG公式サイト、IHG公式アプリ、またはLINEミニアプリからの直接予約による宿泊のみが対象` · `ポイントを利用した無料宿泊特典での宿泊でも獲得できます` · `翌年への繰り越し宿泊数の対象外` · `マイルストーン特典は、20泊から100泊まで` · `既存の会員特典は、2027年3月より順次終了いたします。（ご予約は2027年2月28日まで）`
+- 결론: 직전 필수 3건 + PRE 지적 전건 반영 확인. 수치·일정·채널·제외 1:1 일치 → **`pass` 확정**.
+
+권장(필수 아님): 없음(특이 지적 없음). 94행 `개시일인 2027년 1월 19일 이후 안내가 바뀌지 않았는지 한 번 더 보세요.`는 공식 FAQ 권고 톤과 맞음.
 
 ---
 
-## 5) 2027-01-05 17:00 신한카드 × 호텔스닷컴 국내외 호텔 10% 즉시 할인 `SHINHAN10` — B형 · 수정 재검수
+## 6) 2027-01-06 17:00 대한항공 × 호텔신라 국내 최대 15%·해외 최대 20% 할인 — A형 · 수정 재검수 · 슬롯 교환 후
 
-- 대상 초안: `blog/drafts/2027-01-05-shinhan-hotelsdotcom-10.md` (커밋 `edbce7c`, blob `e88d841c`, 2026-12-27 16:11:36 KST)
-- 판정: **pass** (발행 가능 · 누적 revise 2/3 유지)
-- 누적 revise 횟수: **2/3** (원고 메타 `- revise 횟수: 2/3` 유지 · 이번 2차 `pass` 무가산)
-- 이력: `ca3f3e3` 초안(11:57) → PRE `ca3f3e3` REVISE(13:38) → 뚱이 수정 `a08e744`(13:51)·`e4c0022`(13:55) → PRE `e4c0022` PASS(15:32) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:27) → **이번 2차 재검수 `pass`**
-- 메타: 발행 예정일 `2027-01-05` · 슬롯 `정기-오후` · 상태 `초안` · 글 타입 `B` · 쇼핑커넥트 `접이식 우산 (B형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
-- 제목: `신한카드 호텔스닷컴 10% 할인, 코드 SHINHAN10` (31자 · 공백 제외 26자)
+- 대상 초안: `blog/drafts/2027-01-06-koreanair-hotelshilla-discount.md` (커밋 `c538796`, blob `b029e3e0`, 2026-12-27 18:26:50 KST)
+- 판정: **pass** (발행 가능 · 누적 revise 3/3 유지)
+- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 3/3` 유지 · 이번 2차 `pass` 무가산)
+- 이력: `ca3f3e3` 초안(11:57) → PRE `ca3f3e3` REVISE(13:38) → 뚱이 수정 `a08e744`(13:51)·`b7f46a0`(13:55) → PRE `b7f46a0` REVISE(15:32) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:27) → 1차 최종 `fcfac39` **`revise` 3/3**(18:05) → 뚱이 수정 `c538796`(18:26:50, 슬롯 `정기-오전`→`정기-오후` 교환 포함) → PRE `a6ab7af` PASS(19:27) → **이번 2차 재검수 `pass`**
+- 메타: 발행 예정일 `2027-01-06` · 슬롯 **`정기-오후`** (교환 반영 ✓) · 상태 `초안` · 글 타입 `A` · 쇼핑커넥트 `보조배터리 파우치 (A형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
+- 제목: `대한항공×호텔신라 국내 최대 15%·해외 최대 20% 할인` (32자 · 공백 제외 26자)
 
-### 직전 `e02f005` 지시 반영 확인 (필수 2건 + 권장 1건 반영, 1건 미반영)
+### 직전 `fcfac39` 지시 반영 확인 (필수 4건 + 권장 5건)
 
-| # | 직전 지시 | 반영 | 확인 (`edbce7c` 현재 행) |
+| # | 직전 지시 | 반영 | 확인 (`c538796` 현재 행) |
 | --- | --- | --- | --- |
-| 필수 1 | 다중 객실 문구 정정 — 47행 → `다중 객실 예약에는 쿠폰이 적용되지 않습니다.` | **반영 ✓** | 46행 `다중 객실 예약에는 쿠폰이 적용되지 않습니다.` (공식 `다중 객실 예약에는 적용 불가`) ✓ |
-| 필수 2 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 2/3 복사 | **반영 ✓** | 14행 `- revise 횟수: 2/3` · `확인 필요` 줄 없음 ✓ |
-| 권장 3 | 51행 리워드 문구에 `호텔스닷컴 리워드 약관상` 기준 밝히기 | **반영 ✓** | 50행 `호텔스닷컴 리워드 약관상 쿠폰을 쓰면 리워드 적립은 되지 않아요.` ✓ |
-| 권장 4 | 공식에 있는 `최소 숙박 1박 이상`·`콜센터·고객지원 불가`·`VRBO·HomeAway 제외` 한 줄씩 추가 | 미반영(권장) | 조건 불릿(40~44행)에 아직 없음 → 권장 유지 |
-
-### 항목별 결과
-
-| 항목 | 결과 | 내용 |
-| --- | --- | --- |
-| 중복 | pass | `posts/`·`blog/drafts/`에 호텔스닷컴 글 없음(신규) |
-| 외부 링크 | pass | URL·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 카드·호텔 할인 → 쇼핑커넥트 대상 · 메타 8행 `접이식 우산 (B형 말미 1건)` ↔ 60행 `[쇼핑커넥트 카드: 접이식 우산]` 1건 · 58행 괄호+이모지 브릿지 → 62~64행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | `posts/` 최근 7편 `접이식 우산` **0건** + `blog/drafts/` 미발행 초안(본인 제외) `접이식 우산` **1회**(`2026-12-31-all-accor-mastercard-breakfast.md`) = 1회(2회 미만) ✓ |
-| 썸네일 | pass | `images/blog-shinhan-hotelsdotcom-10-thumbnail.png` **1080×1080 RGB** 실물 확인 — 틸 대각선 스트라이프+흰 카드 위 **`호텔스닷컴 10%` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · 숫자 `10%`는 27행 표와 일치 |
-| 본문 이미지 | pass | `images/blog-shinhan-hotelsdotcom-10-body.png` **1792×1344 RGB** 실사진형(서울 야경이 보이는 호텔 객실, 글자·로고 없음) — B형 ‘실사진 전용’ 충족 ✓ · 표+인포그래픽 중복 아님 ✓ · 23행 `[본문 이미지: …]` ✓ |
-| 마감일·기간 | pass | 19행 `예약은 **2027년 12월 31일**까지, 투숙은 2028년 3월 31일까지예요.` · 29~30행 `예약 기간 2026년 12월 11일~2027년 12월 31일` / `투숙 기간 2028년 3월 31일까지` ↔ 신한카드 공식 이벤트 2015138(12-27 17:43 KST 재확인) `예약 기간: 2026.12.11~2027.12.31` · `여행 기간: 2026.12.11~2028.03.31` ✓ |
-| 원문 팩트 — 할인·카드 | pass | 17행 `**10% 즉시 할인**` · 27~32행 표(할인율·코드 `SHINHAN10`·예약/투숙 기간·사용 횟수 고객당 5회·대상 카드 신한카드 개인 신용·체크카드) ↔ 공식 `국내외 숙박 10% 즉시 할인` · `쿠폰 코드: SHINHAN10` · `사용 횟수 제한: 고객당 5회` · `신한카드 개인 신용, 체크카드 고객`(법인/BC/선불/기프트 제외) ✓ · 34행 `할인은 세금과 수수료를 뺀 요금에 붙어요` ↔ `세금, 수수료 또는 추가비용 전 가격에서 할인 적용` ✓ |
-| 원문 팩트 — 조건·제외 | pass | 40~44행 전용 링크 경유·선결제만·앱 불가·호텔 단독·법인/BC/선불/기프트 제외 ↔ 공식 `바로가기 페이지를 통해서 예약/결제 시에만`, `앱에서는 사용 불가`, `예약 시점에 선결제하는 경우에만`, `호텔 단독 예약에만 적용`, `항공+호텔 패키지 … 사용 불가`, `법인/BC/선불/기프트카드 제외` ✓ · 48행 제외 호텔·제3자 베드뱅크 제외 ↔ `특정 제외 호텔 목록 적용`, `제3자 베드뱅크가 제공하는 숙박시설 제외` ✓ · 54행 `수량이 한정돼 있어 조기 종료될 수 있습니다` ↔ `수량 한정, 소진 시 조기 종료` ✓ |
-| 다중 객실 문구 | pass | 46행 `다중 객실 예약에는 쿠폰이 적용되지 않습니다.` ↔ 공식 `다중 객실 예약에는 적용 불가` 1:1 ✓ (전 회차 지적 해소) |
-| 리워드 문구 | pass | 50행 `호텔스닷컴 리워드 약관상 쿠폰을 쓰면 리워드 적립은 되지 않아요.` — 출처 기준 명시 ✓ |
-| 실거래가 예시 | pass (사유) | 15행 `- 실거래가 조회 불가 사유: 전용 링크 경유·선결제 조건에서만 쿠폰 적용 결제액이 표시돼 크론에서 대표 호텔 적용 전후 금액 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ · 36행 `최종 결제 화면에서 실제로 빠지는 금액을 확인하세요.` · 34행 세금·수수료 제외 기준 ✓ · **예외 보고 완료는 저장소에서 확인 불가 → ⑤ 발행 전 확인** |
-| 문체·어미 | pass | `~합니다`·`~해요`·`~습니다` 섞임, 피동 0건 · `lint_style.py` FAIL 0건 · 어미 연속 0 · 문단 호흡 0 |
-| 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
-| 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
-| 조회 기준일 | pass | 21행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
-| 제목 | pass | 31자, `코드 SHINHAN10` 명사형 종결 · 제목 `10%` ↔ 표 27행 1:1 ✓ |
-| 글 타입·구조 | pass | 메타 `- 글 타입: B` ✓ · 결론 1문장(17행) → 요약표 6행(25~32행) → 조건 불릿(40~44행) → 유의(46~56행) → 말미 ✓ · B형 본문 이미지 실사진 ✓ · **직전 1편 = ANA×IHG A(01-05 10:00) → 비연속 ✓ · 후보 포함 최근 5편 `[에어프레미아 B, 밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 후보 B]` = B 2·A 2·C 1 ✓** |
-| 볼드·서식 | pass | 표 첫 열 볼드 · 코드 `SHINHAN10` 볼드 ✓ · 본문 볼드 ≥3 ✓ · 10% 초과 수치 없음(`10%`는 경계) |
-| 손익 결론 | pass | 52행 `리워드를 모으는 분이라면 10% 할인과 적립 중 어느 쪽이 큰지 견줘 보세요.` · 56행 `마감이 2027년 말까지라 급하지는 않지만, 여행 일정이 정해지면 먼저 잡아 두세요.` ✓ |
-| 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
-| **비교 조건 원문 증거** | **채움 ✓** | `신한카드로 호텔스닷컴 국내외 숙박을 선결제하면 **10% 즉시 할인**을 받습니다.`(17행) · `예약은 **2027년 12월 31일**까지, 투숙은 2028년 3월 31일까지예요.`(19행) · `(2026년 12월 27일 조회 기준)`(21행) · 표 27~32행 `10% 즉시 할인 (세금·수수료 제외 요금 기준)` · `**SHINHAN10**` · `고객당 5회` · `신한카드 개인 신용·체크카드` · 메타 `- 실거래가 조회 불가 사유: …`(15행) |
-| **걸림돌 원문 증거** | **채움 ✓** | `• 선결제만 되고 현장결제는 안 됩니다`(41행) · `• 앱에서는 쓸 수 없고 웹에서 예약해야 합니다`(42행) · `• 호텔 단독 예약만 되고 항공+호텔 패키지는 빠집니다`(43행) · `• 법인·BC·선불·기프트 카드는 대상이 아닙니다`(44행) · `다중 객실 예약에는 쿠폰이 적용되지 않습니다.`(46행) · `제외 호텔 목록이 따로 있고, 제3자 베드뱅크 예약도 빠집니다.`(48행) · `호텔스닷컴 리워드 약관상 쿠폰을 쓰면 리워드 적립은 되지 않아요.`(50행) · `수량이 한정돼 있어 조기 종료될 수 있습니다.`(54행) |
-| 4대 상위 원칙 | **pass** | ① 공식 이벤트 1:1 ✓ · ② 혜택·걸림돌 — 다중 객실·제외 호텔·리워드 미적립 ✓ · ③ 문체·손익 ✓ · ④ 서식 ✓ |
-| 독자 결제 테스트 | **통과** | 신한카드 이벤트 페이지 → 전용 링크 → 웹 예약·선결제 → 쿠폰 코드 `SHINHAN10` 적용 → 최종 결제 금액 확인까지 막히는 조건 없음 |
-
-반영 후 `REVIEW_PRE` `40f4b08` PASS → **`pass` 확정**. 잔여 권장: 공식에 있는 `최소 숙박 1박 이상`·`콜센터·고객지원 불가`·`VRBO·HomeAway 제외` 한 줄씩 추가. **발행 유의**: 실거래가 예외 보고(체크인프로모 채팅) 확인 필요.
-
----
-
-## 6) 2027-01-06 10:00 대한항공 × 호텔신라 국내 최대 15%·해외 최대 20% 할인 — A형
-
-- 대상 초안: `blog/drafts/2027-01-06-koreanair-hotelshilla-discount.md` (커밋 `edbce7c`, blob `ccaca265`, 2026-12-27 16:11:36 KST)
-- 판정: **revise** (수정 후 재확인 — 해외(베트남) 대상 호텔 2곳·중국 소재 신라호텔 제외 조건 누락, 제목 `해외 20%`의 `최대` 누락, 도입 5문장)
-- 누적 revise 횟수: **3/3** (원고 메타 `- revise 횟수: 2/3` · 이번 2차 `revise` +1 → **3/3**. 뚱이는 메타에 그대로 복사)
-- 이력: `ca3f3e3` 초안(11:57) → PRE `ca3f3e3` REVISE(13:38) → 뚱이 수정 `a08e744`(13:51)·`b7f46a0`(13:55) → PRE `b7f46a0` REVISE(15:32) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:27) → **이번 1차 최종 검수 `revise` 3/3**
-- 메타: 발행 예정일 `2027-01-06` · 슬롯 `정기-오전` · 상태 `초안` · 글 타입 `A` · 쇼핑커넥트 `보조배터리 파우치 (A형 말미 1건)` · 실거래가 조회 불가 사유 ✓ · 16행 `- 확인 필요:` 남아 있음 · 조회 기준일 `2026-12-27`
-- 제목: `대한항공×호텔신라 국내 최대 15%·해외 20% 할인` (29자 · 공백 제외 24자)
-- **글 타입 시퀀스 경보(별건)**: 후보 포함 최근 5편 `[밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 후보 A]` = **A 3회** → §2-3 ‘최근 5편 동일 타입 최대 2회’ 초과. §4-3에 따라 재작성 지시가 아니라 아래 ‘글 타입 시퀀스’ 절의 경보·슬롯 교환 요청으로 처리(01-06 오전 대한항공 호텔신라 A ↔ 01-06 오후 삼성×모두투어 C 자리를 맞바꾸면 두 글 모두 5편 창 통과).
+| 필수 1 | 해외 대상 호텔·중국 제외 반영 — 37·55·72행 | **반영 ✓** | 37행 `다만 지금 할인 대상 호텔은 베트남 신라모노그램 2곳(다낭·하노이 웨스트레이크)뿐이고, 중국 소재 신라호텔은 빠졌습니다.` · 55행 표 `대상 호텔` 셀 `국내 더 신라 서울·제주, 신라모노그램 강릉, 신라스테이` / `해외 신라모노그램 다낭·하노이 웨스트레이크 2곳, 중국 소재 신라호텔 제외` · 72행 `… 해외 할인 호텔은 베트남 2곳뿐이고 중국 소재 신라호텔은 제외돼요.` (19:40 KST 공식 해외 페이지 `Please note that Shilla hotels located in China are excluded due to the vendor's circumstances.` · 참여 호텔 `Shilla Monogram Danang`·`Shilla Monogram Hanoi Westlake` 2곳 · 국내 페이지 `THE SHILLA(Seoul·Jeju)`·`Shilla Monogram Gangneung`·`Shilla Stay` ✓) |
+| 필수 2 | 제목 `해외 20%` → `해외 최대 20%` | **반영 ✓** | 1행 `# 대한항공×호텔신라 국내 최대 15%·해외 최대 20% 할인` (32자) — 공식 `Up to 20% off * For Danang, the benefit applies to stays of 2 nights or more.` ✓ |
+| 필수 3 | 도입 5문장 → 4문장 이내 (경계일 문장을 1) 절로 이동) | **반영 ✓** | 도입 17·19·21·23행 4문장 ✓ · 경계일 문장 47행 `이용 기간이 2027년 3월 31일까지라, 3월 31일 체크아웃은 인정되고 4월 1일 체크아웃부터는 제외됩니다.` 로 이동 ✓ |
+| 필수 4 | 메타 정리 — `확인 필요` 삭제 · 원문에 해외 페이지 병기 · `revise 횟수` 3/3 복사 | **반영 ✓** | `확인 필요` 줄 없음 · 6행 원문에 `해외 「신라모노그램 베트남 할인 프로모션」 (… 2026-12-27 재확인)` 병기 · 14행 `- revise 횟수: 3/3` ✓ |
+| 권장 5 | 경계일 문장을 `이용 기간` 문구에 기대 표현 | **반영 ✓** | 47행 `이용 기간이 2027년 3월 31일까지라, …` ✓ |
+| 권장 6 | 3) 세 줄에 `1) 2) 3)` 번호 | 미반영(권장) | 64·66·68행 번호 없음 — `lint_style.py` 경고 0 유지(각 줄 2문장) |
+| 권장 7 | 해외 2곳 무료 조식 구체화 | 미반영(권장) | 60행 `호텔에 따라 조식·식음·사우나 추가 혜택이 붙는 곳도 있어요.` 그대로 |
+| 권장 8 | 항공권 직접 구매 문장 1)·4) 중복 정리 | 미반영(권장) | 41·74행 두 번 나옴 |
+| 권장 9 | 슬롯 교환(01-06 오전↔오후) | **반영 ✓** | 이 초안 `- 슬롯: 정기-오후` · 삼성×모두투어 `9cabd6b` `[meta-only]` `- 슬롯: 정기-오전` — 사용자 결정 2026-12-27 교환 ✓ |
 
 ### 항목별 결과
 
 | 항목 | 결과 | 내용 |
 | --- | --- | --- |
 | 중복 | pass | `posts/`·`blog/drafts/`에 대한항공×호텔신라 글 없음(신규) |
-| 외부 링크 | pass | URL·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 항공·호텔 제휴 → 쇼핑커넥트 대상 · 메타 8행 `보조배터리 파우치 (A형 말미 1건)` ↔ 85행 `[쇼핑커넥트 카드: 보조배터리 파우치]` 1건 · A형 4) 뒤 ✓ · 83행 괄호+이모지 브릿지 → 87~89행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | `posts/` 최근 7편 `보조배터리 파우치` **0건** + `blog/drafts/` 미발행 초안(본인 제외) `보조배터리 파우치` **1회**(`2027-01-01-malaysia-enrich-status-match.md`) = 1회(2회 미만) ✓ |
-| 썸네일 | pass | `images/blog-koreanair-hotelshilla-discount-thumbnail.png` **1080×1080 RGB** 실물 확인 — 짙은 버건디 바탕+금색 아치선 위 **`신라호텔 최대 20%` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · 숫자 `20%`는 18·53행 1:1 ✓ |
-| 본문 이미지 | pass | `images/blog-koreanair-hotelshilla-discount-body.png` **1792×1344 RGB** 실사진형(호텔 로비·한옥 정원, 글자·로고 없음) — 전 회차 지적한 인포그래픽 교체 완료, 표+인포그래픽 중복 아님 ✓ · 30행 `[본문 이미지: …]` ✓ |
-| 마감일·기간 | pass (표현 1) | 24·55·79행 `이용 기간 **2027년 3월 31일**까지` ↔ 대한항공 공식 이벤트(12-27 17:42 KST 재확인) `이용 기간 2026년 11월 1일 ~ 2027년 3월 31일`(국내·해외 동일) ✓ · 26행 경계일 `3월 31일 체크아웃까지 인정, 4월 1일 체크아웃부터 제외` — 공식에는 `이용 기간`만 있으므로 ‘이용 기간(3/31) 안에 체크아웃’ 기준임을 문장으로 분명히(권장) |
-| 원문 팩트 — 할인율 | pass | 18·52~53행 `국내 최대 15%` · `해외 최대 20%` ↔ 국내 페이지 `최대 15% 할인` · 해외 페이지 `최대 20% 할인 (단, 다낭의 경우 2박 이상 투숙 시 혜택 적용)` ✓ · 81행 `신라모노그램 다낭은 **2박 이상** 조건` ✓ |
-| **원문 팩트 — 대상 호텔·제외** | **revise** | 54행 표 `**대상 호텔**` 셀(`서울·제주신라호텔, 신라모노그램, 신라스테이` / `호텔마다 할인율이 다를 수 있음`) · 38행 `한국에서 출발하는 베트남·중국행 국제선도 대상입니다.` · 71행 `… 한국 출발 베트남·중국행 대한항공 국제선 탑승객입니다.` ↔ 대한항공 공식 **해외** 페이지 `신라모노그램 베트남 할인 프로모션` · **`* 중국 소재 신라호텔은 업체측 사정으로 제외되었습니다.`** · 할인 대상 호텔 탭 = **베트남 다낭(신라모노그램 다낭)·베트남 하노이(신라모노그램 하노이 웨스트레이크)** 2곳 → 원고에는 **중국 소재 신라호텔 제외**도 **해외 대상 호텔 2곳**도 없어, 중국행 탑승객이 시안·옌청 호텔을 찾으면 대상이 아님 (수정 지시 1) |
-| 원문 팩트 — 대상 노선·자격 | pass | 20~22·36~46행 `해외발 한국행 대한항공 국제선(편도·왕복)`, `국내선·한국 출발 일본·미주행 제외` ↔ 국내 페이지 `프로모션 기간 내 해외발 한국행 대한항공 국제선 구매 고객 (편도/왕복 무관)` · `대한항공 홈페이지/앱/콜센터/지점에서 항공권 구매한 고객 한정` ✓ · 44행 `모든 탑승객의 SKYPASS 번호` ↔ 유의사항 `각각의 탑승객의 대한항공 SKYPASS 회원번호가 입력되어야` ✓ · 46행 `호텔 예약 링크는 대상 고객에게만 공개, 탑승 증빙 요구 가능` ↔ `숙소 예약 연결 링크는 대상 고객에 한하여 연결 가능`, `체크인 시 … 탑승권을 요청할 수 있습니다` ✓ |
-| 원문 팩트 — 추가 혜택 | pass | 59·81행 `호텔에 따라 조식·식음·사우나 추가 혜택` ↔ 국내 더 신라 `F&B Credit 3만 원`·`3층 식당가 10% 할인(주류/음료 및 A la Carte 제외)`·`사우나 1회 제공(2인, 더 신라 서울점 제외)` · 해외 다낭 `무료 조식`·`미니바 1회 무료`·`망고빙수 1회(2박 이상 시)` ✓ |
-| **제목** | **revise** | 1행 `대한항공×호텔신라 국내 최대 15%·해외 20% 할인` — 공식 해외 페이지는 `최대 20% 할인`(다낭 2박 조건부)인데 제목은 `해외 20%`로 단정 (§3-3 제목 수치 기준 명시 · §5-13) → `해외 최대 20%`로 (수정 지시 2) |
-| **글 타입·구조** | **revise** (도입 5문장) | 메타 `- 글 타입: A` ✓ · 18~26행 도입이 **5문장**(훅 3 + 기간 1 + 경계일 1) — A형 0) `도입은 2~4문장을 넘기지 않습니다` 초과. 26행 경계일 문장을 `1) 대상 노선과 기간` 절로 옮기면 도입 4문장 ✓ (수정 지시 3) · 1) 기간 ✓ → 2) 표 4행(50~55행) ✓ → 3) 질문형 3개(63~67행) ✓ → 4) `1)~6)` 번호 리스트(71~81행) ✓ → 커넥트 → 참고 경로 ✓ · **직전 1편 = 신한 호텔스닷컴 B(01-05 17:00) → 비연속 ✓ · 후보 포함 최근 5편 `[밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 후보 A]` = A 3 ✗ (시퀀스 경보·슬롯 교환 요청, 판정 사유 아님)** |
-| 경계일 예시 | pass | 26행 `2027년 3월 31일 체크아웃까지는 할인 대상이고, 2027년 4월 1일 체크아웃부터는 제외됩니다.` ✓ |
-| 볼드·서식 | pass | 표 첫 열 볼드 · 10% 초과 할인율 `최대 15%`·`최대 20%` 빨간 볼드(18·52~53행) ✓ · 3) 질문 줄에 `1) 2) 3)` 번호 없음 → 권장 |
-| 손익 결론 | pass | 18행 `같은 숙박 요금이면 국내 최대 15%보다 해외 최대 20%에서 빠지는 금액이 더 큽니다.` · 40행 `국내선이나 한국 출발 일본·미주행 항공권만 있으면 호텔 할인도 **0원**입니다.` ✓ |
-| 문체·어미 | pass | `~입니다`·`~해요`·`~습니다` 섞임, 피동 0건 · `lint_style.py` FAIL 0건 · 어미 연속 0 · 문단 호흡 0 |
+| 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
+| 쇼핑커넥트 | pass | 항공·호텔 제휴 → 쇼핑커넥트 대상 · 메타 8행 `보조배터리 파우치 (A형 말미 1건)` ↔ 86행 `[쇼핑커넥트 카드: 보조배터리 파우치]` 1건 · A형 4) 뒤 ✓ · 84행 괄호+이모지 브릿지 → 88·90행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
+| 커넥트 중복 | pass | `posts/` 최근 7편 `보조배터리 파우치` **1회**(01-01 말레이시아 Enrich) + `blog/drafts/` 미발행 초안 8편(본인 제외) `보조배터리 파우치` **0건** = 1회(2회 미만) ✓ |
+| 썸네일 | pass | `images/blog-koreanair-hotelshilla-discount-thumbnail.png` **1080×1080 RGB** 실물 확인 — 짙은 버건디 바탕+금색 아치선 위 **`신라호텔 최대 20%` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · `20%`는 54행·17행 1:1 ✓ |
+| 본문 이미지 | pass | `images/blog-koreanair-hotelshilla-discount-body.png` **1792×1344 RGB** 실사진형(호텔 로비·한옥 정원, 글자·로고 없음) — 표+인포그래픽 중복 아님 ✓ · 27행 `[본문 이미지: …]` ✓ |
+| 마감일·기간 | pass | 23·56·80행 `이용 기간 **2027년 3월 31일**까지` ↔ 19:40 KST 공식 국내·해외 `Reservation & Stay Period: Nov 1, 2026 ~ Mar 31, 2027` ✓ · 47행 경계일 ✓ |
+| 원문 팩트 — 할인율 | pass | 17·53~54행 `국내 최대 15%` · `해외 최대 20%` ↔ 국내 `Up to 15% off` · 해외 `Up to 20% off * For Danang, the benefit applies to stays of 2 nights or more.` ✓ · 54·82행 `신라모노그램 다낭은 2박 이상 조건` ✓ |
+| 원문 팩트 — 대상 호텔·제외 | pass | 37·55·72행 ↔ 해외 페이지 `Shilla Monogram Vietnam Discount Promotion` · `Shilla hotels located in China are excluded due to the vendor's circumstances.` · 참여 2곳(다낭·하노이 웨스트레이크) · 국내 페이지 `THE SHILLA Seoul·Jeju`·`Shilla Monogram Gangneung`·`Shilla Stay` ✓ |
+| 원문 팩트 — 대상 노선·자격 | pass | 19~21·33~45행 `해외에서 출발해 한국으로 오는 대한항공 국제선` · `한국에서 출발하는 베트남·중국행 국제선도 대상` · `국내선이나 한국 출발 일본·미주행은 들어가지 않아요` · `항공권은 대한항공 홈페이지·앱·콜센터·지점에서 직접` · `모든 탑승객의 SKYPASS 번호` · `호텔 예약 링크는 대상 고객에게만 공개되고, 탑승 증빙을 요구받을 수 있습니다` ↔ 국내 페이지 `Customers purchasing Korean Air international flights departing from overseas` · `Limited to tickets purchased via the Korean Air website, mobile app, call center, or branch offices` · 해외 페이지 `international flights departing from Korea to Vietnam` · 약관 `each passenger's Korean Air SKYPASS membership number must be entered` · `The accommodation booking link is accessible only to eligible customers.` · `You may be requested to present your boarding pass … at check-in.` ✓ |
+| 원문 팩트 — 추가 혜택 | pass | 60·82행 `호텔에 따라 조식·식음·사우나 추가 혜택이 붙는 곳도 있어요` ↔ 해외 다낭 `Free breakfast`·`Free minibar`·`Free mango shaved ice`, 하노이 `Free breakfast`·`10% F&B discount`·`Free minibar`, 국내 더 신라 `KRW 30,000 F&B Credit`·`10% discount at 3F restaurants`·`Complimentary sauna access for 2`, 신라스테이 `COVA Coffee Coupon` ✓ |
+| 실거래가 예시 | pass (사유) | 15행 `- 실거래가 조회 불가 사유: 호텔 예약 링크가 대상 고객에게만 공개돼 크론에서 호텔별 실제 할인 요금 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ |
+| 문체·어미 | pass | `~입니다`·`~해요`·`~습니다` 섞임, 피동 0건 · `lint_style.py` **FAIL 0 · 경고 0** |
 | 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
 | 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
-| 조회 기준일 | pass | 28행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
-| 실거래가 예시 | pass (사유) | 15행 `- 실거래가 조회 불가 사유: 호텔 예약 링크가 대상 고객에게만 공개돼 크론에서 호텔별 실제 할인 요금 미조회, 예약 전 실조회 또는 예외 보고 후 진행` ✓ · **예외 보고 완료는 저장소에서 확인 불가 → ⑤ 발행 전 확인** |
+| 조회 기준일 | pass | 25행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
+| 제목 | pass | 32자, `할인` 명사형 종결, 서술형 종결 0 · `국내 최대 15%`·`해외 최대 20%` ↔ 표 53~54행 1:1 ✓ |
+| 글 타입·구조 | pass | 메타 `- 글 타입: A` ✓ · 도입 4문장(17~23행) ✓ → 1) 대상 노선·기간(29~47행) ✓ → 2) 표 4행(51~56행) ✓ → 3) 질문형 3개(64~68행) ✓ → 4) `1)~6)`(72~82행) ✓ → 커넥트 → 참고 경로 ✓ · 표 첫 열 볼드 ✓ · **직전 1편 = 삼성×모두투어 C(01-06 09:40) → 비연속 ✓ · 후보 포함 최근 5편 `[포시즌스 C, ANA×IHG A, 호텔스닷컴 B, 삼성×모두투어 C, 후보 A]` = C 2·A 2·B 1 ✓ (슬롯 교환으로 A 3회 경보 해소)** |
+| 볼드·서식 | pass | 표 첫 열 볼드 · 10% 초과 할인율 `최대 15%`·`최대 20%` 빨간 볼드(17·53~54행) ✓ |
+| 손익 결론 | pass | 17행 `같은 숙박 요금이면 국내 최대 15%보다 해외 최대 20%에서 빠지는 금액이 더 큽니다.` · 21행 `국내선이나 한국 출발 일본·미주행 항공권만 있으면 호텔 할인도 **0원**입니다.` ✓ |
 | 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
-| 4대 상위 원칙 | **revise** | ① 실거래 1:1 — 해외 대상 호텔·중국 제외 누락, 제목 `최대` 누락 · ② 혜택·걸림돌 — 제외 조건 누락 · ③ 문체 ✓ · ④ 서식 — 도입 5문장 |
-| 독자 결제 테스트 | **미통과** | 중국행 항공권을 산 독자가 신라호텔 시안·옌청을 찾으면 대상이 아님 — 제외 문구·베트남 2곳 명시가 없으면 혼선 |
+| **비교 조건 원문 증거** | **채움 ✓** | 53행 `국내 신라 계열 · 최대 15%` · 54행 `해외 신라 계열 · 최대 20% · 신라모노그램 다낭은 2박 이상 조건` · 55행 `국내 더 신라 서울·제주, 신라모노그램 강릉, 신라스테이` / `해외 신라모노그램 다낭·하노이 웨스트레이크 2곳, 중국 소재 신라호텔 제외`(55행) · `2027년 3월 31일까지`(56행) · `3월 31일 체크아웃은 인정되고 4월 1일 체크아웃부터는 제외됩니다.`(47행) · `(2026년 12월 27일 조회 기준)`(25행) · 메타 `- 실거래가 조회 불가 사유: …`(15행) |
+| **걸림돌 원문 증거** | **채움 ✓** | `국내선이나 한국 출발 일본·미주행 항공권만 있으면 호텔 할인도 **0원**입니다.`(21행) · `항공권은 대한항공 홈페이지·앱·콜센터·지점에서 직접 사야 합니다.`(41행) · `예약할 때 모든 탑승객의 SKYPASS 번호를 넣어야 해요.`(43행) · `호텔 예약 링크는 대상 고객에게만 공개되고, 탑승 증빙을 요구받을 수 있습니다.`(45행) · `호텔마다 할인율과 조식·식음·사우나 추가 혜택이 다르고, 신라모노그램 다낭은 **2박 이상** 조건이 붙습니다.`(82행) |
+| 4대 상위 원칙 | **pass** | ① 공식 국내·해외 페이지 1:1 ✓ · ② 혜택·걸림돌 — 중국 제외·베트남 2곳·다낭 2박·직접 구매·SKYPASS·링크 제한 ✓ · ③ 문체·손익 ✓ · ④ 제목 `최대`·도입 4문장·이미지 ✓ |
+| 독자 결제 테스트 | **통과** | 대한항공 프로모션 → 대상 항공권 직접 구매·SKYPASS 입력 → 호텔 예약 링크(대상 고객만) → 베트남 2곳 중 선택·다낭 2박 조건 확인까지 막히는 조건 없음 |
 
-### 원문 대조 (2026-12-27 17:42~17:50 KST · 브라우저 직접 열람)
+### 원문 대조 (2026-12-27 19:40 KST · 웹 직접 열람)
 
-- **대한항공 프로모션 목록**: `Korean Air & Hotel Shilla Domestic Discount Partnership Promotion` · `호텔신라 해외 할인 제휴 프로모션` — 둘 다 `이벤트 기간 2026년 11월 01일 ~ 2027년 03월 31일`
-- **국내**: `koreanair.com/contents/promotion/list/2026/2611shilla` — `혜택 대상: 프로모션 기간 내 해외발 한국행 대한항공 국제선 구매 고객 (편도/왕복 무관) * 대한항공 홈페이지/앱/콜센터/지점에서 항공권 구매한 고객 한정` · `이용 기간: 2026년 11월 1일 ~ 2027년 3월 31일` · `할인 혜택: 최대 15% 할인` · 할인 대상 호텔 탭 `더 신라`(서울·제주, F&B Credit 3만 원·3층 식당가 10% 할인·사우나 1회(2인, 서울 제외)) / `신라모노그램` / `신라스테이` · 유의사항 `SKYPASS 회원`, `각 탑승객 SKYPASS 회원번호 입력`, `숙소 예약 연결 링크는 대상 고객에 한하여`, `탑승권 요청할 수 있습니다`, `제휴사 예산 소진 시 조기 종료`
-- **해외**: `koreanair.com/contents/promotion/list/2026/2611shillaint` — `신라모노그램 베트남 할인 프로모션` · **`* 중국 소재 신라호텔은 업체측 사정으로 제외되었습니다.`** · `이용 기간: 2026년 11월 1일 ~ 2027년 3월 31일` · `할인 혜택: 최대 20% 할인 * 단, 다낭의 경우 2박 이상 투숙 시 혜택 적용` · 할인 대상 호텔 탭 `베트남 | 다낭`(신라모노그램 다낭 — 무료 조식·미니바 1회·망고빙수 1회(2박 이상)) / `베트남 | 하노이`(신라모노그램 하노이 웨스트레이크 — 무료 조식·F&B 10% 할인·미니바 1회) · 같은 유의사항
-- 결론: 할인율·기간·자격·추가 혜택은 1:1 일치. **해외 대상 호텔 2곳·중국 소재 신라호텔 제외**와 **제목 최대 20%** 정정 필요.
+- **국내**: `koreanair.com/contents/promotion/list/2026/2611shilla` — `Korean Air & Hotel Shilla Domestic Discount Partnership Promotion` · `Customers purchasing Korean Air international flights departing from overseas during the promotion period (one-way or round-trip)` · `November 1, 2026 ~ March 31, 2027` · `Up to 15% off` · `THE SHILLA`(Seoul·Jeju: `KRW 30,000 F&B Credit`·`10% discount at 3F restaurants`·`Complimentary sauna access for 2` 서울 제외) · `Shilla Monogram Gangneung` · `Shilla Stay`(`COVA Coffee Coupon`)
+- **해외**: `koreanair.com/contents/promotion/list/2026/2611shillaint` — `Korean Air × Hotel Shilla Overseas Discount Partnership Promotion` · `Shilla Monogram Vietnam Discount Promotion` · `Please note that Shilla hotels located in China are excluded due to the vendor's circumstances.` · `Applicable to customers purchasing Korean Air international flights departing from Korea to Vietnam during the promotion period (one-way or round-trip)` · `Nov 1, 2026 ~ Mar 31, 2027` · `Up to 20% off * For Danang, the benefit applies to stays of 2 nights or more.` · 참여 `Shilla Monogram Danang`(Free breakfast·Free minibar·Free mango shaved ice) · `Shilla Monogram Hanoi Westlake`(Free breakfast·10% F&B discount·Free minibar) · `You may be asked to present proof of your Korean Air flight upon check-in` · `You may be requested to present your boarding pass`
+- 결론: 직전 필수 4건 전건 반영 확인. 할인율·기간·호텔·제외·노선·자격 1:1 일치, 슬롯 교환 반영 완료 → **`pass` 확정**.
 
-## 수정 지시
-
-**필수 (원칙 ①·②·§3-3·§5-13·§3-A A형 0) — 하나라도 남으면 `pass` 불가**
-
-1. **해외 대상 호텔·중국 제외 반영 — 38·54·71행 (§3-3 · 원칙 ②)**
-   - 54행 표 `**대상 호텔**` 셀 우측(또는 표 아래 한 줄): `국내 더 신라 서​울·제주, 신라모노그램 강릉, 신라스테이 / 해외 신라모노그램 다낭·하노이 웨스트레이크 2곳(중국 소재 신라호텔은 제외)` — 공식 `* 중국 소재 신라호텔은 업체측 사정으로 제외되었습니다.` 기준.
-   - 38행 `한국에서 출발하는 베트남·중국행 국제선도 대상입니다.` → `한국에서 출발하는 베트남·중국행 국제선도 대상이지만, 지금 할인 대상 호텔은 베트남 신라모노그램 2곳(다낭·하노이 웨스트레이크)뿐이고 중국 소재 신라호텔은 빠졌습니다.`로 정정(문장이 길면 빈 줄로 나눠).
-   - 71행 1) 항목도 같은 취지로 `… 한국 출발 베트남·중국행 대한항공 국제선 탑승객(해외 할인 호텔은 베트남 2곳)` 보완.
-2. **제목 `해외 20%` → `해외 최대 20%` — 1행 (§3-3 제목 수치 · §5-13)**: `# 대한항공×호텔신라 국내 최대 15%·해외 최대 20% 할인` (32자 · 공백 제외 26자) — 공식 해외 페이지 `최대 20% 할인`, 다낭은 2박 이상 조건부.
-3. **도입 5문장 → 4문장 이내 — 18~26행 (§3-A A형 0)**: 26행 `2027년 3월 31일 체크아웃까지는 할인 대상이고, 2027년 4월 1일 체크아웃부터는 제외됩니다.`를 `1) 대상 노선과 기간` 절(34행 아래)로 옮김. 도입은 18·20·22·24행 4문장으로 맞춤.
-4. **메타 정리 — 6·16행 (§4-1)**: 16행 `- 확인 필요:` 삭제(시작일은 공식 이벤트 기간 2026-11-01~2027-03-31로 확인 완료) · 6행 `- 원문:`에 해외 페이지(`Korean Air & Hotel Shilla Overseas …`·`신라모노그램 베트남 할인 프로모션`)도 병기 · `- revise 횟수: 2/3` → **`- revise 횟수: 3/3`** 복사.
-
-**권장 (필수 아님)**
-
-5. 26행 경계일 문장은 옮길 때 `이용 기간이 2027년 3월 31일까지라, 3월 31일 체크아웃은 인정되고 4월 1일 체크아웃부터는 제외됩니다.`로 공식 문구(`이용 기간`)에 기대는 표현으로.
-6. 3) 헷갈리는 예외 세 줄(63·65·67행)에 `1) 2) 3)` 번호를 붙여 A형 3) 형식 맞추기 (§3-A A형 3)).
-7. 59행 `호텔에 따라 조식·식음·사우나 추가 혜택이 붙는 곳도 있어요.` — 해외 2곳은 `무료 조식`이 기본 포함이므로 `해외 다낭·하노이는 무료 조식이 기본이고, 국내 더 신라는 F&B 크레디트·사우나가 붙습니다.`처럼 한 줄 구체화 여지.
-8. 42·73행 `항공권은 대한항공 홈페이지·앱·콜센터·지점에서 직접 사야 합니다` — 같은 문장이 1)과 4)에 두 번 나옴 → 한쪽 정리.
-9. **슬롯 교환 요청(글 타입 시퀀스 경보)**: 아래 ‘글 타입 시퀀스’ 절 참조 — 01-06 오전(대한항공 호텔신라 A)과 01-06 오후(삼성×모두투어 C) 자리를 맞바꾸면 두 글 모두 5편 창 통과. 교환 시 두 초안 메타 `- 슬롯:`·`- 발행 예정일:`을 `[meta-only]`로 동기화.
-
-반영 후 `REVIEW_PRE` 재검수 → `REVIEW.md` 재검수 순서로 확인합니다. 이번 판정으로 누적 `3/3`에 도달합니다(§1-2 `revise` 3회 반복 — 방향 결정은 송지민 님 몫).
+권장(필수 아님): ① 3) 세 줄에 `1) 2) 3)` 번호 ② 60행 해외 2곳 무료 조식 구체화 ③ 41·74행 직접 구매 문장 중복 정리. **발행 유의**: `- 실거래가 조회 불가 사유`의 체크인프로모 채팅 예외 보고 완료는 저장소에서 확인 불가 → ⑤ 예약 발행 전 확인. 01-06 **정기-오후** 슬롯(16:30~17:30)으로 예약, `posts/2027-01-06-koreanair-hotelshilla-discount.json` 기록 시 `type: "A"`·`shopping_connect`(`보조배터리 파우치`) 필수.
 
 ---
 
-## 7) 2027-01-06 17:00 삼성카드 × 모두투어 해외여행 100만원당 최대 6만원 — C형 · 수정 재검수
+## 7) 2027-01-06 09:40 삼성카드 × 모두투어 해외여행 100만원당 최대 6만원 — C형 · 슬롯 교환 후 재확인 (`[meta-only]`)
 
-- 대상 초안: `blog/drafts/2027-01-06-samsung-modetour-discount.md` (커밋 `edbce7c`, blob `55e95ab8`, 2026-12-27 16:11:36 KST)
+- 대상 초안: `blog/drafts/2027-01-06-samsung-modetour-discount.md` (커밋 `9cabd6b` `[meta-only]`, blob `fa0162dc`, 2026-12-27 18:26:53 KST. 본문 마지막 변경 `edbce7c` 16:11:36)
 - 판정: **pass** (발행 가능 · 누적 revise 2/3 유지)
 - 누적 revise 횟수: **2/3** (원고 메타 `- revise 횟수: 2/3` 유지 · 이번 2차 `pass` 무가산)
-- 이력: `ca3f3e3` 초안(11:57) → PRE `ca3f3e3` REVISE(13:38) → 뚱이 수정 `a08e744`(13:51) → PRE `a08e744` PASS(15:32) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:28) → **이번 2차 재검수 `pass`**
-- 메타: 발행 예정일 `2027-01-06` · 슬롯 `정기-오후` · 상태 `초안` · 글 타입 `C` · 쇼핑커넥트 `캐리어 파우치 (C형 말미 1건)` · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
+- 이력: `ca3f3e3` 초안(11:57) → PRE `ca3f3e3` REVISE(13:38) → 뚱이 수정 `a08e744`(13:51) → PRE `a08e744` PASS(15:32) → 최종 `e02f005` **`revise` 2/3**(15:55) → 뚱이 수정 `edbce7c`(16:11) → PRE `40f4b08` PASS(17:28) → 1차 최종 `fcfac39` **`pass` 2/3**(18:05) → `9cabd6b` `[meta-only]` 슬롯 교환(18:26:53) → `acb08ca` posts 예약 기록(19:23:08, `2027-01-06T09:40:00+09:00`) → PRE `a6ab7af` PASS(19:27) → **이번 2차 재검수 `pass`**
+- 메타: 발행 예정일 `2027-01-06` · 슬롯 **`정기-오전`** (교환 반영 ✓) · 상태 `초안` · 글 타입 `C` · 쇼핑커넥트 `캐리어 파우치 (C형 말미 1건)` · `확인 필요` 삭제 ✓ · 조회 기준일 `2026-12-27`
 - 제목: `삼성카드×모두투어 해외여행 100만원당 최대 6만원` (28자 · 공백 제외 24자)
 
-### 직전 `e02f005` 지시 반영 확인 (필수 4건 + 권장 2건 반영, 1건 미반영)
+### 직전 검수 반영·변경 확인 (`fcfac39` pass → `9cabd6b`)
 
-| # | 직전 지시 | 반영 | 확인 (`edbce7c` 현재 행) |
+| # | 확인 항목 | 결과 | 확인 (`9cabd6b` 현재 행) |
 | --- | --- | --- | --- |
-| 필수 1 | 예약 경로 조건 추가 — 삼성카드 여행 내 모두투어 / 61행 문구 정정 | **반영 ✓** | 40행 `삼성카드 여행 메뉴에서 모두투어로 들어가거나 전용 바로가기로 예약하고 대상 카드로 결제해야 합니다.` · 42행 `다른 경로로 예약하면 할인에서 빠집니다.` · 66행 `… 삼성카드 여행에서 모두투어 상품을 잡으면 결제 단계에서 받는 할인이라 챙길 이유가 있어요.` ✓ |
-| 필수 2 | 할인 기준 추가 — 세금·봉사료·추가 비용 제외 금액 | **반영 ✓** | 32행 `할인은 세금과 봉사료, 추가 비용을 뺀 금액에 붙으니, 200만 원 예시도 그 기준 위에서 봐야 해요.` ✓ |
-| 필수 3 | 총 할인 상한 문구 정정 — 31행 | **반영 ✓** | 30행 `공식 페이지에는 총 할인 상한 표기가 없습니다.` · 34행 `결제 화면에 찍히는 최종 할인액을 기준으로 보세요.` ✓ |
-| 필수 4 | 메타 정리 — `확인 필요` 삭제 · `revise 횟수` 2/3 복사 | **반영 ✓** | 14행 `- revise 횟수: 2/3` · `확인 필요` 줄 없음 ✓ |
-| 권장 5 | `간편결제로 내면 빠지는 경우가 있어요` → `간편결제는 제외됩니다` | **반영 ✓** (중복 1) | 44행 `간편결제는 제외됩니다.` + 46행 `삼성페이·카카오페이·PayPal·PAYCO 결제는 제외됩니다.` — 같은 말이 두 줄 → 한 줄로 합치면 깔끔(권장) |
-| 권장 6 | `조기 소진` → `카드사 및 제휴사 사정으로 변경/중단` | **반영 ✓** | 70행 `카드사 및 제휴사 사정으로 변경·중단될 수 있고, 마감은 **2027년 2월 28일**입니다.` ✓ |
-| 권장 7 | `삼성카드 탈회 이력`·`일부 상품 변경·취소·환불 불가/취소수수료` 한 줄씩 | 미반영(권장) | — |
+| 1 | `fcfac39` pass 판정 후 본문 변경 여부 | **무변경 ✓** | `9cabd6b` diff = 12행 `- 슬롯: 정기-오후` → `- 슬롯: 정기-오전` 1줄뿐(본문·이미지·제목 동일) → 기존 대조 결과(삼성카드 3766948, 17:48 KST 확인) 유효 |
+| 2 | 슬롯 교환 반영 — 호텔신라와 01-06 오전↔오후 교환 | **반영 ✓** | 이 초안 `정기-오전` ↔ `c538796` 호텔신라 `정기-오후` · 사용자 결정 2026-12-27 |
+| 3 | `posts/` 예약 기록과 메타 슬롯 일치 | **일치 ✓** | `acb08ca` `posts/2027-01-06-samsung-modetour-discount.json` `publish_at 2027-01-06T09:40:00+09:00`(정기-오전 09:30~10:30 창 안 ✓) · `type: "C"` ✓ · 제목·`shopping_connect`(여행용 파우치 세트… 캐리어 파우치) ✓ |
+| 4 | `e02f005` 필수 4건 반영 | 유지 ✓ | 40·42행 예약 경로(`삼성카드 여행 메뉴에서 모두투어…`) · 32행 할인 기준(세금·봉사료·추가 비용 제외) · 30행 `총 할인 상한 표기 없음` · 메타 `확인 필요` 삭제 ✓ |
 
 ### 항목별 결과
 
 | 항목 | 결과 | 내용 |
 | --- | --- | --- |
 | 중복 | pass | `posts/`·`blog/drafts/`에 삼성카드×모두투어 글 없음(신규) |
-| 외부 링크 | pass | URL·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
-| 쇼핑커넥트 | pass | 카드·여행 할인 → 쇼핑커넥트 대상 · 메타 8행 `캐리어 파우치 (C형 말미 1건)` ↔ 74행 `[쇼핑커넥트 카드: 캐리어 파우치]` 1건 · 72행 괄호+이모지 브릿지 → 76~78행 참고 경로 2줄 ✓ · 여행 커넥트 0건 |
-| 커넥트 중복 | pass | `posts/` 최근 7편 `캐리어 파우치` **0건** + `blog/drafts/` 미발행 초안(본인 제외, 옛 파일명 재고 초안 `2026-12-25-jejuair-80-sale`은 발행분 `posts/2026-12-24-jejuair-80-sale.json`의 옛 파일명이라 제외) `캐리어 파우치` **1회**(`2027-01-01-all-accor-koreanair-skypass-2x.md`) = 1회(2회 미만) ✓ |
+| 외부 링크 | pass | 본문 `http/https`·도메인·`@checkinpromo`·타 사이트·쿠팡파트너스·`내돈내산`·CTA 박스 **0건** |
+| 쇼핑커넥트 | pass | 카드·여행 할인 → 쇼핑커넥트 대상 · 메타 8행 `캐리어 파우치 (C형 말미 1건)` ↔ 74행 `[쇼핑커넥트 카드: 캐리어 파우치]` 1건 · 72행 괄호+이모지 브릿지 → 76·78행 참고 경로 2줄 ✓ · `posts/` 기록의 실제 상품명(`여행용 파우치 세트 압축 파우치 …`)과 카테고리 일치 ✓ |
+| 커넥트 중복 | pass | `posts/` 최근 7편(본인 01-06 09:40 제외) `캐리어 파우치` **0건** + `blog/drafts/` 미발행 초안 8편(본인 제외) `캐리어 파우치` **1회**(`2027-01-01-all-accor-koreanair-skypass-2x.md`) = 1회(2회 미만) ✓ |
 | 썸네일 | pass | `images/blog-samsung-modetour-discount-thumbnail.png` **1080×1080 RGB** 실물 확인 — 크림 바탕+모서리 주황 둥근 사각형 위 **`모두투어 최대 6만원` 한 줄만 크게** ✓ · 배지·요약·작은 글씨 없음 ✓ · `6만원`은 18·60·68행과 1:1 ✓ |
-| 본문 이미지 | pass | `images/blog-samsung-modetour-discount-body.png` **1080×720 RGB** 3카드 — `6만원 / 100만원당 최대` · `2~6개월 / 무이자할부` · `2월 28일 / 결제 마감` — 본문 18·20·50행과 1:1 ✓ · C형 표 없음 → 중복 아님 ✓ · 24행 `[본문 이미지: …]` ✓ |
-| 마감일·기간 | pass | 20·70행 `**2027년 2월 28일**` ↔ 삼성카드 공식 이벤트 3766948(12-27 17:48 KST 안내문 재확인) `행사기간: 예약 및 결제 2026.12.24(목) ~ 2027.02.28(일) (카드승인일 기준)` ✓ |
-| 원문 팩트 — 혜택·카드·할부 | pass | 18행 `**100만 원당 4만 원 또는 6만 원** 즉시할인` · 38행 `삼성 개인 신용카드… **가족카드도 포함**` · 44~46행 `삼성페이·카카오페이·PayPal·PAYCO 제외` · 50행 `**5만 원 이상** 결제하면 **2~6개월 무이자할부**` · 52행 `상품별 특전도… 객실당 1개` ↔ 공식 `① 100만원당 40,000원/60,000원 즉시할인 ② 5만원이상 결제시 2~6개월 무이자할부 ③ 상품별 특전`, `삼성개인신용카드(가족카드 포함)`, `삼성페이, 카카오페이, PayPal, PAYCO 등을 통한 간편결제건 제외`, `특전은 객실당 1개 제공` ✓ |
+| 본문 이미지 | pass | `images/blog-samsung-modetour-discount-body.png` **1080×720 RGB** 3카드 — `6만원 / 100만원당 최대` · `2~6개월 / 무이자할부` · `2월 28일 / 결제 마감` — 본문 18·50·70행과 1:1 ✓ · C형 표 없음 → 중복 아님 ✓ · 24행 `[본문 이미지: …]` ✓ |
+| 마감일·기간 | pass | 20·70행 `**2027년 2월 28일**` ↔ 삼성카드 공식 이벤트 목록 `할인, 무이자할부, 특전 고객이 검증한 모두투어 26.12.24 ~ 27.02.28` ✓ |
+| 원문 팩트 — 혜택·카드·할부 | pass | 18행 `**100만 원당 4만 원 또는 6만 원** 즉시할인` · 38행 `삼성 개인 신용카드… **가족카드도 포함**` · 46행 `삼성페이·카카오페이·PayPal·PAYCO 결제는 제외됩니다.` · 50행 `**5만 원 이상** 결제하면 **2~6개월 무이자할부**` · 52행 `상품별 특전도… 객실당 1개` ↔ 공식 `① 100만원당 40,000원/60,000원 즉시할인 ② 5만원이상 결제시 2~6개월 무이자할부 ③ 상품별 특전`, `삼성개인신용카드(가족카드 포함)`, `삼성페이, 카카오페이, PayPal, PAYCO 등을 통한 간편결제건 제외`, `특전은 객실당 1개 제공` ✓ |
 | 예약 경로 조건 | pass | 40~42행 ↔ 공식 `삼성카드 여행 내 모두투어 접속 또는 아래 ‘바로가기’ 누르기`, `삼성카드 여행 외 다른 경로로 예약한 경우 행사대상에서 제외` ✓ |
 | 할인 산정 기준 | pass | 32행 ↔ 공식 `할인은 세금 및 봉사료, 추가 비용이 제외된 금액 기준으로 적용` ✓ |
-| 총 할인 상한 문구 | pass | 30행 `공식 페이지에는 총 할인 상한 표기가 없습니다.` — 공식 이벤트 페이지에 상한 표기 없음 ✓ · 62행 `22%` 부정 설명 ✓ |
-| 문체·어미 | pass | `~합니다`·`~해요`·`~입니다` 섞임, 피동 0건(전 회차 지적 `제외로 안내됩니다` 해소 ✓) · `lint_style.py` FAIL 0건 · 어미 연속 0 · 문단 호흡 0 |
+| 총 할인 상한 문구 | pass | 30행 `공식 페이지에는 총 할인 상한 표기가 없습니다.` ✓ · 62행 `22%` 부정 설명 ✓ |
+| 문체·어미 | pass | `~합니다`·`~해요`·`~입니다` 섞임, 피동 0건 · `lint_style.py` **FAIL 0 · 경고 0** |
 | 금지 표현 | pass | `lint_style.py` 금지 표현 0건 |
 | 게이트 3종 | pass | 플레이스홀더·내부 경로·`010` 전화번호 **0건** |
 | 조회 기준일 | pass | 22행 `(2026년 12월 27일 조회 기준)` 괄호 1회 · 메타 7행 ✓ |
 | 소제목 | pass | C형 `Q.` 단독 질문 **6개**(16·26·36·48·56·64행) |
-| 글 타입·구조 | pass | 메타 `- 글 타입: C` ✓ · 첫머리 질문+즉답(16~20행) ✓ → Q&A 6개 ✓ → 표 없음 ✓ · 숫자·조건 비교(100만 원당 4만/6만, 200만 원 8~12만, 22% vs 4~6%) ✓ · 질문 문장 외 볼드 ≥3 ✓ · 말미 브릿지(72행) → 커넥트(74행) → 참고 경로 2줄(76~78행) ✓ · **직전 1편 = 대한항공 호텔신라 A(01-06 10:00) → 비연속 ✓ · 후보 포함 최근 5편 `[신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 호텔신라 A, 후보 C]` = C 2·A 2·B 1 ✓** |
+| 글 타입·구조 | pass | 메타 `- 글 타입: C` ✓ · 첫머리 질문+즉답(16~20행) ✓ → Q&A 6개 ✓ → 표 없음 ✓ · 숫자·조건 비교(100만 원당 4만/6만, 200만 원 8~12만, 22% vs 4~6%) ✓ · 질문 문장 외 볼드 ≥3 ✓ · 말미 브릿지(72행) → 커넥트(74행) → 참고 경로 2줄(76~78행) ✓ · **직전 1편 = 신한 호텔스닷컴 B(01-05 16:50) → 비연속 ✓ · 후보 포함 최근 5편 `[밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 후보 C]` = A 2·C 2·B 1 ✓ (슬롯 교환 후에도 통과)** |
 | 경계일 예시 | 해당 없음 | C형 “기간·체크아웃 경계 있을 때만” |
 | 볼드·서식 | pass | 볼드 ≥3 ✓ · 표 없음(C형) · 10% 초과 수치 없음(22%는 부정 설명) |
-| 손익 결론 | pass | 66~70행 `패키지 여행을 이미 정한 분이라면 … 챙길 이유가 있어요.` / `200만 원 결제에서 최대 12만 원이면 항공 좌석 지정이나 현지 옵션 비용을 메우는 금액입니다.` ✓ |
+| 손익 결론 | pass | 66~70행 `패키지 여행을 이미 정한 분이라면 … 챙길 이유가 있어요.` · `200만 원 결제에서 최대 12만 원이면 항공 좌석 지정이나 현지 옵션 비용을 메우는 금액입니다.` ✓ |
 | 개인정보 | pass | 실명·전화·주소·예약번호 0건 |
 | **비교 조건 원문 증거** | **채움 ✓** | `**100만 원당 4만 원 또는 6만 원** 즉시할인이 붙습니다.`(18행) · `기간은 **2027년 2월 28일**까지예요.`(20행) · `(2026년 12월 27일 조회 기준)`(22행) · `100만 원당 기준을 그대로 두 배로 보면 **8만 원에서 12만 원** 사이로 계산됩니다.`(28행) · `삼성 개인 신용카드가 대상이고 **가족카드도 포함**됩니다.`(38행) · `**5만 원 이상** 결제하면 **2~6개월 무이자할부**가 붙습니다.`(50행) |
-| **걸림돌 원문 증거** | **채움 ✓** | `공식 페이지에는 총 할인 상한 표기가 없습니다.`(30행) · `할인은 세금과 봉사료, 추가 비용을 뺀 금액에 붙으니…`(32행) · `다른 경로로 예약하면 할인에서 빠집니다.`(42행) · `삼성페이·카카오페이·PayPal·PAYCO 결제는 제외됩니다.`(46행) · `비율로 바꾸면 4~6% 수준이라, 22%로 계산하고 예약하면 어긋납니다.`(62행) · `카드사 및 제휴사 사정으로 변경·중단될 수 있고…`(70행) |
+| **걸림돌 원문 증거** | **채움 ✓** | `공식 페이지에는 총 할인 상한 표기가 없습니다.`(30행) · `할인은 세금과 봉사료, 추가 비용을 뺀 금액에 붙으니…`(32행) · `삼성카드 여행 메뉴에서 모두투어로 들어가거나 전용 바로가기로 예약하고 대상 카드로 결제해야 합니다.`(40행) · `다른 경로로 예약하면 할인에서 빠집니다.`(42행) · `삼성페이·카카오페이·PayPal·PAYCO 결제는 제외됩니다.`(46행) · `비율로 바꾸면 4~6% 수준이라, 22%로 계산하고 예약하면 어긋납니다.`(62행) · `카드사 및 제휴사 사정으로 변경·중단될 수 있고…`(70행) |
 | 4대 상위 원칙 | **pass** | ① 공식 1:1 ✓ · ② 혜택·걸림돌 — 예약 경로·할인 기준·간편결제 제외·총 상한 없음 ✓ · ③ 문체 ✓ · ④ 서식 ✓ |
 | 독자 결제 테스트 | **통과** | 삼성카드 여행 → 모두투어 → 예약 → 대상 카드 결제 → 즉시할인·무이자할부·특전 확인까지 막히는 조건 없음 |
 
-반영 후 `REVIEW_PRE` `40f4b08` PASS → **`pass` 확정**. 잔여 권장: 44행 `간편결제는 제외됩니다.`와 46행 목록이 같은 말이라 한 줄로 합치기 · 탈회 이력·취소수수료 한 줄 추가. **발행 유의**: **슬롯 교환 시** 대한항공 호텔신라 A와 01-06 오전 자리를 맞바꾸면 이 글은 `정기-오전`이 됨 — 교환 시 메타 `- 슬롯:`·`- 발행 예정일:` 동기화와 `posts/` 기록 일치 확인.
+### 대조 메모 (2026-12-27 17:48 KST 확인본 · 본문 무변경)
+
+- 삼성카드 공식 이벤트 3766948 안내문: `행사기간: 예약 및 결제 2026.12.24(목) ~ 2027.02.28(일) (카드승인일 기준)` · `① 100만원당 40,000원/60,000원 즉시할인 ② 5만원이상 결제시 2~6개월 무이자할부 ③ 상품별 특전` · `삼성개인신용카드(가족카드 포함)` · `삼성페이, 카카오페이, PayPal, PAYCO 등을 통한 간편결제건 제외` · `삼성카드 여행 외 다른 경로로 예약한 경우 행사대상에서 제외` · `할인은 세금 및 봉사료, 추가 비용이 제외된 금액 기준으로 적용`.
+- 19:41 KST 삼성카드 이벤트 목록에서도 `할인, 무이자할부, 특전 고객이 검증한 모두투어 26.12.24 ~ 27.02.28` 노출 확인.
+- 결론: `[meta-only]` 슬롯 교환 외 변경 없음, `posts/` 기록 일치 → **`pass` 확정**.
+
+권장(필수 아님): 44행 `간편결제는 제외됩니다.`와 46행 목록이 같은 말 — 한 줄로 합치기 · 탈회 이력·취소수수료 한 줄(이전 회차 권장 유지).
 
 ---
 
-## 글 타입 시퀀스 재계산 (§2-3 · 2026-12-27 18:00 KST)
+## 글 타입 시퀀스 재계산 (§2-3 · 2026-12-27 19:45 KST)
 
-- 판정 집합(§2-3: `posts/*.json` `type` 보유분 + `type` 없는 기사는 해당 `blog/drafts/` 메타 `- 글 타입:`으로 보완, **`hold`·`폐기` 제외**, 같은 기사는 1건, 발행 예정일 → 실제/슬롯 대표 시각 오름차순(정기-오전 10:00 · 특별-낮 13:30 · 정기-오후 17:00 · 특별-저녁 20:00), **D형 투명 처리**, 옛 파일명 재고 초안 제외):
-  - 12-23 20:10 대한항공 보너스 핫픽 **A** · 12-24 12:22 제주항공 80% **D** → D 투명 · 12-24 20:00 KB×트립닷컴 **A** · 12-25 10:10 캐세이 **A** · 12-25 17:20 IHG 2배 **A** · 12-25 19:30 NOL 현대카드 **A** · 12-27 10:20 에어서울 제주 **A** · 12-28 10:20 PP카드 김해 **C** · 12-28 17:20 PP카드 나고야 **A** · 12-29 10:00 IHG 포인트 구매 **C** · 12-29 17:00 에어부산 **A** · **12-30 10:00 힐튼 APAC B** · 12-30 16:40 반얀트리 **C** (게시 예약 확정 · `posts/2026-12-30-banyan-tree-busan-first-discovery.json`) · **12-31 10:00 아코르 신규 4배 A** · 12-31 17:00 ALL×마스터카드 **C** · **01-01 10:00 말레이시아 Enrich B** · 01-01 17:00 ALL×대한항공 **A** · **01-02 10:00 메리어트 EMEA B** · 01-02 17:00 워커힐 **A** · 01-03 10:10 포포인츠 **C** (게시 예약 확정) · 01-03 16:50 에어프레미아 **B** (게시 예약 확정 · `posts/2027-01-03-airpremia-talk-id-8-15.json`) · 01-04 10:00 밀레니엄 **A** · 01-04 17:00 신한 포시즌스 **C** · 01-05 10:00 ANA×IHG **A** · **01-05 17:00 신한 호텔스닷컴 B** · **01-06 10:00 대한항공 호텔신라 A** · **01-06 17:00 삼성×모두투어 C**
-  - (12-29 10:00 모닝캄 C는 `hold` 제외. `2026-12-24-jejuair-max80-sale`은 `폐기` 제외. 12-30 반얀트리·01-03 포포인츠는 이번에 `posts/` 기록이 생겨 `미발행 초안`에서 `posts`로 이동 — 시각은 각각 16:40·10:10으로 종전 슬롯 순서 그대로.)
-- **이번 7편 중 6편 규칙 충족, 1편(대한항공 호텔신라) 5편 반복 초과**:
+- 판정 집합(§2-3: `posts/*.json` `type` 보유분 + `type` 없는 기사는 해당 `blog/drafts/` 메타 `- 글 타입:`으로 보완, **`hold`·`폐기` 제외**, 같은 `slug`는 1건, 발행 예정일 → 실제/슬롯 대표 시각 오름차순, **D형 투명 처리**, 옛 파일명 재고 초안 제외):
+  - 12-23 20:10 대한항공 보너스 핫픽 **A** · 12-24 12:22 제주항공 80% **D** → D 투명 · 12-24 20:00 KB×트립닷컴 **A** · 12-25 10:10 캐세이 **A** · 12-25 17:20 IHG 2배 **A** · 12-25 19:30 NOL 현대카드 **A** · 12-27 10:20 에어서울 제주 **A** · 12-28 10:20 PP카드 김해 **C** · 12-28 17:20 PP카드 나고야 **A** · 12-29 10:00 IHG 포인트 구매 **C** · 12-29 17:00 에어부산 **A** · **12-30 10:00 힐튼 APAC B** · 12-30 16:40 반얀트리 **C** · **12-31 10:00 아코르 신규 4배 A** · **12-31 17:00 ALL×마스터카드 C** · 01-01 09:50 말레이시아 Enrich **B** · 01-01 17:00 ALL×대한항공 **A** · 01-02 10:10 메리어트 EMEA **B** · 01-02 17:00 워커힐 **A** · 01-03 10:10 포포인츠 **C** · 01-03 16:50 에어프레미아 **B** · **01-04 10:00 밀레니엄 A** · 01-04 16:40 신한 포시즌스 **C** · **01-05 10:00 ANA×IHG A** · 01-05 16:50 신한 호텔스닷컴 **B** · **01-06 09:40 삼성×모두투어 C** (슬롯 교환·posts `acb08ca`) · **01-06 17:00 대한항공 호텔신라 A** (슬롯 교환)
+  - (12-29 10:00 모닝캄 C는 `hold` 제외 · `2026-12-24-jejuair-max80-sale`은 `폐기` 제외 · 12-26 에어프레미아 카카오페이·파라다이스시티 posts는 `type` 없는 기존 기록이라 건너뜀 · 01-01 말레이시아·01-02 메리어트·01-04 포시즌스·01-05 호텔스닷컴·01-06 삼성은 이번에 posts 기록이 생겨 실제 예약 시각(09:50·10:10·16:40·16:50·09:40)으로 합산)
+- **`01-06` 슬롯 교환 실측: 이뤄짐 ✓** — `9cabd6b` `[meta-only]` 삼성×모두투어 `정기-오후`→`정기-오전`(01-06 09:40 게시) · `c538796` 대한항공 호텔신라 `정기-오전`→`정기-오후`(01-06 17:00). 교환 전 `[밀레니엄 A, 포시즌스 C, ANA×IHG A, 호텔스닷컴 B, 호텔신라 A]` = **A 3** 위반이 교환 후 아래처럼 두 편 모두 5편 창 통과로 해소됨.
+- **이번 7편 전원 규칙 충족 (A 3회 경보 해소)**:
   - 힐튼 APAC B — 직전 에어부산 A → 비연속 ✓ · `[김해 C, 나고야 A, IHG 포인트 C, 에어부산 A, 후보 B]` = C 2·A 2·B 1 ✓
   - 아코르 신규 4배 A — 직전 반얀트리 C → 비연속 ✓ · `[IHG 포인트 C, 에어부산 A, 힐튼 APAC B, 반얀트리 C, 후보 A]` = C 2·A 2·B 1 ✓
-  - 말레이시아 Enrich B — 직전 ALL×마스터카드 C → 비연속 ✓ · `[힐튼 APAC B, 반얀트리 C, 아코르 4배 A, ALL×마스터카드 C, 후보 B]` = B 2·C 2·A 1 ✓
-  - 메리어트 EMEA B — 직전 ALL×대한항공 A → 비연속 ✓ · `[아코르 4배 A, ALL×마스터카드 C, Enrich B, ALL×대한항공 A, 후보 B]` = A 2·B 2·C 1 ✓
-  - 신한 호텔스닷컴 B — 직전 ANA×IHG A → 비연속 ✓ · `[에어프레미아 B, 밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 후보 B]` = B 2·A 2·C 1 ✓
-  - **대한항공 호텔신라 A — 직전 신한 호텔스닷컴 B → 비연속 ✓ · 그러나 `[밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 후보 A]` = A 3 ✗ (최대 2회 초과)** → 메타에 `- 타입 변경 사유:` 없음 → §4-3 **경보 대상**(재작성 지시 아님). **경보 조치: 체크인프로모 채팅에 경보 보고 + 01-06 오전(호텔신라 A)·오후(삼성×모두투어 C) 슬롯 순서 교환 확인 요청** — 교환하면 호텔신라 A 창 `[포시즌스 C, ANA×IHG A, 호텔스닷컴 B, 삼성 C, 후보 A]` = C 2·A 2·B 1 ✓, 삼성 C 창 `[밀레니엄 A, 포시즌스 C, ANA×IHG A, 호텔스닷컴 B, 후보 C]` = A 2·C 2·B 1 ✓로 둘 다 통과. 01-06은 모레 이후(오늘 12-27)라 §2-3 예약 순서 변경 가능.
-  - 삼성×모두투어 C — 직전 대한항공 호텔신라 A → 비연속 ✓ · `[신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 호텔신라 A, 후보 C]` = C 2·A 2·B 1 ✓ (단 슬롯 교환 시 위 창으로 대체되어도 통과)
+  - ALL×마스터카드 C — 직전 아코르 4배 A → 비연속 ✓ · `[에어부산 A, 힐튼 APAC B, 반얀트리 C, 아코르 4배 A, 후보 C]` = A 2·C 2·B 1 ✓
+  - 밀레니엄 A — 직전 에어프레미아 B → 비연속 ✓ · `[메리어트 EMEA B, 워커힐 A, 포포인츠 C, 에어프레미아 B, 후보 A]` = B 2·A 2·C 1 ✓
+  - ANA×IHG A — 직전 신한 포시즌스 C → 비연속 ✓ · `[포포인츠 C, 에어프레미아 B, 밀레니엄 A, 신한 포시즌스 C, 후보 A]` = C 2·A 2·B 1 ✓
+  - 대한항공 호텔신라 A (교환 후 01-06 17:00) — 직전 삼성×모두투어 C → 비연속 ✓ · `[신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 삼성×모두투어 C, 후보 A]` = C 2·A 2·B 1 ✓
+  - 삼성×모두투어 C (교환 후 01-06 09:40) — 직전 신한 호텔스닷컴 B → 비연속 ✓ · `[밀레니엄 A, 신한 포시즌스 C, ANA×IHG A, 신한 호텔스닷컴 B, 후보 C]` = A 2·C 2·B 1 ✓
 - D형 `정기-*` 오배정 0건 · 타입 누락 0건.
-- 참고(기존 건): 12-29 10:00 IHG 포인트 구매 C의 후보 포함 최근 5편은 `[NOL A, 에어서울 A, 김해 C, 나고야 A, IHG C]` = A 3·C 2 → 직전 회차 보고한 `A 3회` 사전 예외 경보 유지(재작성 지시 없음). **이번 회차에 대한항공 호텔신라 A 3회가 추가되어, 이 달 타입 시퀀스 경보는 누적 2건째** — §4-3 `경보 월 3회 누적 시 사용자 보고` 기준에 근접하므로 운영 확인 필요.
+- 참고(기존 건): 12-29 10:00 IHG 포인트 구매 C의 사전 예외 경보(A 3회)는 그대로 유효(이번 회차 변경 없음). **이번 회차 신규 타입 시퀀스 경보 0건 — 직전 회차 호텔신라 A 3회 경보는 슬롯 교환으로 해소.**
 
 ---
 
-## 쇼핑커넥트 카테고리 중복·배치 분산 점검 (§3-6 · 2026-12-27 18:00 KST)
+## 쇼핑커넥트 카테고리 중복·배치 분산 점검 (§3-6 · 2026-12-27 19:45 KST)
 
-- **`posts/` 최근 7편**(예약·발행 시각 순): 12-28 10:20 PP카드 김해 → `캐리어 압축팩` · 12-28 17:20 PP카드 나고야 → 여행 커넥트(가이드투어) · 12-29 10:00 IHG 포인트 → `수면 안대` · 12-29 17:00 에어부산 → 여행 커넥트(가이드투어) · 12-30 16:40 반얀트리 → `목베개` · 01-03 10:10 포포인츠 → `캐리어 압축팩` · 01-03 16:50 에어프레미아 → `수면 안대`
-  - (검수 중 `963e7fa`로 01-03 16:50 에어프레미아가 예약 기록되며 새로 들어옴 — 그 전 최근 7편에 있던 12-27 17:10 롯데 `여행 세면 파우치`·12-27 10:20 에어서울 `보조배터리 파우치`는 최근 7편 밖으로 밀림.)
-- **`blog/drafts/` 미발행 초안 전체**(본인 제외 · hold/폐기 제외 · `posts/` 기록이 생긴 반얀트리·포포인츠·IHG 포인트·에어프레미아는 제외 · 옛 파일명 재고 초안 `2026-12-25-jejuair-80-sale` 제외): 12-30 힐튼 `멀티 어댑터` · 12-31 아코르 4배 `여권지갑` · 12-31 ALL×마스터카드 `접이식 우산` · 01-01 ALL×대한항공 `캐리어 파우치` · 01-01 Enrich `보조배터리 파우치` · 01-02 메리어트 EMEA `목베개` · 01-02 워커힐 `여행용 슬리퍼` · 01-04 밀레니엄 `여행용 세탁 파우치` · 01-04 신한 포시즌스 `세면 파우치` · 01-05 ANA×IHG `여권지갑` · 01-05 신한 호텔스닷컴 `접이식 우산` · 01-06 대한항공 호텔신라 `보조배터리 파우치` · 01-06 삼성×모두투어 `캐리어 파우치`
+- **`posts/` 최근 7편**(예약·발행 시각 순): 01-01 09:50 말레이시아 Enrich → `보조배터리 파우치` · 01-02 10:10 메리어트 EMEA → `목베개` · 01-03 10:10 포포인츠 → `캐리어 압축팩` · 01-03 16:50 에어프레미아 → `수면 안대` · 01-04 16:40 신한 포시즌스 → `세면 파우치`(브랜든 행잉 워시백) · 01-05 16:50 신한 호텔스닷컴 → `접이식 우산` · 01-06 09:40 삼성×모두투어 → `캐리어 파우치`(여행용 파우치 세트)
+  - (직전 회차 최근 7편에 있던 12-28 김해 `캐리어 압축팩`·12-28 나고야 여행 커넥트·12-29 IHG `수면 안대`·12-29 에어부산 여행 커넥트·12-30 반얀트리 `목베개`는 최근 7편 밖으로 밀림)
+- **`blog/drafts/` 미발행 초안 전체**(본인 제외 · `hold`/`폐기` 제외 · `posts/` 기록이 생긴 01-01 말레이시아·01-02 메리어트·01-03 포포인츠·01-03 에어프레미아·01-04 포시즌스·01-05 호텔스닷컴·01-06 삼성은 제외 · 옛 파일명 재고 초안 `2026-12-19-trinity-early-bird`·`2026-12-23-koreanair-korea-grand-sale`·`2026-12-25-jejuair-80-sale` 제외): 12-30 힐튼 `멀티 어댑터` · 12-31 아코르 4배 `여권지갑` · 12-31 ALL×마스터카드 `접이식 우산` · 01-01 ALL×대한항공 `캐리어 파우치` · 01-02 워커힐 `여행용 슬리퍼` · 01-04 밀레니엄 `여행용 세탁 파우치` · 01-05 ANA×IHG `여권지갑` · 01-06 대한항공 호텔신라 `보조배터리 파우치`
 
 | 후보 (커넥트) | 대조 대상 건수(본인 제외) | 판정 |
 | --- | --- | --- |
-| 힐튼 APAC (`멀티 어댑터`) | 0 — 밀레니엄 초안이 `여행용 세탁 파우치`로 교체됨 | pass |
+| 힐튼 APAC (`멀티 어댑터`) | 0 — posts 0 · 초안 0 | pass |
 | 아코르 4배 (`여권지갑`) | 1 — ANA×IHG 초안 | pass |
-| 말레이시아 Enrich (`보조배터리 파우치`) | 1 — 대한항공 호텔신라 초안 | pass |
-| 메리어트 EMEA (`목베개`) | 1 — posts 12-30 반얀트리 | pass |
-| 신한 호텔스닷컴 (`접이식 우산`) | 1 — ALL×마스터카드 초안 | pass |
-| 대한항공 호텔신라 (`보조배터리 파우치`) | 1 — 말레이시아 Enrich 초안 | pass |
-| 삼성×모두투어 (`캐리어 파우치`) | 1 — ALL×대한항공 초안 | pass |
+| ALL×마스터카드 (`접이식 우산`) | 1 — posts 01-05 호텔스닷컴 | pass |
+| 밀레니엄 (`여행용 세탁 파우치`) | 0 — posts 0 · 초안 0 | pass |
+| ANA×IHG (`여권지갑`) | 1 — 아코르 4배 초안 | pass |
+| 대한항공 호텔신라 (`보조배터리 파우치`) | 1 — posts 01-01 말레이시아 Enrich | pass |
+| 삼성×모두투어 (`캐리어 파우치`) | 1 — ALL×대한항공 초안(skypass) | pass |
 
-- **배치 전체 분산 점검(최근 7편 + 미발행 초안 13편 = 20편)**: `캐리어 압축팩` 2(김해·포포인츠 posts) · `수면 안대` 2(IHG·에어프레미아 posts) · `목베개` 2(반얀트리 posts·메리어트 EMEA) · `여권지갑` 2 · `접이식 우산` 2 · `보조배터리 파우치` 2 · `캐리어 파우치` 2 · `세면 파우치` 1(신한 포시즌스) · `멀티 어댑터` 1(힐튼) · `여행용 슬리퍼` 1(워커힐) · `여행용 세탁 파우치` 1(밀레니엄) · 여행 커넥트 2(나고야·에어부산) — 각 초안은 ‘본인 제외 1회 이하’로 형식 통과하나, **7개 카테고리가 이미 2회씩 차 있어 추가 초안은 풀 밖 상품으로 가야 함**. 운영 확인 사항으로 남김.
+- **배치 전체 분산 점검(최근 7편 + 미발행 초안 8편 = 15편)**: `캐리어 파우치` 2(삼성 posts·skypass 초안) · `접이식 우산` 2(호텔스닷컴 posts·ALL×마스터카드 초안) · `보조배터리 파우치` 2(말레이시아 posts·호텔신라 초안) · `여권지갑` 2(아코르 4배·ANA×IHG 초안) · `목베개` 1 · `캐리어 압축팩` 1 · `수면 안대` 1 · `세면 파우치` 1 · `멀티 어댑터` 1(힐튼) · `여행용 슬리퍼` 1(워커힐) · `여행용 세탁 파우치` 1(밀레니엄) · 여행 커넥트 0 — 직전 회차 7종 포화에서 **4종 포화로 축소**. 각 초안은 ‘본인 제외 1회 이하’로 형식 통과하나, **포화 4종(캐리어 파우치·접이식 우산·보조배터리 파우치·여권지갑)은 다음 초안에서 피하고 풀 밖 상품으로 가야 함**.
 
 ---
 
 ## 건너뜀 (REVIEW_PRE `REVISE` — 최종 검수 안 함)
 
-- `40f4b08`의 `REVISE` 5편: `2026-12-31-all-accor-mastercard-breakfast.md` · `2027-01-01-all-accor-koreanair-skypass-2x.md` · `2027-01-02-walkerhill-winter-package.md` · `2027-01-04-millennium-hello-2027.md` · `2027-01-05-ana-ihg-partnership-eqn.md`
+- `a6ab7af`의 `REVISE` 2편: `2027-01-01-all-accor-koreanair-skypass-2x.md` (`79c7375`, 표·인포그래픽 중복) · `2027-01-02-walkerhill-winter-package.md` (`2a27a7f`, 표·인포그래픽 중복·상투적 훈계 문구)
 - 대한항공 모닝캄(`6360198`) — **`hold` 유지**
 
 ---
@@ -467,27 +495,27 @@
 ### 공통 기계 검사
 
 - `python3 tools/lint_style.py` — **7편 전부 PASS(FAIL 0건)**:
-  - 힐튼 APAC: 지적 없음 · 아코르 4배: **문단 호흡 경고 2건(65·67행)** · 말레이시아 Enrich: 지적 없음 · 메리어트 EMEA: 지적 없음 · 신한 호텔스닷컴: 지적 없음 · 대한항공 호텔신라: 지적 없음 · 삼성×모두투어: 지적 없음
+  - 힐튼 APAC: 지적 없음 · 아코르 4배: 지적 없음(직전 경고 2건 해소) · ALL×마스터카드: 지적 없음 · **밀레니엄: 문단 호흡 1건(58행 3문장 한 덩어리) + 어미 3연속 1건(60~62행) — PASS이지만 경고 2건 남음** · ANA×IHG: 지적 없음 · 대한항공 호텔신라: 지적 없음 · 삼성×모두투어: 지적 없음
 - 7편 모두 본문 `http/https`·도메인·`@checkinpromo`·쿠팡파트너스·`내돈내산` **0건** · 게이트 3종(플레이스홀더 `○○`·`TBD`, 내부 경로, `010` 전화번호) **0건** · 개인정보 0건.
-- 제목: 힐튼 31자 · 아코르 4배 30자 · 말레이시아 31자 · 메리어트 29자 · 신한 호텔스닷컴 31자 · 대한항공 호텔신라 29자(수정 후 `최대` 추가 시 32자) · 삼성×모두투어 28자 — **서술형 종결 0건**.
-- 이미지 실물 확인: 썸네일 7편 모두 `1080×1080` RGB · 본문 이미지 — 힐튼 `1792×1344`(실사진) · 아코르 4배 `1080×720`(인포그래픽 — 표와 중복) · 말레이시아 `1080×720`(실사진형 라운지) · 메리어트 `1792×1344`(실사진) · 신한 호텔스닷컴 `1792×1344`(실사진) · 대한항공 호텔신라 `1792×1344`(실사진) · 삼성×모두투어 `1080×720`(인포그래픽, C형 표 없음).
-- `GUIDE.md` 최신 커밋 `97ed02a` — 직전 검수 `e02f005` 이후 변경 0건 확인. `REVIEW_PRE.md`는 읽기만 함(수정 없음).
-- **체크인프로모 채팅 예외 보고 확인 필요**: 실거래가 조회 불가 사유 필드가 있는 초안(힐튼 APAC·아코르 4배·메리어트 EMEA·신한 호텔스닷컴·대한항공 호텔신라)은 저장소 밖 채팅 보고라 완료 여부를 확인할 수 없음 → ⑤ 예약 발행 전 확인.
+- 제목: 힐튼 31자 · 아코르 4배 30자 · ALL×마스터카드 30자 · 밀레니엄 33자 · ANA×IHG 29자 · 대한항공 호텔신라 32자 · 삼성×모두투어 28자 — **서술형 종결 0건**.
+- 이미지 실물 확인: 썸네일 7편 모두 `1080×1080` RGB(직전 회차 이후 변경 없음) · 본문 이미지 — 힐튼 `1792×1344`(실사진) · 아코르 4배 `1792×1344`(글자 없는 일러스트, `3d4e60b` 교체) · ALL×마스터카드 `1080×720`(3카드, 357·14 갱신) · 밀레니엄 `1080×720`(호텔 라운지 실사진, `edbce7c` 교체) · ANA×IHG `1080×720`(호텔 객실 실사진, `edbce7c` 교체) · 대한항공 호텔신라 `1792×1344`(실사진) · 삼성×모두투어 `1080×720`(3카드, C형 표 없음).
+- `GUIDE.md` 최신 커밋 `97ed02a` — 직전 검수 `fcfac39` 이후 변경 0건 확인. `REVIEW_PRE.md`는 읽기만 함(수정 없음).
+- **체크인프로모 채팅 예외 보고 확인 필요**: 실거래가 조회 불가 사유 필드가 있는 초안(힐튼 APAC·아코르 4배·ALL×마스터카드·밀레니엄·대한항공 호텔신라)은 저장소 밖 채팅 보고라 완료 여부를 확인할 수 없음 → ⑤ 예약 발행 전 확인.
 
 ---
 
-## 이번 회차 최종 판정 요약 (`40f4b08` · `REVIEW_PRE` PASS 7편)
+## 이번 회차 최종 판정 요약 (`a6ab7af` · `REVIEW_PRE` PASS 7편)
 
 | # | 원고 (커밋) | 발행 슬롯 · 타입 | Gemini `REVIEW_PRE` | 최종 판정 (찐빵이) | 누적 revise | 비고 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `2026-12-30-hilton-apac-sale.md` (`edbce7c`) | 12-30 정기-오전 · B | PASS 17:25 | **`revise`** | **3/3** | **일본 참여 호텔 최소 2박 예외 누락** (공식 페이지 `Minimum 2-night stay required, except in Japan.` · 약관 `reservations made on or after December 4, 2026`) → 표 25행·54행 정정 필수 · 확인 필요 삭제·3/3 복사 · 커넥트 `멀티 어댑터` 0회 ✓ |
-| 2 | `2026-12-31-accor-new-hotels-4x-points.md` (`edbce7c`) | 12-31 정기-오전 · A | PASS 17:25 | **`revise`** | **3/3** | **참여 호텔 40→41곳**(공식 PDF 020214 2쪽 = 41행) + 인포그래픽 재제작 · **표+요약 인포그래픽 중복** 교체 · CET→KST(1/18 07:59) · 환율 기준(1유로≈1,447.9원) · 문단 호흡 경고 2건 · 커넥트 `여권지갑` 1회 ✓ |
-| 3 | `2027-01-01-malaysia-enrich-status-match.md` (`edbce7c`) | 01-01 정기-오전 · B | PASS 17:26 | **`pass`** | **2/3** | 공식 FAQ·약관 1:1(US$199/89/349·매핑·12개월·평생 1회·5영업일·환불 불가·국가 목록 한국 포함·MHapp·Companion Privilege 제외) · 본문 이미지 실사진 교체 ✓ · 커넥트 `보조배터리 파우치` 1회 ✓ · 권장: 썸네일 한 줄화·`결론부터 적으면,` 제거·중단 가능 문구 |
-| 4 | `2027-01-02-marriott-emea-10000-points.md` (`edbce7c`) | 01-02 정기-오전 · B | PASS 17:26 | **`pass`** | **2/3** | 직전 `e02f005` 필수 2건 전건 반영 확인(마감 3/10·투숙 3/14·제목 `~3/10`·메타 정리) — 공식 OFF-262353 페이지·약관 재확인 1:1 ✓ · 커넥트 `목베개` 1회 ✓ · 권장: 썸네일 둘째 줄·로고 제거 |
-| 5 | `2027-01-05-shinhan-hotelsdotcom-10.md` (`edbce7c`) | 01-05 정기-오후 · B | PASS 17:27 | **`pass`** | **2/3** | 직전 `e02f005` 필수 2건 반영 확인(`다중 객실 예약에는 쿠폰이 적용되지 않습니다.`·메타 정리) — 신한카드 2015138 재확인 1:1 ✓ · 커넥트 `접이식 우산` 1회 ✓ · 권장: 최소 1박·콜센터 불가·VRBO 제외 한 줄씩 |
-| 6 | `2027-01-06-koreanair-hotelshilla-discount.md` (`edbce7c`) | 01-06 정기-오전 · A | PASS 17:27 | **`revise`** | **3/3** | **해외(베트남) 대상 호텔 2곳·중국 소재 신라호텔 제외 누락**(공식 해외 페이지 `* 중국 소재 신라호텔은 업체측 사정으로 제외되었습니다.`) · 제목 `해외 20%`→`해외 최대 20%` · 도입 5문장→4문장 · 확인 필요 삭제·3/3 복사 · **타입 시퀀스 A 3회 경보 → 01-06 오전↔오후 슬롯 교환 요청** |
-| 7 | `2027-01-06-samsung-modetour-discount.md` (`edbce7c`) | 01-06 정기-오후 · C | PASS 17:28 | **`pass`** | **2/3** | 직전 `e02f005` 필수 4건 전건 반영 확인(예약 경로·할인 기준·총 상한 문구·메타 정리) — 삼성카드 3766948 안내문 1:1 ✓ · 커넥트 `캐리어 파우치` 1회 ✓ · 권장: 간편결제 문장 중복 정리·탈회 이력 한 줄 |
+| 1 | `2026-12-30-hilton-apac-sale.md` (`70fb3c7`) | 12-30 정기-오전 · B | PASS 19:25 | **`pass`** | **3/3** 유지 | 직전 `fcfac39` 필수 2건 전건 반영(일본 2박 예외 표 24행·55행, 메타 정리 3/3) — Hilton 공식 페이지·약관 19:31 KST 재확인 1:1 ✓ · 커넥트 `멀티 어댑터` 0회 ✓ · 권장: 27행 중복 문장·약관 조건 한 줄·83행 톤·빨간 볼드 |
+| 2 | `2026-12-31-accor-new-hotels-4x-points.md` (`c64ed8e`·`3d4e60b`) | 12-31 정기-오전 · A | PASS 19:25 | **`pass`** | **3/3** 유지 | 직전 `fcfac39` 필수 6건 전건 반영(41곳·글자 없는 일러스트로 표 중복 해소·KST 1/18 07:59·환율 1,447.9원·문단 호흡 경고 0·메타 3/3) — 공식 약관 목록 41곳 직접 집계 ✓ · 커넥트 `여권지갑` 1회 ✓ · 권장: 자동 연동 여행사·객실 표현·`고정` 표현 |
+| 3 | `2026-12-31-all-accor-mastercard-breakfast.md` (`e04264a`) | 12-31 정기-오후 · C | PASS 19:25 | **`pass`** | **2/3** 유지 | 직전 `e02f005` 필수 5건 + PRE 지적 반영(357·14곳·이미지 재제작·내부 메모 삭제·CEST/KST·체크인 제시 문구·Q 문법) — 공식 약관·PDF 021336 재확인 1:1 ✓ · 커넥트 `접이식 우산` 1회 ✓ · 권장: 75·77행 취소 정책 두 줄 합치기 |
+| 4 | `2027-01-04-millennium-hello-2027.md` (`156ffb4`) | 01-04 정기-오전 · A | PASS 19:26 | **`revise`** | **3/3** | 직전 `e02f005` 필수 1~4·6 + PRE 지적 전건 반영(지역·도시, A형 2) 표 이동, 실사진 교체, `여행용 세탁 파우치` 0회, 제목 `최대 27%`) — 그러나 **필수 5 미해소: 3) 절 `1) 2) 3)` 번호 누락 + `lint_style.py` 경고 2건(문단 호흡 1·어미 3연속 1)** → 번호·답 줄 분리·어미 1개 수정 + 메타 3/3 복사 |
+| 5 | `2027-01-05-ana-ihg-partnership-eqn.md` (`5c5c535`) | 01-05 정기-오전 · A | PASS 19:26 | **`pass`** | **2/3** 유지 | 직전 `e02f005` 필수 3건 + PRE 경계일 예시 반영(3) `1)~4)`·4) `1)~6)`·손익 산문 이동·호텔 객실 실사진 교체·경계일 34행) — ANA 공식 페이지·FAQ 19:38 KST 재확인 1:1 ✓ · 커넥트 `여권지갑` 1회 ✓ |
+| 6 | `2027-01-06-koreanair-hotelshilla-discount.md` (`c538796`) | **01-06 정기-오후** · A | PASS 19:27 | **`pass`** | **3/3** 유지 | 직전 `fcfac39` 필수 4건 전건 반영(베트남 2곳·중국 제외 37·55·72행, 제목 `해외 최대 20%`, 도입 4문장, 메타 정리 + 슬롯 `정기-오후` 교환) — 대한항공 국내·해외 공식 페이지 19:40 KST 재확인 1:1 ✓ · 커넥트 `보조배터리 파우치` 1회 ✓ · 타입 시퀀스 A 3회 경보 해소 |
+| 7 | `2027-01-06-samsung-modetour-discount.md` (`9cabd6b` `[meta-only]`) | **01-06 정기-오전** · C | PASS 19:27 | **`pass`** | **2/3** 유지 | `[meta-only]` 슬롯 교환(정기-오후→정기-오전) 외 본문 무변경 — `fcfac39` pass 유효 · `posts/2027-01-06-samsung-modetour-discount.json`(`acb08ca`, 09:40, `type: C`, 캐리어 파우치) 일치 ✓ · 커넥트 `캐리어 파우치` 1회 ✓ |
 
-- 요약: **`pass` 4편(말레이시아 Enrich·메리어트 EMEA·신한 호텔스닷컴·삼성×모두투어, 모두 누적 2/3 유지) · `revise` 3편(힐튼 APAC·아코르 신규 4배·대한항공 호텔신라, 모두 누적 3/3)**.
-- **`needs_user_alert: true`** — 힐튼 APAC · 아코르 신규 4배 · 대한항공 호텔신라 3편이 이번 판정으로 **누적 `revise` 3/3**에 도달(§1-2 `revise` 3회 반복 — 송지민 님 방향 결정 필요). 추가로 대한항공 호텔신라의 **글 타입 시퀀스 A 3회 경보**가 이 달 2건째로 누적.
-- 운영 확인 사항: ① 위 3편 `revise 3/3` 방향 결정, ② 대한항공 호텔신라 ↔ 삼성×모두투어 01-06 슬롯 교환 확인·체크인프로모 채팅 경보, ③ 최근 7편+초안 20편의 쇼핑커넥트 카테고리 7종 2회 포화(추가 초안은 풀 밖 상품으로), ④ 실거래가 조회 불가 사유 5편의 채팅 예외 보고 완료 여부(⑤ 발행 전 확인).
+- 요약: **`pass` 6편(힐튼 APAC·아코르 신규 4배·ALL×마스터카드·ANA×IHG·대한항공 호텔신라·삼성×모두투어) · `revise` 1편(밀레니엄 → 누적 3/3)**.
+- **`needs_user_alert: true`** — 밀레니엄이 이번 판정으로 **누적 `revise` 3/3**에 도달(§1-2 `revise` 3회 반복 — 송지민 님 방향 결정 필요). 수정 지시는 3) 절 번호·문단 호흡 1건으로 좁혀졌고, 나머지 6편은 `pass`이며 그중 힐튼 APAC·아코르 4배·대한항공 호텔신라 3편은 `3/3` 수정본이 `pass`로 확정됐습니다(재 revise 없음).
+- 운영 확인 사항: ① 밀레니엄 `revise 3/3` 방향 결정(계속 수정할지, 보류·폐기할지), ② **`01-06` 슬롯 교환 반영 확인 완료** — 대한항공 호텔신라 `정기-오후`(17:00)·삼성×모두투어 `정기-오전`(09:40 posts), 타입 시퀀스 경보 해소(신규 경보 0건), ③ 최근 7편+초안 15편 쇼핑커넥트 4종 포화(캐리어 파우치·접이식 우산·보조배터리 파우치·여권지갑 — 다음 초안은 풀 밖 상품), ④ 실거래가 조회 불가 사유 5편의 채팅 예외 보고 완료 여부(⑤ 발행 전 확인).
