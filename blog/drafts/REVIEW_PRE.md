@@ -820,3 +820,49 @@
 - 검수 일시: 2026-12-27 17:28 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2026-12-30-hilton-apac-sale.md (`70fb3c7`)
+- 검수 일시: 2026-12-27 19:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2026-12-31-accor-new-hotels-4x-points.md (`c64ed8e`)
+- 검수 일시: 2026-12-27 19:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2026-12-31-all-accor-mastercard-breakfast.md (`e04264a`)
+- 검수 일시: 2026-12-27 19:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-01-all-accor-koreanair-skypass-2x.md (`79c7375`)
+- 검수 일시: 2026-12-27 19:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **REVISE**
+- 핵심 지적:
+  1. §3-2 표·인포그래픽 중복 금지 위반: 혜택과 실제 계산 절에 6행 텍스트 표가 사용되었으나 본문 이미지가 제작 인포그래픽(`images/blog-all-accor-koreanair-skypass-2x-body.png`)으로 지정되어 있음. 텍스트 표를 쓰는 글에는 요약 인포그래픽을 중복 삽입할 수 없으므로 본문 이미지를 실제 공식 공지/조회 스크린샷 또는 실사진으로 교체해야 함.
+
+### 2027-01-02-walkerhill-winter-package.md (`2a27a7f`)
+- 검수 일시: 2026-12-27 19:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **REVISE**
+- 핵심 지적:
+  1. **텍스트 표와 인포그래픽 중복 금지 위반 (§3-2)**: 본문에 4~6행 텍스트 표가 포함되어 있으나, 본문 이미지 메타 및 표시가 `제작 인포그래픽`으로 설정되어 있습니다. 표를 사용하는 글은 요약 인포그래픽 대신 실제 조회 스크린샷이나 실사진을 사용해야 합니다.
+  2. **상투적 훈계 문구 표기 (§3-4 6항)**: `4. 대상과 유의사항` 하단의 `예약 화면에서 같은 날짜 일반 요금과 패키지 요금을 나란히 비교해 보세요.`는 금지된 상투적 훈계 문구입니다. 해당 문장을 삭제하거나 구체적인 체감 팁으로 변경해야 합니다.
+
+### 2027-01-04-millennium-hello-2027.md (`156ffb4`)
+- 검수 일시: 2026-12-27 19:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-05-ana-ihg-partnership-eqn.md (`5c5c535`)
+- 검수 일시: 2026-12-27 19:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-06-koreanair-hotelshilla-discount.md (`c538796`)
+- 검수 일시: 2026-12-27 19:27 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-06-samsung-modetour-discount.md (`9cabd6b`)
+- 검수 일시: 2026-12-27 19:27 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
