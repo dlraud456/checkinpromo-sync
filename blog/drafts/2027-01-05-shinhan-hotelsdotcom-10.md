@@ -2,7 +2,7 @@
 - 카테고리: 카드·호텔 할인
 - 태그: 신한카드, 호텔스닷컴, 호텔할인, SHINHAN10, 국내호텔, 해외호텔
 - 대표 썸네일: images/blog-shinhan-hotelsdotcom-10-thumbnail.png
-- 본문 이미지: images/blog-shinhan-hotelsdotcom-10-body.png (B형: 공식 공지 캡처·실사진으로 교체 필요, 제작 인포그래픽 사용 금지·최종 pass 전 교체)
+- 본문 이미지: images/blog-shinhan-hotelsdotcom-10-body.png (텍스트·로고 없는 실사진형 이미지, 예약 발행 직전 실삽입)
 - 원문: 신한카드 공식 이벤트 「신한카드×호텔스닷컴 국내외 호텔 10% 즉시 할인」 (2026-12-23 열람) — 검수 대조용, 본문에는 링크 넣지 않음
 - 조회 기준일: 2026-12-27
 - 쇼핑커넥트: 접이식 우산 (B형 말미 1건)
