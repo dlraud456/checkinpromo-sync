@@ -906,3 +906,8 @@
 - 검수 일시: 2026-12-28 13:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2027-01-07-shinhan-koreanair-overseas-miles.md (`294bdf3`)
+- 검수 일시: 2026-12-28 15:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
