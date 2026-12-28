@@ -11,7 +11,7 @@
 - 슬롯: 정기-오전
 - 상태: 초안
 - 글 타입: B
-- revise 횟수: 0/3
+- revise 횟수: 1/3
 - 확인 필요: 응모하기 경로와 응모 결과 표시는 로그인 화면에서만 확인 가능해 미확인, 대상 카드 대한항공형 표기는 공식 이벤트 페이지 기준
 
 신한카드 대한항공형 카드로 해외에서 외화 결제하면 최대 **1만 대한항공 마일리지**를 받습니다.
@@ -36,7 +36,13 @@
 
 대상 카드는 대한항공형 개인 신용카드 7종입니다.
 
-The Premier Gold Edition, The Ace Blue Label, The Best XO, The BEST+, The Classic Air, Air One, Air Platinum#가 해당돼요.
+• The Premier Gold Edition
+• The Ace Blue Label
+• The Best XO
+• The BEST+
+• The Classic Air
+• Air One
+• Air Platinum#
 
 같은 이름의 카드라도 대한항공형이 아니면 빠집니다.
 
@@ -46,15 +52,17 @@ The Premier Gold Edition, The Ace Blue Label, The Best XO, The BEST+, The Classi
 
 결제는 원화가 아닌 외화 결제만 셉니다.
 
-항공권 구매 건은 제외되고, 할부와 취소 거래도 빠집니다.
+빠지는 결제는 아래와 같아요.
+
+• 항공권 구매 건
+• 할부 거래
+• 취소 거래
+• 간편결제처럼 제3기관을 거친 결제(합산에서 빠질 수 있습니다)
+• 상품권과 유가증권 해외 거래(제외될 수 있습니다)
 
 카드가 여러 장이면 고객 기준으로 합산하고, 혜택은 한 사람에게 한 번만 줍니다.
 
 가족카드로 쓴 금액은 본인 실적으로 합쳐져요.
-
-간편결제처럼 제3기관을 거친 결제는 합산에서 빠질 수 있습니다.
-
-상품권과 유가증권 해외 거래도 제외될 수 있어요.
 
 마일리지는 2027년 2월 말까지 들어올 예정입니다.
 
