@@ -978,3 +978,28 @@
 - 검수 일시: 2026-12-29 13:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2026-12-29-ihg-double-points-rewrite.md (`cbc58ca`)
+- 검수 일시: 2026-12-30 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2026-12-30-lotte-lucky-new-year-2027.md (`ee057b6`)
+- 검수 일시: 2026-12-30 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-01-all-accor-koreanair-skypass-2x.md (`c48feaf`)
+- 검수 일시: 2026-12-30 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-01-cathay-hkgwinter-hongkong.md (`dc4110f`)
+- 검수 일시: 2026-12-30 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-01-eva-air-taiwan-13.md (`61146cc`)
+- 검수 일시: 2026-12-30 05:27 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
