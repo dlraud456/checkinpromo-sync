@@ -19,6 +19,10 @@ GUIDE.md §3-2(모바일 문단 호흡) · §3-4(문체·금지 표현) · §5(�
     5. 게이트 탐지 (§4-3·§5-9, 2026-12-23 선별 채택) — 미완성 플레이스홀더(○○·TBD),
        내부 경로 노출, 010 전화번호 패턴. 금지 표현과 같은 FAIL 기준(작성일 컷오프)을
        적용하고, C형 'Q.'·A형 '→' 예외는 적용하지 않는다.
+    6. 사전 점검 (2026-12-29) — 발행 예정일 기준 시제 표현('내년'·'이번 달' 등)은
+       경고, 대표 썸네일 PNG 1080×1080 규격 검사(규격 불일치 FAIL, 파일 없음 경고),
+       '- 공식 기간 원문:' 메타 존재 검사(작성일 2026-12-30 이후 누락 FAIL,
+       상시·후기 글은 '해당 없음(상시/후기 — 사유)' 예외 형식 허용).
 
 제외 구역: 표(|) · 목록(- • *) · 제목(#) · 인용(>) · 고지(※ *) · 메타(- 키: 값) · 코드블록
     → 어미 연속·문단 호흡은 이 구역을 세지 않는다. 금지 표현은 메타·코드블록만 빼고 본다.
@@ -33,6 +37,7 @@ from __future__ import annotations
 
 import json
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -248,13 +253,50 @@ def exception_span(raw: str, meta: dict):
 def in_exception(span, start, end) -> bool:
     return bool(span) and start >= span[0] and end <= span[1]
 
+
+# ---------------------------------------------------------------- 사전 점검 (2026-12-29)
+
+RELATIVE_TIME = ["내년", "올해", "작년", "이번 달", "다음 달", "지난달",
+                 "이번 주", "다음 주", "지난주", "오늘", "내일", "모레",
+                 "이번 주말", "다음 주말"]
+OFFICIAL_META_CUTOFF = "2026-12-30"
+
+def _date10(v):
+    m = re.match(r"(\d{4}-\d{2}-\d{2})", v or "")
+    return m.group(1) if m else ""
+
+def png_size(path: Path):
+    """PNG IHDR에서 (너비, 높이). PNG가 아니거나 못 읽으면 None."""
+    try:
+        head = path.read_bytes()[:24]
+    except OSError:
+        return None
+    if len(head) < 24 or head[:8] != b"\x89PNG\r\n\x1a\n" or head[12:16] != b"IHDR":
+        return None
+    return struct.unpack(">II", head[16:24])
+
+def resolve_thumbnail(meta: dict, base_dir):
+    raw = (meta.get("대표 썸네일") or "").strip()
+    if not raw:
+        return None, ""
+    rel = raw.split()[0].strip("`")
+    candidates = []
+    if base_dir:
+        b = Path(base_dir)
+        candidates += [b / rel, b.parent.parent / rel, b.parent / rel]
+    candidates.append(Path(rel))
+    for c in candidates:
+        if c.exists():
+            return c, rel
+    return None, rel
+
 # ---------------------------------------------------------------- 검사
 
-def lint_text(text: str, source: str):
+def lint_text(text: str, source: str, base_dir=None):
     meta = parse_meta(text)
     threshold = fail_threshold(meta)
     rows = parse_lines(text)
-    v = {"금지": [], "어미": [], "호흡": []}   # 공통 위반 목록
+    v = {"금지": [], "어미": [], "호흡": [], "사전": []}   # 공통 위반 목록
 
     # 1) 금지 표현·피동체·고정 문구 — 한 줄에 여러 번 나오면 그만큼 센다
     for no, kind, raw in rows:
@@ -388,14 +430,61 @@ def lint_text(text: str, source: str):
                 }
             )
 
+
+    # 6) 사전 점검 — 시제 경고 · 썸네일 규격 · 공식 기간 원문 메타
+    pub = _date10(meta.get("발행 예정일"))
+    written = _date10(meta.get("작성일"))
+    if pub and pub != written:
+        in_reflect = False
+        for no, kind, raw in rows:
+            if kind == "heading" and "반영" in raw:
+                in_reflect = True
+            if in_reflect or kind in ("meta", "fence"):
+                continue
+            for term in RELATIVE_TIME:
+                if term in raw:
+                    v["사전"].append({"line": no, "tag": "시제",
+                        "detail": f"'{term}' — 발행 예정일({pub}) 기준으로도 맞는지 확인",
+                        "snippet": snippet(raw)})
+    thumb_path, thumb_rel = resolve_thumbnail(meta, base_dir)
+    if thumb_rel:
+        if thumb_path is None:
+            v["사전"].append({"line": 1, "tag": "썸네일",
+                "detail": f"대표 썸네일 파일을 찾지 못함: {thumb_rel} — 규격 검사 생략",
+                "snippet": thumb_rel})
+        else:
+            size = png_size(thumb_path)
+            if size is None:
+                v["사전"].append({"line": 1, "tag": "썸네일",
+                    "detail": f"대표 썸네일이 PNG가 아니거나 읽을 수 없음: {thumb_rel}",
+                    "snippet": thumb_rel})
+            elif size != (1080, 1080):
+                v["금지"].append({"line": 1, "tag": "썸네일",
+                    "detail": f"대표 썸네일 규격 {size[0]}×{size[1]} — 1080×1080 필요",
+                    "snippet": thumb_rel})
+    official = (meta.get("공식 기간 원문") or "").strip()
+    if written >= OFFICIAL_META_CUTOFF:
+        if not official:
+            v["금지"].append({"line": 1, "tag": "메타",
+                "detail": "'- 공식 기간 원문:' 메타 없음 — 공식 기간 문구를 그대로 적거나 "
+                          "'해당 없음(상시 — 사유)'/'해당 없음(후기 — 사유)' 예외 형식 사용",
+                "snippet": "공식 기간 원문"})
+        elif official.startswith("해당 없음") and not re.match(
+                r"해당 없음\((상시|후기)\s*[—-]\s*\S", official):
+            v["금지"].append({"line": 1, "tag": "메타",
+                "detail": "공식 기간 원문 예외 형식 오류 — '해당 없음(상시 — 사유)' 또는 "
+                          "'해당 없음(후기 — 사유)'로 적을 것",
+                "snippet": snippet(official)})
+
     forbidden_total = len(v["금지"])          # 소제목·반복 포함
-    warn_total = len(v["어미"]) + len(v["호흡"])
+    warn_total = len(v["어미"]) + len(v["호흡"]) + len(v["사전"])
     status = "FAIL" if forbidden_total >= threshold else "PASS"
     return {
         "source": source,
         "forbidden": v["금지"],
         "ending": v["어미"],
         "breath": v["호흡"],
+        "preflight": v["사전"],
         "forbidden_total": forbidden_total,
         "warn_total": warn_total,
         "status": status,
@@ -422,11 +511,16 @@ def print_report(res) -> None:
         print(f"  [문단 호흡] {len(res['breath'])}건")
         for it in res["breath"]:
             print(f"    {it['line']:>4}  [호흡] {it['detail']}")
-    if not (res["forbidden"] or res["ending"] or res["breath"]):
+    if res.get("preflight"):
+        print(f"  [사전 점검 경고] {len(res['preflight'])}건")
+        for it in sorted(res["preflight"], key=lambda x: x["line"]):
+            print(f"    {it['line']:>4}  [{it['tag']}] {it['detail']}")
+            print(f"          …{it['snippet']}")
+    if not (res["forbidden"] or res["ending"] or res["breath"] or res.get("preflight")):
         print("  지적 사항 없음")
     print(
         f"  요약: 금지 표현 {res['forbidden_total']}건 · 어미 연속 {len(res['ending'])}건 · "
-        f"문단 호흡 {len(res['breath'])}건 → {res['status']}"
+        f"문단 호흡 {len(res['breath'])}건 · 사전 점검 경고 {len(res.get('preflight', []))}건 → {res['status']}"
     )
     if res["forbidden_total"] == 1 and res.get("threshold", 2) == 2:
         print("  ↳ 금지 표현 1건: 2026-12-22 이전 작성분 참고 경고 (2건부터 FAIL).")
@@ -439,16 +533,16 @@ def targets_from(path: Path):
     """검사할 (표시 이름, 본문) 목록. json 발행 기록이면 제목과 원고 경로를 따라간다."""
     if path.suffix.lower() == ".json":
         data = json.loads(path.read_text(encoding="utf-8-sig"))
-        out = [(f"{path} (title)", str(data.get("title", "")))]
+        out = [(f"{path} (title)", str(data.get("title", "")), None)]
         draft = data.get("draft")
         if draft:
             dp = Path(draft) if Path(draft).is_absolute() else path.parent.parent / draft
             if dp.exists():
-                out.append((draft, dp.read_text(encoding="utf-8-sig")))
+                out.append((draft, dp.read_text(encoding="utf-8-sig"), dp.parent))
             else:
                 print(f"안내: 기록이 가리키는 원고가 없습니다 — {draft}", file=sys.stderr)
         return out
-    return [(str(path), path.read_text(encoding="utf-8-sig"))]
+    return [(str(path), path.read_text(encoding="utf-8-sig"), path.parent)]
 
 
 def collect(args) -> list[Path]:
@@ -482,8 +576,8 @@ def main(argv) -> int:
 
     results = []
     for path in collect(args):
-        for name, text in targets_from(path):
-            results.append(lint_text(text, name))
+        for name, text, base_dir in targets_from(path):
+            results.append(lint_text(text, name, base_dir))
 
     for res in results:
         print_report(res)
