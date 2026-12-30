@@ -1070,3 +1070,28 @@
 - 모델: Flash 계열 — 기본값
 - 핵심 지적:
   1. 없음
+
+### 2027-01-02-nol-hyundai-welcome-2027.md (`82bbc82`)
+- 검수 일시: 2026-12-31 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-03-jeju-shinhwa-shinhan-2027.md (`4716e11`)
+- 검수 일시: 2026-12-31 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-08-shinhan-marinabaysands.md (`76faf77`)
+- 검수 일시: 2026-12-31 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-08-shinhan-tripdotcom.md (`5959f7e`)
+- 검수 일시: 2026-12-31 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-13-tripdotcom-half-price-coupon.md (`e8c609c`)
+- 검수 일시: 2026-12-31 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
