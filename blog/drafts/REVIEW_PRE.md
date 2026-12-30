@@ -1003,3 +1003,18 @@
 - 검수 일시: 2026-12-30 05:27 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2027-01-02-nol-hyundai-welcome-2027.md (`2f455e5`)
+- 검수 일시: 2026-12-30 11:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-03-jeju-shinhwa-shinhan-2027.md (`55a8c7e`)
+- 검수 일시: 2026-12-30 11:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-13-tripdotcom-half-price-coupon.md (`e1d79ff`)
+- 검수 일시: 2026-12-30 11:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
