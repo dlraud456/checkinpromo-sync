@@ -1095,3 +1095,13 @@
 - 검수 일시: 2026-12-31 05:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2027-01-08-shinhan-marinabaysands.md (`66651db`)
+- 검수 일시: 2026-12-31 09:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-08-shinhan-tripdotcom.md (`8753574`)
+- 검수 일시: 2026-12-31 09:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
