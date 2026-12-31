@@ -1136,3 +1136,13 @@
 - 검수 일시: 2026-12-31 13:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2027-01-14-cathay-fuel-surcharge-cut.md (`55ee5d0`)
+- 검수 일시: 2026-12-31 15:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-14-lotte-hotel-busan-club-deluxe-review.md (`21437d7`)
+- 검수 일시: 2026-12-31 15:26 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
