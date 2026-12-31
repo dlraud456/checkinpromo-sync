@@ -1126,3 +1126,13 @@
 - 모델: Flash 계열 — 기본값
 - 핵심 지적:
   1. 없음
+
+### 2027-01-03-gimhae-valet-review.md (`d340fce`)
+- 검수 일시: 2026-12-31 13:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
+
+### 2027-01-05-delicahans-strawberry-cake-review.md (`d88a3b4`)
+- 검수 일시: 2026-12-31 13:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
