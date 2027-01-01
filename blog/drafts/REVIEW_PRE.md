@@ -1161,3 +1161,8 @@
 - 검수 일시: 2027-01-01 11:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
 - 핵심 지적:
   1. 없음
+
+### 2027-01-15-kb-visa-booking-wallet-10.md (`81e4cb8`)
+- 검수 일시: 2027-01-01 13:25 KST · 검수자: Gemini API (`gemini-3.5-flash`) · 판정: **PASS**
+- 핵심 지적:
+  1. 없음
