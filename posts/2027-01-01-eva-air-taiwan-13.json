@@ -1,10 +1,11 @@
 {
   "title": "에바항공 타이베이 13% 코드 EVATWN26 (~1/3)",
   "publish_at": "2027-01-01T09:50:00+09:00",
-  "status": "scheduled",
+  "status": "published",
   "type": "A",
   "draft": "blog/drafts/2027-01-01-eva-air-taiwan-13.md",
   "approved_draft_commit": "61146cc",
   "approved_thumbnail_commit": "8217fca",
-  "shopping_connect": "멀티 어댑터"
+  "shopping_connect": "멀티 어댑터",
+  "blog_url": "https://blog.naver.com/checkinpromo/224536229202"
 }
