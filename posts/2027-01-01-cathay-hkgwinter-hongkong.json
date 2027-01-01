@@ -1,10 +1,11 @@
 {
   "title": "캐세이퍼시픽 홍콩 5만원 HKGWINTER (~1/31)",
   "publish_at": "2027-01-01T16:50:00+09:00",
-  "status": "scheduled",
+  "status": "published",
   "type": "B",
   "draft": "blog/drafts/2027-01-01-cathay-hkgwinter-hongkong.md",
   "approved_draft_commit": "dc4110f",
   "approved_thumbnail_commit": "e4d03ba",
-  "shopping_connect": "캐리어 벨트"
+  "shopping_connect": "캐리어 벨트",
+  "blog_url": "https://blog.naver.com/checkinpromo/224536230576"
 }
